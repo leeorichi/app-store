@@ -73,7 +73,7 @@
           <div class="app-title-group">
             <div class="app-name-row">
               <h2 class="app-name">ReelCast</h2>
-              <span class="version-tag">v1.1.2</span>
+              <span class="version-tag">v1.1.3</span>
             </div>
             <p class="app-category">
               <span class="i18n-en">Video & Cast Tools • Android TV</span>
@@ -118,18 +118,18 @@
               <span class="i18n-en">Release Date</span>
               <span class="i18n-vi">Ngày phát hành</span>
             </span>
-            <span class="meta-value">18/11/2026</span>
+            <span class="meta-value">26/11/2026</span>
           </div>
         </div>
 
         <!-- Action Buttons -->
         <div class="card-actions">
-          <a href="reelcast/ReelCast-v1.1.2.apk" class="btn btn-primary" download>
+          <a href="reelcast/ReelCast-v1.1.3.apk" class="btn btn-primary" download>
             <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
             </svg>
-            <span class="i18n-en">Download APK (v1.1.2)</span>
-            <span class="i18n-vi">Tải APK (v1.1.2)</span>
+            <span class="i18n-en">Download APK (v1.1.3)</span>
+            <span class="i18n-vi">Tải APK (v1.1.3)</span>
           </a>
 
           <button class="btn btn-secondary" onclick="toggleQR('qr-reelcast')">
@@ -180,7 +180,22 @@
           </summary>
           <div class="changelog-content">
             <div class="release-entry">
-              <span class="release-ver">v1.1.2 (Latest)</span>
+              <span class="release-ver">v1.1.3 (Latest)</span>
+              <ul class="i18n-en">
+                <li>True Immersive Fullscreen Player: Completely hides both top status bar and bottom navigation/gesture bar for edge-to-edge video playback.</li>
+                <li>Screen Awake Lock: Prevents screen timeout and auto-lock while watching video in fullscreen.</li>
+                <li>Smart Bluetooth &amp; Headset Auto-Pause: Immediately pauses video playback whenever Bluetooth or wired headphones disconnect.</li>
+                <li>Direct Open in Facebook: Added a 1-tap Facebook icon button next to the Original Facebook Link in History Detail.</li>
+              </ul>
+              <ul class="i18n-vi">
+                <li>Trình phát Fullscreen thực thụ: Ẩn hoàn toàn thanh trạng thái (status bar) trên cùng và thanh điều hướng (gesture bar) dưới đáy màn hình.</li>
+                <li>Giữ màn hình luôn sáng: Ngăn màn hình tự động tắt hoặc khóa khi đang xem video fullscreen.</li>
+                <li>Tự động tạm dừng khi ngắt kết nối tai nghe: Lập tức Pause video khi tai nghe Bluetooth hoặc tai nghe có dây bị ngắt kết nối.</li>
+                <li>Mở trực tiếp bằng Facebook: Thêm nút icon Facebook ngay cạnh link gốc trong chi tiết lịch sử.</li>
+              </ul>
+            </div>
+            <div class="release-entry">
+              <span class="release-ver">v1.1.2</span>
               <ul class="i18n-en">
                 <li>Fixed TV Cast 1x and 2x streaming bottlenecks: Prioritized unthrottled direct CDN video streams (hd_src_no_ratelimit / sd_src_no_ratelimit) over rate-limited Facebook endpoints, eliminating buffering and network starvation on Chromecast and Smart TVs.</li>
                 <li>Direct Cast initialization speed: Passes target playback rate directly into Cast MediaLoadOptions for instant high-speed rendering with smooth dynamic speed sync.</li>
