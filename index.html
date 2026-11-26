@@ -3,910 +3,912 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Leeorichi Apps Hub - Mobile & Desktop App Showcase & Direct OTA Distribution</title>
-  <meta name="description" content="Personal Android & macOS applications distribution, live testing ground, and direct Over-The-Air (OTA) updates hub.">
+  <title>Leeorichi Apps Hub — Independent Software & Direct OTA Distribution</title>
+  <meta name="description" content="Personal Android & macOS applications distribution hub. High-performance utilities, media tools, and direct Over-The-Air (OTA) updates.">
   <link rel="icon" type="image/svg+xml" href="reelcast/icon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261126c">
 </head>
 <body>
 
-  <!-- Background decorative glows -->
-  <div class="glow glow-1"></div>
-  <div class="glow glow-2"></div>
-  <div class="glow glow-3"></div>
+  <!-- Atmospheric Lighting -->
+  <div class="ambient-glow"></div>
 
-  <!-- Main Container -->
-  <div class="container">
-    
-    <!-- Header -->
-    <header class="header">
-      <div class="header-top">
-        <div class="badge-pill">
-          <span class="status-dot"></span> GitHub Pages CDN • Direct OTA Hub
+  <!-- Navigation Bar -->
+  <nav class="site-nav">
+    <div class="nav-container">
+      
+      <!-- Brand -->
+      <a href="#" class="nav-brand">
+        <div class="brand-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
         </div>
-        <div class="lang-switch-box">
-          <button type="button" class="lang-pill-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
-          <span class="lang-divider">|</span>
-          <button type="button" class="lang-pill-btn" data-lang="vi" onclick="setLanguage('vi')">VI</button>
-        </div>
-      </div>
-      <h1 class="title">Leeorichi <span class="gradient-text">App Store</span></h1>
-      <p class="subtitle">
-        <span class="i18n-en">Personal mobile & desktop application showcase, live testing ground, and high-performance direct Over-The-Air (OTA) distribution server.</span>
-        <span class="i18n-vi">Kho ứng dụng cá nhân, trung tâm thử nghiệm và máy chủ phân phối cập nhật Over-The-Air (OTA) trực tiếp.</span>
-      </p>
-    </header>
-
-    <!-- Quick App Navigation Pills -->
-    <nav class="app-nav">
-      <span class="nav-label">
-        <span class="i18n-en">⚡ Quick Navigation:</span>
-        <span class="i18n-vi">⚡ Điều hướng nhanh:</span>
-      </span>
-      <a href="#reelcast" class="nav-pill">
-        <img src="reelcast/icon.svg" class="nav-pill-icon" alt=""> ReelCast
+        <span>Leeorichi</span>
+        <span class="brand-divider">/</span>
+        <span class="brand-sub">Apps</span>
       </a>
-      <a href="#tiyo2mp3" class="nav-pill">
-        <img src="tiyo2mp3/icon.svg" class="nav-pill-icon" alt=""> TiYo2mp3
-      </a>
-      <a href="#sync-clipboard" class="nav-pill">
-        <img src="sync-clipboard/icon.svg" class="nav-pill-icon" alt=""> Sync Clipboard
-      </a>
-      <a href="#mactools" class="nav-pill">
-        <img src="mactools/icon.svg" class="nav-pill-icon" alt=""> MacTools
-      </a>
-    </nav>
 
-    <!-- Apps Grid -->
-    <div class="apps-grid">
-
-      <!-- APP 1: ReelCast -->
-      <div id="reelcast" class="app-card featured">
-        <div class="card-glow"></div>
-        <div class="app-header">
-          <div class="app-icon-wrapper">
-            <img src="reelcast/icon.svg" alt="ReelCast Icon" class="app-icon">
-          </div>
-          <div class="app-title-group">
-            <div class="app-name-row">
-              <h2 class="app-name">ReelCast</h2>
-              <span class="version-tag">v1.1.3</span>
-            </div>
-            <p class="app-category">
-              <span class="i18n-en">Video & Cast Tools • Android TV</span>
-              <span class="i18n-vi">Công cụ Video & Cast • Android TV</span>
-            </p>
-          </div>
-        </div>
-
-        <p class="app-description">
-          <span class="i18n-en">Stream Facebook Reels & Videos directly to <strong>Xiaomi TV, Android TV, and Chromecast</strong> in crisp HD with just 1 tap.</span>
-          <span class="i18n-vi">Truyền phát trực tiếp Facebook Reels & Video lên <strong>Xiaomi TV, Android TV và Chromecast</strong> với chất lượng cao HD sắc nét chỉ với 1 thao tác chia sẻ.</span>
-        </p>
-
-        <!-- Feature Chips -->
-        <div class="features-list">
-          <span class="chip"><span class="i18n-en">🚀 1-Tap Cast</span><span class="i18n-vi">🚀 Cast 1 chạm</span></span>
-          <span class="chip">📺 Google Cast Receiver</span>
-          <span class="chip">✨ 1080p / 720p HD</span>
-          <span class="chip"><span class="i18n-en">🌸 Xianxia Themes</span><span class="i18n-vi">🌸 Theme Tiên Hiệp</span></span>
-          <span class="chip"><span class="i18n-en">🖼️ Custom Background</span><span class="i18n-vi">🖼️ Album Background</span></span>
-          <span class="chip">🔄 OTA Auto-Update</span>
-        </div>
-
-        <!-- Meta Info -->
-        <div class="meta-grid">
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Size</span>
-              <span class="i18n-vi">Dung lượng</span>
-            </span>
-            <span class="meta-value">11.6 MB</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">OS</span>
-              <span class="i18n-vi">Hệ điều hành</span>
-            </span>
-            <span class="meta-value">Android 8.0+</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Release Date</span>
-              <span class="i18n-vi">Ngày phát hành</span>
-            </span>
-            <span class="meta-value">26/11/2026</span>
-          </div>
-        </div>
-
-        <!-- Action Buttons -->
-        <div class="card-actions">
-          <a href="reelcast/ReelCast-v1.1.3.apk" class="btn btn-primary" download>
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
-            </svg>
-            <span class="i18n-en">Download APK (v1.1.3)</span>
-            <span class="i18n-vi">Tải APK (v1.1.3)</span>
-          </a>
-
-          <button class="btn btn-secondary" onclick="toggleQR('qr-reelcast')">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="3" width="7" height="7"></rect>
-              <rect x="14" y="3" width="7" height="7"></rect>
-              <rect x="14" y="14" width="7" height="7"></rect>
-              <rect x="3" y="14" width="7" height="7"></rect>
-            </svg>
-            <span class="i18n-en">Scan QR</span>
-            <span class="i18n-vi">Quét QR</span>
-          </button>
-
-          <button class="btn btn-secondary btn-copy" onclick="copyAppLink('reelcast', this)" title="Copy direct link to ReelCast">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-            </svg>
-            <span class="btn-text">
-              <span class="i18n-en">Copy Link</span>
-              <span class="i18n-vi">Sao chép Link</span>
-            </span>
-          </button>
-        </div>
-
-        <!-- QR Code Popup/Tray -->
-        <div id="qr-reelcast" class="qr-panel hidden">
-          <p class="qr-hint">
-            <span class="i18n-en">Scan the QR code with your phone camera to download APK directly:</span>
-            <span class="i18n-vi">Mở camera điện thoại quét mã dưới đây để tải APK trực tiếp:</span>
-          </p>
-          <div class="qr-image-wrapper">
-            <img id="qr-img-reelcast" src="" alt="QR Code" class="qr-code">
-          </div>
-          <p class="qr-url">https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk</p>
-        </div>
-
-        <!-- Changelog Section -->
-        <details class="changelog-details">
-          <summary class="changelog-summary">
-            <span>
-              <span class="i18n-en">📋 View Changelog</span>
-              <span class="i18n-vi">📋 Xem nhật ký cập nhật (Changelog)</span>
-            </span>
-            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </summary>
-          <div class="changelog-content">
-            <div class="release-entry">
-              <span class="release-ver">v1.1.3 (Latest)</span>
-              <ul class="i18n-en">
-                <li>True Immersive Fullscreen Player: Completely hides both top status bar and bottom navigation/gesture bar for edge-to-edge video playback.</li>
-                <li>Screen Awake Lock: Prevents screen timeout and auto-lock while watching video in fullscreen.</li>
-                <li>Smart Bluetooth &amp; Headset Auto-Pause: Immediately pauses video playback whenever Bluetooth or wired headphones disconnect.</li>
-                <li>Direct Open in Facebook: Added a 1-tap Facebook icon button next to the Original Facebook Link in History Detail.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Trình phát Fullscreen thực thụ: Ẩn hoàn toàn thanh trạng thái (status bar) trên cùng và thanh điều hướng (gesture bar) dưới đáy màn hình.</li>
-                <li>Giữ màn hình luôn sáng: Ngăn màn hình tự động tắt hoặc khóa khi đang xem video fullscreen.</li>
-                <li>Tự động tạm dừng khi ngắt kết nối tai nghe: Lập tức Pause video khi tai nghe Bluetooth hoặc tai nghe có dây bị ngắt kết nối.</li>
-                <li>Mở trực tiếp bằng Facebook: Thêm nút icon Facebook ngay cạnh link gốc trong chi tiết lịch sử.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.1.2</span>
-              <ul class="i18n-en">
-                <li>Fixed TV Cast 1x and 2x streaming bottlenecks: Prioritized unthrottled direct CDN video streams (hd_src_no_ratelimit / sd_src_no_ratelimit) over rate-limited Facebook endpoints, eliminating buffering and network starvation on Chromecast and Smart TVs.</li>
-                <li>Direct Cast initialization speed: Passes target playback rate directly into Cast MediaLoadOptions for instant high-speed rendering with smooth dynamic speed sync.</li>
-                <li>3-Launch Offline Grace Policy: Allows up to 3 offline launches if update/maintenance servers are unreachable; strictly enforces mandatory force update on the 4th launch to safeguard security.</li>
-                <li>Full English localization compliance across all dialogs, notifications, and OTA update prompts.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Khắc phục triệt để hiện tượng nghẽn mạng khi Cast TV ở tốc độ 1x và 2x: Ưu tiên luồng trực tiếp không giới hạn băng thông (hd_src_no_ratelimit / sd_src_no_ratelimit), loại bỏ hoàn toàn bóp băng thông từ Facebook CDN trên Chromecast và TV thông minh.</li>
-                <li>Khởi tạo tốc độ Cast tức thì: Đưa trực tiếp thiết lập tốc độ vào MediaLoadOptions của Google Cast kết hợp đồng bộ động liên tục.</li>
-                <li>Chính sách dự phòng ngoại tuyến 3 lần: Cho phép mở tối đa 3 lần khi không kết nối được server update/bảo trì; đến lần thứ 4 sẽ bắt buộc cập nhật để đảm bảo an toàn.</li>
-                <li>Chuẩn hóa 100% ngôn ngữ tiếng Anh cho toàn bộ giao diện, thông báo và hộp thoại cập nhật OTA.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.1.1</span>
-              <ul class="i18n-en">
-                <li>Aggressive 2.0x playback buffer engine: Expanded forward buffer up to 180s and back-buffer to 60s, completely eliminating stutter and buffering at 2x high-speed playback.</li>
-                <li>Persistent 500MB LRU Disk Cache: Locally stores video chunks for instant rewinding and continuous looping with zero network latency.</li>
-                <li>Smart 64KB chunk-loading pipeline: Continuously refills player buffer in smooth micro-batches, preventing sudden network stalls.</li>
-                <li>TV Cast speed ramp-up optimization: Automatically pre-buffers for 2.5s before kicking into 2.0x on the big screen, preventing TV receiver buffer starvation.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Bộ đệm tải trước siêu tốc 180s cho tốc độ 2.0x: Mở rộng buffer phía trước lên tới 180s cùng 60s buffer ngược, triệt tiêu hoàn toàn hiện tượng nghẽn hay khựng hình khi xem video ở tốc độ cao (2x).</li>
-                <li>Bộ nhớ đệm ổ đĩa 500MB (LRU Disk Cache): Lưu tạm các phân đoạn video vào bộ nhớ trong, giúp tua lại và lặp lại tức thì với tốc độ đọc cực đại.</li>
-                <li>Kiểm tra bộ đệm liên tục theo khối 64KB: Thay thế chu kỳ tải 1MB bằng 64KB, giữ dòng dữ liệu luôn được lấp đầy mượt mà.</li>
-                <li>Tối ưu chuyển tốc độ khi Cast TV: Tự động đệm ổn định 2.5s trước khi kích hoạt tốc độ 2.0x trên màn hình lớn, loại bỏ hiện tượng TV receiver bị nghẽn giật.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.1.0</span>
-              <ul class="i18n-en">
-                <li>Double-tap seek gestures: double-tap left half to rewind 10s, right half to fast-forward 10s with YouTube-style animated ripples and multi-tap accumulation.</li>
-                <li>Minimalist player controls: automatically hides +10/-10 buttons when gestures are active, keeping a clean central Play/Pause toggle.</li>
-                <li>Fixed Player Settings rotation layout: shortened to "Auto" to prevent overflow and wrapping.</li>
-                <li>Smart link validation: automatically checks if existing stream link is active before regenerating from Facebook.</li>
-                <li>In-app Video Player: swipe left for brightness, right for volume, auto fullscreen rotation, and aspect ratio controls.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Tính năng chạm 2 lần (Double-Tap) để tua nhanh: chạm bên trái tua lùi 10s, chạm bên phải tua tới 10s kèm hiệu ứng ripple HUD như YouTube.</li>
-                <li>Giao diện điều khiển tinh gọn: tự động ẩn cụm nút +10/-10 khi bật cử chỉ, chỉ để lại nút Play/Pause nổi bật ở giữa.</li>
-                <li>Sửa lỗi tràn nút Auto trong bảng Player Settings, hiển thị gọn gàng trên mọi màn hình.</li>
-                <li>Kiểm tra link trước khi tái tạo: tự động xác thực link MP4 còn sống để phát ngay, tránh cào lại Facebook tốn thời gian.</li>
-                <li>Trình phát video trực tiếp trong app với vuốt tăng giảm độ sáng/âm lượng, xoay màn hình tự động và chỉnh tỷ lệ khung hình.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.13</span>
-              <ul class="i18n-en">
-                <li>Automatically move selected history item to top of list upon opening/playing.</li>
-                <li>Protect currently playing item: disable delete button and retain it on "Clear All".</li>
-                <li>Modernized Theme & Wallpaper popup with 28dp rounded corners and 50% backdrop blur.</li>
-                <li>Unified Now Playing controls: playback speed dropdown alongside play/pause and seek ±10s icons.</li>
-                <li>Refined History Detail dialog with sleek icon-only Share and Copy buttons.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Tự động đưa bản ghi lịch sử lên đầu danh sách khi mở hoặc phát video.</li>
-                <li>Bảo vệ bản ghi đang phát: vô hiệu hóa nút xóa và giữ lại khi chọn 'Xóa tất cả'.</li>
-                <li>Cải tiến hộp thoại Cài đặt Theme & Hình nền bo góc 28dp hiện đại cùng hiệu ứng mờ 50%.</li>
-                <li>Cụm điều khiển Now Playing đồng bộ: menu tốc độ phát ngang hàng Play/Pause và icon tua ±10s.</li>
-                <li>Tối ưu giao diện chi tiết lịch sử: nút Share & Copy dạng icon gọn gàng.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.12</span>
-              <ul class="i18n-en">
-                <li>Integrated serverless OTA Auto-Update system via GitHub Pages.</li>
-                <li>Added 1-tap "Check for Updates" button in Theme Settings and version tag.</li>
-                <li>Real-time download progress bar with percentage and file size indicators.</li>
-                <li>Automated Android system package installer trigger via secure FileProvider.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Tích hợp hệ thống cập nhật tự động (OTA Auto-Update) qua GitHub Pages không cần máy chủ.</li>
-                <li>Bổ sung nút "Check for Updates" 1 chạm trong Settings Theme & khi nhấn vào huy hiệu Version.</li>
-                <li>Thanh tiến trình trực quan tải APK thời gian thực kèm thông báo % và dung lượng.</li>
-                <li>Tự động kích hoạt bộ cài đặt hệ thống Android qua FileProvider bảo mật.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.11</span>
-              <ul class="i18n-en">
-                <li>Completely resolved Facebook streaming to Xiaomi TV via Direct Storage CDN Resolution.</li>
-                <li>Added 3 Xianxia immortal themes: Peach Blossom Fairy, Nine Heavens Maiden, Moonlit Sword Immortal.</li>
-                <li>Added support for selecting custom phone album photos as backgrounds.</li>
-                <li>Customizable background blur slider (0% - 100%).</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Khắc phục triệt để lỗi stream Facebook lên Xiaomi TV bằng cơ chế Direct Storage CDN Resolution.</li>
-                <li>Thêm 3 Theme Mỹ Nhân Tu Tiên: Đào Hoa Tiên Tử, Cửu Thiên Tiên Nữ, Nguyệt Dạ Kiếm Tiên.</li>
-                <li>Thêm tính năng chọn ảnh bất kỳ từ Album điện thoại làm hình nền.</li>
-                <li>Thanh trượt tùy chỉnh cường độ làm mờ hình nền (Blur Slider 0% - 100%).</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.10</span>
-              <ul class="i18n-en">
-                <li>Added manual resolution selector (1080p, 720p HD, 480p, 360p) and stream re-generate button.</li>
-                <li>Fixed layout overflow for videos with extra long titles.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Bổ sung bảng chọn độ phân giải thủ công (1080p, 720p HD, 480p, 360p) và nút tái tạo stream.</li>
-                <li>Khắc phục lỗi vỡ khung giao diện với các video có tiêu đề quá dài.</li>
-              </ul>
-            </div>
-          </div>
-        </details>
+      <!-- Platform Filter Tabs -->
+      <div class="nav-filters">
+        <button type="button" class="filter-btn active" data-filter="all" onclick="filterPlatform('all')">
+          <span class="i18n-en">All Apps</span>
+          <span class="i18n-vi">Tất cả</span>
+          <span class="filter-count">4</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="android" onclick="filterPlatform('android')">
+          Android
+          <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="macos" onclick="filterPlatform('macos')">
+          macOS
+          <span class="filter-count">2</span>
+        </button>
       </div>
 
-      <!-- APP 2: TiYo2mp3 (YouTube & TikTok to MP3) -->
-      <div id="tiyo2mp3" class="app-card featured">
-        <div class="card-glow" style="background: radial-gradient(circle, #FF2E93 0%, transparent 70%);"></div>
-        <div class="app-header">
-          <div class="app-icon-wrapper">
-            <img src="tiyo2mp3/icon.svg" alt="TiYo2mp3 Icon" class="app-icon">
-          </div>
-          <div class="app-title-group">
-            <div class="app-name-row">
-              <h2 class="app-name">TiYo2mp3</h2>
-              <span class="version-tag" style="background: rgba(255, 46, 147, 0.15); color: #FF2E93; border-color: rgba(255, 46, 147, 0.3);">v1.0.2</span>
-            </div>
-            <p class="app-category">
-              <span class="i18n-en">YouTube &amp; TikTok to MP3 • Music Player</span>
-              <span class="i18n-vi">Tải MP3 YouTube &amp; TikTok • Trình phát nhạc</span>
-            </p>
-          </div>
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Instant Search Input -->
+        <div class="search-wrapper">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="appSearch" class="search-input" placeholder="Search apps..." oninput="filterSearch(this.value)">
         </div>
 
-        <p class="app-description">
-          <span class="i18n-en">Extract and save pure MP3 audio from any <strong>YouTube video, Shorts, and TikTok sound</strong> with 1 tap. Features a vinyl record music player with animated equalizer.</span>
-          <span class="i18n-vi">Bóc tách và lưu file MP3 âm thanh gốc từ <strong>YouTube, Shorts và nhạc TikTok</strong> chỉ với 1 thao tác chia sẻ. Tích hợp máy nghe nhạc đĩa than xoay tròn cực đẹp.</span>
-        </p>
-
-        <!-- Feature Chips -->
-        <div class="features-list">
-          <span class="chip"><span class="i18n-en">🚀 1-Tap MP3 Download</span><span class="i18n-vi">🚀 Tải MP3 1 chạm</span></span>
-          <span class="chip">🎵 Vinyl Spinning Player</span>
-          <span class="chip">📊 Animated Visualizer</span>
-          <span class="chip">📁 Music/TiYo2mp3 MediaStore</span>
-          <span class="chip"><span class="i18n-en">🌸 Xianxia Themes</span><span class="i18n-vi">🌸 Theme Tiên Hiệp</span></span>
-          <span class="chip">🔄 OTA Auto-Update</span>
+        <!-- Language Switcher -->
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" onclick="setLanguage('vi')">VI</button>
         </div>
 
-        <!-- Meta Info -->
-        <div class="meta-grid">
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Size</span>
-              <span class="i18n-vi">Dung lượng</span>
-            </span>
-            <span class="meta-value">7.6 MB</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">OS</span>
-              <span class="i18n-vi">Hệ điều hành</span>
-            </span>
-            <span class="meta-value">Android 8.0+</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Release Date</span>
-              <span class="i18n-vi">Ngày phát hành</span>
-            </span>
-            <span class="meta-value">18/11/2026</span>
-          </div>
-        </div>
-
-        <!-- Action Buttons -->
-        <div class="card-actions">
-          <a href="tiyo2mp3/TiYo2mp3-v1.0.2.apk" class="btn btn-primary" download style="background: linear-gradient(135deg, #FF2E93, #FF8E53);">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
-            </svg>
-            <span class="i18n-en">Download APK (v1.0.2)</span>
-            <span class="i18n-vi">Tải APK (v1.0.2)</span>
-          </a>
-
-          <button class="btn btn-secondary" onclick="toggleQR('qr-tiyo2mp3')">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="3" width="7" height="7"></rect>
-              <rect x="14" y="3" width="7" height="7"></rect>
-              <rect x="14" y="14" width="7" height="7"></rect>
-              <rect x="3" y="14" width="7" height="7"></rect>
-            </svg>
-            <span class="i18n-en">Scan QR</span>
-            <span class="i18n-vi">Quét QR</span>
-          </button>
-
-          <button class="btn btn-secondary btn-copy" onclick="copyAppLink('tiyo2mp3', this)" title="Copy direct link to TiYo2mp3">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-            </svg>
-            <span class="btn-text">
-              <span class="i18n-en">Copy Link</span>
-              <span class="i18n-vi">Sao chép Link</span>
-            </span>
-          </button>
-        </div>
-
-        <!-- QR Code Popup/Tray -->
-        <div id="qr-tiyo2mp3" class="qr-panel hidden">
-          <p class="qr-hint">
-            <span class="i18n-en">Scan the QR code with your phone camera to download APK directly:</span>
-            <span class="i18n-vi">Mở camera điện thoại quét mã dưới đây để tải APK trực tiếp:</span>
-          </p>
-          <div class="qr-image-wrapper">
-            <img id="qr-img-tiyo2mp3" src="" alt="QR Code" class="qr-code">
-          </div>
-          <p class="qr-url">https://leeorichi.github.io/app-store/tiyo2mp3/TiYo2mp3-latest.apk</p>
-        </div>
-
-        <!-- Changelog Section -->
-        <details class="changelog-details">
-          <summary class="changelog-summary">
-            <span>
-              <span class="i18n-en">📋 View Changelog</span>
-              <span class="i18n-vi">📋 Xem nhật ký cập nhật (Changelog)</span>
-            </span>
-            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </summary>
-          <div class="changelog-content">
-            <div class="release-entry">
-              <span class="release-ver">v1.0.2 (Latest)</span>
-              <ul class="i18n-en">
-                <li>3-Launch Offline Grace Policy: Allows up to 3 offline launches when update or maintenance servers are unreachable; strictly enforces a mandatory force update on the 4th launch.</li>
-                <li>Unified Startup Security Check: Validates maintenance mode, lock status, and minimum allowed version at launch.</li>
-                <li>100% English UI consistency across all dialogs, notifications, and update prompts.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Chính sách dự phòng ngoại tuyến 3 lần: Cho phép mở tối đa 3 lần khi không kết nối được server update/bảo trì; đến lần thứ 4 sẽ bắt buộc cập nhật để đảm bảo an toàn.</li>
-                <li>Kiểm tra bảo mật khởi động: Tự động kiểm tra chế độ bảo trì, khóa khẩn cấp và phiên bản tối thiểu cho phép khi mở ứng dụng.</li>
-                <li>Chuẩn hóa 100% ngôn ngữ tiếng Anh cho toàn bộ giao diện, thông báo và hộp thoại cập nhật OTA.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.1</span>
-              <ul class="i18n-en">
-                <li>Supercharged YouTube download speed by 25x (1.5 - 2.5 MB/s) using Concurrent HTTP Range Requests chunking.</li>
-                <li>Fixed cold-start sharing: opening app from YouTube/TikTok share sheet when closed now works seamlessly.</li>
-                <li>Added Re-download &amp; Overwrite button in Track Details dialog to cleanly update existing audio without creating duplicates.</li>
-                <li>Automated Storage &amp; MediaStore deduplication: sweeps leftover temp files and numbered duplicates.</li>
-                <li>Added manual Clean Storage button in Theme &amp; Wallpaper dialog.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Tăng tốc tải YouTube lên gấp 25 lần (1.5 - 2.5 MB/s) nhờ cơ chế phân mảnh Concurrent HTTP Range Requests đa luồng.</li>
-                <li>Sửa triệt để lỗi chia sẻ link khi app chưa mở (Cold-start share) trên ColorOS / Realme UI / Android 13+.</li>
-                <li>Bổ sung nút Tải Lại Ghi Đè (Re-download) trong bảng chi tiết bài hát, ghi đè trực tiếp mà không sinh file trùng (1).mp3.</li>
-                <li>Cơ chế dọn rác tự động: quét sạch file tạm và dọn triệt để các file trùng lặp trong thư mục Music/TiYo2mp3.</li>
-                <li>Bổ sung nút Dọn File Trùng &amp; Rác thủ công trong cài đặt Theme &amp; Hình Nền.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.0 (Initial Release)</span>
-              <ul class="i18n-en">
-                <li>1-Tap audio extraction and pure MP3 downloading from YouTube &amp; TikTok.</li>
-                <li>Saved directly into public storage `Music/TiYo2mp3` compatible with all music players.</li>
-                <li>Full-fledged Music Player with rotating vinyl disc animation and live bouncing equalizer visualizer.</li>
-                <li>Modern Glassmorphic design with Xianxia beauty themes, album wallpaper and 50% blur popup.</li>
-                <li>Library management with pin to top, delete protection for active track, and FileProvider MP3 sharing.</li>
-                <li>Built-in Over-The-Air (OTA) update system.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Tải MP3 từ YouTube và TikTok 1 chạm qua Share Sheet hoặc Paste URL.</li>
-                <li>Lưu tự động vào thư mục chuẩn `Music/TiYo2mp3` nhận diện bởi mọi app nghe nhạc.</li>
-                <li>Trình phát nhạc chuyên nghiệp với hiệu ứng đĩa than xoay tròn và sóng âm thanh equalizer nhảy nhịp.</li>
-                <li>Giao diện Glassmorphic cao cấp với Theme Tu Tiên, hình nền Album và popup bo góc 28dp mờ 50%.</li>
-                <li>Quản lý thư viện bài hát: ghim bài, bảo vệ bài đang phát, chia sẻ file MP3 qua Zalo/Telegram.</li>
-                <li>Tích hợp hệ thống tự động cập nhật OTA.</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- APP 3: Sync Clipboard (E2EE) -->
-      <div id="sync-clipboard" class="app-card featured">
-        <div class="card-glow" style="background: radial-gradient(circle, #4F46E5 0%, transparent 70%);"></div>
-        <div class="app-header">
-          <div class="app-icon-wrapper">
-            <img src="sync-clipboard/icon.svg" alt="Sync Clipboard Icon" class="app-icon">
-          </div>
-          <div class="app-title-group">
-            <div class="app-name-row">
-              <h2 class="app-name">Sync Clipboard</h2>
-              <span class="version-tag">v1.0.3</span>
-            </div>
-            <p class="app-category">
-              <span class="i18n-en">Productivity & Security • Android • macOS • Web</span>
-              <span class="i18n-vi">Năng suất & Bảo mật • Android • macOS • Web</span>
-            </p>
-          </div>
-        </div>
-
-        <p class="app-description">
-          <span class="i18n-en">Real-time cross-platform clipboard synchronization with military-grade <strong>End-to-End Encryption (E2EE)</strong> powered by AES-256-GCM. Instant 1-tap sharing via Android Share Sheet, native standalone macOS Menu Bar app, and responsive Web Dashboard.</span>
-          <span class="i18n-vi">Đồng bộ Clipboard thời gian thực đa nền tảng với bảo mật <strong>mã hoá đầu cuối (E2EE)</strong> chuẩn AES-256-GCM. Gửi nhanh 1 chạm qua Android Share Sheet, ứng dụng macOS Menu Bar native và Web Dashboard tiện lợi.</span>
-        </p>
-
-        <!-- Feature Chips -->
-        <div class="features-list">
-          <span class="chip"><span class="i18n-en">⚡ Instant Sync (FCM v1)</span><span class="i18n-vi">⚡ Đồng bộ tức thì (FCM v1)</span></span>
-          <span class="chip"><span class="i18n-en">🔒 Military E2EE (AES-GCM)</span><span class="i18n-vi">🔒 Mã hoá E2EE (AES-GCM)</span></span>
-          <span class="chip"><span class="i18n-en">📱 Android Zero-UI (1-Tap)</span><span class="i18n-vi">📱 Android Zero-UI (1 chạm)</span></span>
-          <span class="chip"><span class="i18n-en">💻 macOS Menu Bar Native</span><span class="i18n-vi">💻 macOS Menu Bar Native</span></span>
-          <span class="chip">🌐 Web SPA Client</span>
-          <span class="chip"><span class="i18n-en">⏱️ Auto-expire 10m (TTL)</span><span class="i18n-vi">⏱️ Tự xoá 10 phút (TTL)</span></span>
-        </div>
-
-        <!-- Meta Info -->
-        <div class="meta-grid">
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Size</span>
-              <span class="i18n-vi">Dung lượng</span>
-            </span>
-            <span class="meta-value">21 MB / 1.4 MB</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">OS</span>
-              <span class="i18n-vi">Hệ điều hành</span>
-            </span>
-            <span class="meta-value">Android & macOS</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Release Date</span>
-              <span class="i18n-vi">Ngày phát hành</span>
-            </span>
-            <span class="meta-value">18/11/2026</span>
-          </div>
-        </div>
-
-        <!-- Action Buttons -->
-        <div class="card-actions">
-          <a href="sync-clipboard/SyncClipboard-v1.0.3.apk" class="btn btn-primary" download>
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
-            </svg>
-            <span class="i18n-en">Download APK (v1.0.3)</span>
-            <span class="i18n-vi">Tải APK (v1.0.3)</span>
-          </a>
-
-          <a href="sync-clipboard/SyncClipboard-macOS-universal.zip" class="btn btn-secondary" download title="Download native macOS Universal App (Intel & Apple Silicon)">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
-              <line x1="8" y1="21" x2="16" y2="21"></line>
-              <line x1="12" y1="17" x2="12" y2="21"></line>
-            </svg>
-            macOS App
-          </a>
-
-          <button class="btn btn-secondary" onclick="toggleQR('qr-sync-clipboard')" title="Scan QR Code to download APK directly">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="3" width="7" height="7"></rect>
-              <rect x="14" y="3" width="7" height="7"></rect>
-              <rect x="14" y="14" width="7" height="7"></rect>
-              <rect x="3" y="14" width="7" height="7"></rect>
-            </svg>
-            <span class="i18n-en">Scan QR</span>
-            <span class="i18n-vi">Quét QR</span>
-          </button>
-
-          <button class="btn btn-secondary btn-copy" onclick="copyAppLink('sync-clipboard', this)" title="Copy direct link to Sync Clipboard">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-            </svg>
-            <span class="btn-text">
-              <span class="i18n-en">Copy Link</span>
-              <span class="i18n-vi">Sao chép Link</span>
-            </span>
-          </button>
-        </div>
-
-        <!-- QR Code Popup/Tray -->
-        <div id="qr-sync-clipboard" class="qr-panel hidden">
-          <p class="qr-hint">
-            <span class="i18n-en">Scan the QR code with your phone camera to download Sync Clipboard APK directly:</span>
-            <span class="i18n-vi">Mở camera điện thoại quét mã dưới đây để tải APK Sync Clipboard trực tiếp:</span>
-          </p>
-          <div class="qr-image-wrapper">
-            <img id="qr-img-sync-clipboard" src="" alt="Sync Clipboard QR Code" class="qr-code">
-          </div>
-          <p class="qr-url">https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-latest.apk</p>
-        </div>
-
-        <!-- Changelog Section -->
-        <details class="changelog-details">
-          <summary class="changelog-summary">
-            <span>
-              <span class="i18n-en">📋 View Changelog</span>
-              <span class="i18n-vi">📋 Xem nhật ký cập nhật (Changelog)</span>
-            </span>
-            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </summary>
-          <div class="changelog-content">
-            <div class="release-entry">
-              <span class="release-ver">v1.0.3 (Latest)</span>
-              <ul class="i18n-en">
-                <li>3-Launch Offline Grace Policy: Allows up to 3 offline launches when update or maintenance servers are unreachable; strictly enforces a mandatory force update dialog on the 4th launch.</li>
-                <li>Unified Startup Security Check: Automatically validates maintenance mode, lock status, and minimum allowed version at app launch.</li>
-                <li>100% English UI consistency across all dialogs, notifications, and update prompts.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Chính sách dự phòng ngoại tuyến 3 lần: Cho phép mở tối đa 3 lần khi không kết nối được server update/bảo trì; đến lần thứ 4 sẽ bắt buộc cập nhật để đảm bảo an toàn.</li>
-                <li>Kiểm tra bảo mật khởi động: Tự động kiểm tra chế độ bảo trì, khóa khẩn cấp và phiên bản tối thiểu cho phép khi mở ứng dụng.</li>
-                <li>Chuẩn hóa 100% ngôn ngữ tiếng Anh cho toàn bộ giao diện, thông báo và hộp thoại cập nhật OTA.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.2</span>
-              <ul class="i18n-en">
-                <li>Replaced macOS toolbar text buttons with native SF Symbol icon buttons (Send Clipboard, Pin Window, More Menu).</li>
-                <li>Harmonized version typography in the Web & macOS app footer to match theme styling.</li>
-                <li>Updated real-time multi-device sync identifier to include Android, Web & MacOS.</li>
-                <li>Full compatibility with direct OTA update endpoint.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Thay thế 3 nút trên toolbar macOS bằng các icon native tương ứng (Send Clipboard, Pin Window, Menu).</li>
-                <li>Đồng bộ font chữ và màu sắc hiển thị version tại footer app macOS/Web, hòa hợp với giao diện.</li>
-                <li>Cập nhật định danh đồng bộ đa nền tảng: Android, Web & MacOS.</li>
-                <li>Tương thích hoàn toàn hệ thống cập nhật OTA trực tiếp.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.1 (UI & Versioning Update)</span>
-              <ul class="i18n-en">
-                <li>Dynamic version badge on Android toolbar and macOS footer.</li>
-                <li>Updated cross-device sync identifier for Android, Web & MacOS.</li>
-                <li>Seamless OTA update compatibility testing.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Hiển thị version động với badge đỏ trên Toolbar của ứng dụng Android.</li>
-                <li>Hiển thị version động và badge native tại Footer của ứng dụng macOS.</li>
-                <li>Cập nhật định danh đồng bộ đa nền tảng: Android, Web & MacOS.</li>
-                <li>Tương thích hoàn toàn hệ thống cập nhật OTA trực tiếp.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.0 (Official Launch)</span>
-              <ul class="i18n-en">
-                <li>Real-time two-way clipboard synchronization across Android, macOS, and Web.</li>
-                <li>Military-grade End-to-End Encryption (AES-256-GCM) with PBKDF2 (100,000 iterations).</li>
-                <li>Zero-UI Android: direct integration into Share Sheet & Text Selection menu for 1-tap stealth sync.</li>
-                <li>Native standalone macOS Menu Bar app (Universal binary for Intel & Apple Silicon).</li>
-                <li>Auto-expire temporary clips after 10 minutes (TTL) or pin permanently (📌).</li>
-                <li>Integrated OTA Update Hub for automated version checking.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Đồng bộ Clipboard thời gian thực 2 chiều giữa Android, macOS và Web.</li>
-                <li>Mã hoá đầu cuối (E2EE) chuẩn quân đội AES-256-GCM kết hợp PBKDF2 (100.000 vòng lặp).</li>
-                <li>Zero-UI Android: tích hợp trực tiếp vào Android Share Sheet và Text Selection Menu để gửi ngầm chỉ với 1 chạm.</li>
-                <li>macOS Menu Bar app native độc lập (Universal Binary cho cả Mac Intel & M-Series Apple Silicon).</li>
-                <li>Cơ chế tự động huỷ dữ liệu tạm sau 10 phút (TTL) hoặc ghim vĩnh viễn (📌).</li>
-                <li>Tích hợp trung tâm OTA Update Hub kiểm tra phiên bản tự động.</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <!-- APP 3: MacTools -->
-      <div id="mactools" class="app-card featured">
-        <div class="card-glow" style="background: radial-gradient(circle, #0284C7 0%, transparent 70%);"></div>
-        <div class="app-header">
-          <div class="app-icon-wrapper">
-            <img src="mactools/icon.svg" alt="MacTools Icon" class="app-icon">
-          </div>
-          <div class="app-title-group">
-            <div class="app-name-row">
-              <h2 class="app-name">MacTools</h2>
-              <span class="version-tag">v1.1.1</span>
-            </div>
-            <p class="app-category">
-              <span class="i18n-en">System Monitor & Productivity • macOS</span>
-              <span class="i18n-vi">Giám sát Hệ thống & Năng suất • macOS</span>
-            </p>
-          </div>
-        </div>
-
-        <p class="app-description">
-          <span class="i18n-en">Ultra-lightweight <strong>native macOS Menu Bar app</strong> for real-time RAM & network bandwidth tracking, smart memory auto-cleaning, high-memory task manager, and multi-slot clipboard history.</span>
-          <span class="i18n-vi">Bộ công cụ <strong>macOS Menu Bar native</strong> siêu nhẹ, theo dõi RAM và tốc độ mạng real-time, giải phóng bộ nhớ thông minh (Auto-Clean), quản lý tiến trình ngốn RAM và lịch sử Clipboard đa năng.</span>
-        </p>
-
-        <!-- Feature Chips -->
-        <div class="features-list">
-          <span class="chip">⚡ Menu Bar Live Status</span>
-          <span class="chip"><span class="i18n-en">🧠 Memory Auto-Clean</span><span class="i18n-vi">🧠 Memory Auto-Clean</span></span>
-          <span class="chip"><span class="i18n-en">🌐 Real-time Bandwidth (↑/↓)</span><span class="i18n-vi">🌐 Real-time Bandwidth (↑/↓)</span></span>
-          <span class="chip">📊 Process Task Manager</span>
-          <span class="chip"><span class="i18n-en">📋 Clipboard History & Pin</span><span class="i18n-vi">📋 Clipboard History & Pin</span></span>
-          <span class="chip"><span class="i18n-en">🚀 Launch at Login</span><span class="i18n-vi">🚀 Khởi động cùng Mac</span></span>
-          <span class="chip">🍏 Apple Silicon & Intel</span>
-          <span class="chip">🔄 OTA Update Checker</span>
-        </div>
-
-        <!-- Meta Info -->
-        <div class="meta-grid">
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Size</span>
-              <span class="i18n-vi">Dung lượng</span>
-            </span>
-            <span class="meta-value">1.0 MB</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">OS</span>
-              <span class="i18n-vi">Hệ điều hành</span>
-            </span>
-            <span class="meta-value">macOS 13.0+</span>
-          </div>
-          <div class="meta-item">
-            <span class="meta-label">
-              <span class="i18n-en">Architecture</span>
-              <span class="i18n-vi">Kiến trúc</span>
-            </span>
-            <span class="meta-value">Universal Binary</span>
-          </div>
-        </div>
-
-        <!-- Action Buttons -->
-        <div class="card-actions">
-          <a href="mactools/MacTools-v1.1.1-macOS-universal.zip" class="btn btn-primary" download title="Download MacTools Universal App for macOS (Intel & Apple Silicon)">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
-            </svg>
-            <span class="i18n-en">Download macOS App (v1.1.1)</span>
-            <span class="i18n-vi">Tải macOS App (v1.1.1)</span>
-          </a>
-
-          <button class="btn btn-secondary" onclick="toggleQR('qr-mactools')" title="Scan QR Code to download zip directly">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="3" width="7" height="7"></rect>
-              <rect x="14" y="3" width="7" height="7"></rect>
-              <rect x="14" y="14" width="7" height="7"></rect>
-              <rect x="3" y="14" width="7" height="7"></rect>
-            </svg>
-            <span class="i18n-en">Scan QR</span>
-            <span class="i18n-vi">Quét QR</span>
-          </button>
-
-          <button class="btn btn-secondary btn-copy" onclick="copyAppLink('mactools', this)" title="Copy direct link to MacTools">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
-            </svg>
-            <span class="btn-text">
-              <span class="i18n-en">Copy Link</span>
-              <span class="i18n-vi">Sao chép Link</span>
-            </span>
-          </button>
-        </div>
-
-        <!-- QR Code Popup/Tray -->
-        <div id="qr-mactools" class="qr-panel hidden">
-          <p class="qr-hint">
-            <span class="i18n-en">Scan the QR code with your phone camera to download zip directly:</span>
-            <span class="i18n-vi">Mở camera điện thoại quét mã dưới đây để tải zip trực tiếp:</span>
-          </p>
-          <div class="qr-image-wrapper">
-            <img id="qr-img-mactools" src="" alt="MacTools QR Code" class="qr-code">
-          </div>
-          <p class="qr-url">https://leeorichi.github.io/app-store/mactools/MacTools-latest.zip</p>
-        </div>
-
-        <!-- Changelog Section -->
-        <details class="changelog-details">
-          <summary class="changelog-summary">
-            <span>
-              <span class="i18n-en">📋 View Changelog</span>
-              <span class="i18n-vi">📋 Xem nhật ký cập nhật (Changelog)</span>
-            </span>
-            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </summary>
-          <div class="changelog-content">
-            <div class="release-entry">
-              <span class="release-ver">v1.1.1 (Latest Release)</span>
-              <ul class="i18n-en">
-                 <li>Seamless in-app Auto-Update feature with 1-click install.</li>
-                 <li>Cleaned popover status bar view and optimized system resource footprint.</li>
-                 <li>Direct distribution and OTA updates via Leeorichi App Store.</li>
-                 <li>Universal Binary supporting Apple Silicon (M1-M4) & Intel Macs.</li>
-              </ul>
-              <ul class="i18n-vi">
-                 <li>Tính năng Tự động Cập nhật trực tiếp 1 chạm bên trong ứng dụng (In-app Auto-Update).</li>
-                 <li>Dọn gọn thanh tiêu đề Popover, tối ưu hoá hiệu năng và tiết kiệm tài nguyên.</li>
-                 <li>Phân phối và cập nhật OTA độc quyền qua Leeorichi App Store.</li>
-                 <li>Universal Binary hỗ trợ toàn diện cả Apple Silicon (M1-M4) và Intel.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.1.0</span>
-              <ul class="i18n-en">
-                <li>Integrated OTA Version Check system directly connected to Leeorichi App Store Hub.</li>
-                <li>Added 1-tap "Check Updates" button in About View for immediate version verification.</li>
-                <li>Intuitive progress bar for RAM release and configurable threshold Smart Auto-Clean.</li>
-                <li>Universal Binary supporting both Apple Silicon (M1-M4) and Intel x86_64.</li>
-                <li>Optimized memory process management and instant Clipboard History.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Tích hợp hệ thống OTA Version Check kết nối trực tiếp với Leeorichi App Store Hub.</li>
-                <li>Bổ sung nút "Check Updates" 1 chạm trong About View để kiểm tra phiên bản mới tức thì.</li>
-                <li>Thanh tiến trình trực quan giải phóng RAM và tự động dọn dẹp (Smart Auto-Clean) theo ngưỡng cấu hình.</li>
-                <li>Universal Binary hỗ trợ toàn diện cả chip Apple Silicon (M1-M4) lẫn Intel x86_64.</li>
-                <li>Tối ưu hóa quản lý tiến trình bộ nhớ và lịch sử Clipboard tức thì.</li>
-              </ul>
-            </div>
-            <div class="release-entry">
-              <span class="release-ver">v1.0.0</span>
-              <ul class="i18n-en">
-                <li>Initial release of native menu bar system monitor: real-time free RAM and upload/download speeds.</li>
-                <li>Visual RAM gauge with 1-click Clean Memory functionality.</li>
-                <li>Process Task Manager with Quick Kill for high-memory consumers.</li>
-                <li>Launch at login support via Apple SMAppService native API.</li>
-              </ul>
-              <ul class="i18n-vi">
-                <li>Ra mắt ứng dụng menu bar giám sát trạng thái hệ thống: RAM free, tốc độ mạng upload/download real-time.</li>
-                <li>Bảng đo RAM trực quan, tính năng Clean Memory 1 chạm.</li>
-                <li>Quản lý tiến trình (Task Manager) và Quick Kill các ứng dụng chiếm dụng RAM cao.</li>
-                <li>Khởi động cùng hệ thống macOS qua Apple SMAppService native.</li>
-              </ul>
-            </div>
-          </div>
-        </details>
+        <!-- GitHub Profile Link -->
+        <a href="https://github.com/leeorichi/app-store" target="_blank" rel="noopener" class="nav-icon-link" title="View Source on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+        </a>
       </div>
 
     </div>
+  </nav>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="footer-content">
-        <p>
-          <span class="i18n-en">© 2026 <strong>Leeorichi</strong>. Hosted on GitHub Pages with Fastly Global CDN.</span>
-          <span class="i18n-vi">© 2026 <strong>Leeorichi</strong>. Lưu trữ trên GitHub Pages với Fastly Global CDN.</span>
-        </p>
-        <div class="footer-links">
-          <a href="https://github.com/leeorichi" target="_blank" rel="noopener">GitHub Profile</a>
-          <span class="dot">•</span>
-          <a href="https://github.com/leeorichi/app-store" target="_blank" rel="noopener">App Store Repo</a>
-          <span class="dot">•</span>
-          <a href="reelcast/version.json" target="_blank">ReelCast OTA</a>
-          <span class="dot">•</span>
-          <a href="sync-clipboard/version.json" target="_blank">Sync Clipboard OTA</a>
-          <span class="dot">•</span>
-          <a href="mactools/version.json" target="_blank">MacTools OTA</a>
+  <!-- Main Container -->
+  <main class="main-container">
+
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-badge">
+        <span class="status-dot"></span>
+        <span class="i18n-en">DIRECT OTA DISTRIBUTION • GITHUB EDGE CDN</span>
+        <span class="i18n-vi">PHÂN PHỐI OTA TRỰC TIẾP • GITHUB EDGE CDN</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="i18n-en">Independent software,<br><span class="hero-title-gradient">crafted for performance.</span></span>
+        <span class="i18n-vi">Ứng dụng độc lập,<br><span class="hero-title-gradient">tối ưu cho trải nghiệm mượt mà.</span></span>
+      </h1>
+
+      <p class="hero-subtitle">
+        <span class="i18n-en">High-performance utilities and media tools for Android and macOS. Engineered for speed, privacy, and zero intermediary friction with automated Over-The-Air updates.</span>
+        <span class="i18n-vi">Bộ công cụ tiện ích và truyền thông hiệu năng cao cho Android và macOS. Tối ưu tốc độ, bảo mật và cập nhật Over-The-Air trực tiếp không qua trung gian.</span>
+      </p>
+
+      <div class="hero-highlights">
+        <div class="highlight-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <span class="i18n-en">Direct APK & Universal ZIP</span>
+          <span class="i18n-vi">Tải APK & macOS ZIP trực tiếp</span>
+        </div>
+        <div class="highlight-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span class="i18n-en">Zero Bloatware & Telemetry</span>
+          <span class="i18n-vi">Không quảng cáo, không theo dõi</span>
+        </div>
+        <div class="highlight-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+          <span class="i18n-en">Automated OTA Update Engine</span>
+          <span class="i18n-vi">Cập nhật OTA tự động trong app</span>
         </div>
       </div>
-    </footer>
+    </header>
 
+    <!-- Apps Bento Grid -->
+    <div class="apps-grid" id="appsGrid">
+
+      <!-- APP 1: ReelCast -->
+      <article id="reelcast" class="app-card" data-platforms="android" data-keywords="reelcast video cast stream tv xiaomi chromecast facebook player">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="reelcast/icon.svg" alt="ReelCast Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">ReelCast</h2>
+              <span class="version-pill">v1.1.3</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android & Android TV
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">Video Streaming & Cast</span>
+              <span class="i18n-vi">Truyền phát Video & Cast</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Stream Facebook Reels & Videos directly to <strong>Xiaomi TV, Android TV, and Chromecast</strong> in crisp HD with 1 tap. Features an in-app player with gestures, speed up to 4.0x, and Xianxia themes.</span>
+          <span class="i18n-vi">Truyền phát Facebook Reels & Video lên <strong>Xiaomi TV, Android TV và Chromecast</strong> chất lượng cao HD chỉ 1 chạm. Tích hợp trình phát video với cử chỉ vuốt, tua nhanh tới 4.0x và theme Tiên Hiệp.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">1-Tap Cast</span><span class="i18n-vi">Cast 1 chạm</span></span>
+          <span class="tag-item"><span class="tag-dot"></span>Google Cast Protocol</span>
+          <span class="tag-item"><span class="tag-dot"></span>1080p HD Direct CDN</span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Internal Video Player</span><span class="i18n-vi">Trình phát Video nội bộ</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Double-Tap Seek</span><span class="i18n-vi">Chạm đúp tua nhanh</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Headset Auto-Pause</span><span class="i18n-vi">Tự ngắt khi rút tai nghe</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Screen Awake Lock</span><span class="i18n-vi">Giữ màn hình luôn sáng</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Xianxia Themes</span><span class="i18n-vi">Theme Tiên Hiệp</span></span>
+          <span class="tag-item"><span class="tag-dot"></span>OTA Auto-Update</span>
+        </div>
+
+        <!-- Spec Line -->
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">11.6 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">26/11/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="reelcast/ReelCast-v1.1.3.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.1.3)</span>
+              <span class="i18n-vi">Tải APK (v1.1.3)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('ReelCast v1.1.3', 'reelcast/icon.svg', '/reelcast/ReelCast-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('reelcast', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.3</span>
+                  <span class="timeline-date">26/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>True Immersive Fullscreen: Completely hides status bar and gesture pill for edge-to-edge playback.</li>
+                  <li>Screen Awake Lock: Prevents screen timeout and auto-lock during video playback.</li>
+                  <li>Bluetooth & Headset Auto-Pause: Pauses playback immediately on disconnect.</li>
+                  <li>Direct Open in Facebook: Added 1-tap Facebook icon button in History Detail.</li>
+                  <li>Expanded speeds: Added 2.5x, 3.0x, 3.5x, and 4.0x playback controls.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Trình phát Fullscreen thực thụ: Ẩn hoàn toàn status bar và thanh gesture dưới đáy.</li>
+                  <li>Giữ màn hình luôn sáng: Ngăn màn hình tự tắt hoặc khóa khi đang xem video.</li>
+                  <li>Tự động tạm dừng tai nghe: Lập tức pause video khi ngắt kết nối Bluetooth/tai nghe có dây.</li>
+                  <li>Mở trực tiếp bằng Facebook: Thêm nút icon Facebook cạnh link gốc trong chi tiết lịch sử.</li>
+                  <li>Tốc độ mở rộng: Thêm các mức tua 2.5x, 3.0x, 3.5x, 4.0x.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.2</span>
+                  <span class="timeline-date">24/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Direct unthrottled CDN resolution for TV Cast, eliminating Facebook rate-limiting.</li>
+                  <li>Direct Cast speed initialization via MediaLoadOptions.</li>
+                  <li>3-Launch Offline Grace Policy before enforcing security updates.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Khắc phục triệt để nghẽn mạng Cast TV: Ưu tiên luồng trực tiếp không giới hạn băng thông.</li>
+                  <li>Khởi tạo tốc độ Cast tức thì với đồng bộ động liên tục.</li>
+                  <li>Chính sách dự phòng ngoại tuyến 3 lần trước khi bắt buộc cập nhật an toàn.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">17/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Double-tap seek gestures (rewind/fast-forward 10s with ripple effects).</li>
+                  <li>Built-in Player with swipe brightness/volume and aspect ratio controls.</li>
+                  <li>Smart link validation before regenerating Facebook stream.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Cử chỉ chạm đúp (Double-Tap) tua nhanh 10s kèm hiệu ứng ripple HUD.</li>
+                  <li>Trình phát video trực tiếp trong app với vuốt chỉnh độ sáng/âm lượng.</li>
+                  <li>Tự động kiểm tra link stream còn sống trước khi quét lại từ Facebook.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 2: TiYo2mp3 -->
+      <article id="tiyo2mp3" class="app-card" data-platforms="android" data-keywords="tiyo2mp3 youtube tiktok mp3 music audio extractor sound download shorts">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="tiyo2mp3/icon.svg" alt="TiYo2mp3 Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">TiYo2mp3</h2>
+              <span class="version-pill">v1.0.2</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">YouTube & TikTok to MP3</span>
+              <span class="i18n-vi">Tách MP3 YouTube & TikTok</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Extract and save pure MP3 audio from any <strong>YouTube video, Shorts, and TikTok sound</strong> with 1 tap. Features a rotating vinyl record music player with live animated visualizer.</span>
+          <span class="i18n-vi">Bóc tách và lưu file MP3 âm thanh gốc từ <strong>YouTube, Shorts và nhạc TikTok</strong> chỉ với 1 chạm. Tích hợp máy nghe nhạc đĩa than xoay tròn cùng hiệu ứng sóng nhạc trực quan.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">1-Tap MP3 Extraction</span><span class="i18n-vi">Tách MP3 1 chạm</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Concurrent Chunking (25x)</span><span class="i18n-vi">Tải đa luồng siêu tốc (25x)</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Vinyl Spinning Player</span><span class="i18n-vi">Máy nghe nhạc đĩa than</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Animated Visualizer</span><span class="i18n-vi">Sóng nhạc trực quan</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Public MediaStore Sync</span><span class="i18n-vi">Lưu MediaStore chuẩn</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Deduplication Engine</span><span class="i18n-vi">Dọn file trùng lặp</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Xianxia Themes</span><span class="i18n-vi">Theme Tiên Hiệp</span></span>
+          <span class="tag-item"><span class="tag-dot"></span>OTA Auto-Update</span>
+        </div>
+
+        <!-- Spec Line -->
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">7.6 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">18/11/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="tiyo2mp3/TiYo2mp3-v1.0.2.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.0.2)</span>
+              <span class="i18n-vi">Tải APK (v1.0.2)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('TiYo2mp3 v1.0.2', 'tiyo2mp3/icon.svg', '/tiyo2mp3/TiYo2mp3-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('tiyo2mp3', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.2</span>
+                  <span class="timeline-date">18/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>3-Launch Offline Grace Policy before enforcing security updates.</li>
+                  <li>Unified startup security checks and maintenance mode validation.</li>
+                  <li>100% English UI consistency across all dialogs.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chính sách ngoại tuyến 3 lần trước khi kích hoạt cập nhật bảo mật.</li>
+                  <li>Tự động kiểm tra chế độ bảo trì và tính toàn vẹn khi mở ứng dụng.</li>
+                  <li>Chuẩn hóa ngôn ngữ tiếng Anh đồng nhất cho toàn bộ hộp thoại.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.1</span>
+                  <span class="timeline-date">18/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Accelerated YouTube downloads by 25x via Concurrent HTTP Range Requests chunking.</li>
+                  <li>Fixed cold-start sharing issues from external social apps.</li>
+                  <li>Added Re-download & Overwrite in Track Details to prevent duplicates.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tăng tốc tải YouTube gấp 25 lần nhờ phân đoạn HTTP Range Requests đa luồng.</li>
+                  <li>Khắc phục lỗi chia sẻ cold-start khi ứng dụng chưa mở.</li>
+                  <li>Thêm nút Tải Lại Ghi Đè trực tiếp trong chi tiết bài hát.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 3: Sync Clipboard -->
+      <article id="sync-clipboard" class="app-card" data-platforms="android macos" data-keywords="sync clipboard e2ee encryption cross platform aes macos menu bar android share">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="sync-clipboard/icon.svg" alt="Sync Clipboard Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">Sync Clipboard</h2>
+              <span class="version-pill">v1.0.3</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.78 1.06-1.86.94-2.95-1 .04-2.14.66-2.82 1.45-.58.67-1.09 1.76-.96 2.82 1.11.08 2.21-.54 2.84-1.32z"/>
+                </svg>
+                macOS
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">E2EE Synchronization</span>
+              <span class="i18n-vi">Đồng bộ mã hoá E2EE</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Real-time cross-platform clipboard synchronization with military-grade <strong>End-to-End Encryption (AES-256-GCM)</strong>. Instant 1-tap Android Share Sheet sync, native macOS Menu Bar app, and web dashboard.</span>
+          <span class="i18n-vi">Đồng bộ Clipboard thời gian thực giữa Android, macOS và Web với bảo mật <strong>mã hoá đầu cuối (E2EE)</strong> chuẩn AES-256-GCM. Gửi nhanh qua Android Share Sheet, app macOS Menu Bar native và Web Dashboard.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item"><span class="tag-dot"></span>AES-256-GCM E2EE</span>
+          <span class="tag-item"><span class="tag-dot"></span>Instant FCM v1 Push</span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Android Zero-UI (1-Tap)</span><span class="i18n-vi">Android Zero-UI (1 chạm)</span></span>
+          <span class="tag-item"><span class="tag-dot"></span>macOS Menu Bar Native</span>
+          <span class="tag-item"><span class="tag-dot"></span>Web SPA Client</span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Auto-Expire 10m TTL</span><span class="i18n-vi">Tự xoá 10 phút TTL</span></span>
+          <span class="tag-item"><span class="tag-dot"></span>Universal Binary</span>
+          <span class="tag-item"><span class="tag-dot"></span>OTA Auto-Update</span>
+        </div>
+
+        <!-- Spec Line -->
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">21 MB · 1.4 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android & macOS</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">18/11/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="sync-clipboard/SyncClipboard-v1.0.3.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.0.3)</span>
+              <span class="i18n-vi">Tải APK (v1.0.3)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('Sync Clipboard v1.0.3', 'sync-clipboard/icon.svg', '/sync-clipboard/SyncClipboard-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('sync-clipboard', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Secondary macOS Download -->
+          <div class="actions-secondary-row">
+            <a href="sync-clipboard/SyncClipboard-macOS-universal.zip" class="btn btn-outline btn-secondary-action" download>
+              <svg viewBox="0 0 24 24" fill="currentColor" style="width:14px; height:14px;">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.78 1.06-1.86.94-2.95-1 .04-2.14.66-2.82 1.45-.58.67-1.09 1.76-.96 2.82 1.11.08 2.21-.54 2.84-1.32z"/>
+              </svg>
+              <span>Download macOS App (Universal)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.3</span>
+                  <span class="timeline-date">18/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>3-Launch Offline Grace Policy before enforcing security updates.</li>
+                  <li>Unified startup security checks and maintenance mode validation.</li>
+                  <li>100% English UI consistency across all dialogs.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chính sách ngoại tuyến 3 lần trước khi kích hoạt cập nhật bảo mật.</li>
+                  <li>Tự động kiểm tra chế độ bảo trì và tính toàn vẹn khi mở ứng dụng.</li>
+                  <li>Chuẩn hóa ngôn ngữ tiếng Anh đồng nhất cho toàn bộ hộp thoại.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.2</span>
+                  <span class="timeline-date">17/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Native SF Symbol toolbar icons for macOS app.</li>
+                  <li>Cross-device sync identifier for Android, Web & macOS.</li>
+                  <li>OTA endpoint compatibility harmonization.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thay thế toolbar bằng các icon SF Symbols native trên macOS.</li>
+                  <li>Định danh đồng bộ đa nền tảng cho Android, Web & MacOS.</li>
+                  <li>Tương thích hệ thống cập nhật OTA trực tiếp.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 4: MacTools -->
+      <article id="mactools" class="app-card" data-platforms="macos" data-keywords="mactools macos menu bar system monitor ram auto clean bandwidth task manager clipboard universal apple silicon">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="mactools/icon.svg" alt="MacTools Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">MacTools</h2>
+              <span class="version-pill">v1.1.1</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.78 1.06-1.86.94-2.95-1 .04-2.14.66-2.82 1.45-.58.67-1.09 1.76-.96 2.82 1.11.08 2.21-.54 2.84-1.32z"/>
+                </svg>
+                macOS
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">System Monitor & Utilities</span>
+              <span class="i18n-vi">Giám sát Hệ thống & Tiện ích</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Ultra-lightweight native macOS Menu Bar utility for real-time RAM & bandwidth tracking, intelligent memory auto-cleaning, high-memory process manager, and clipboard history.</span>
+          <span class="i18n-vi">Bộ công cụ macOS Menu Bar native siêu nhẹ, theo dõi RAM và tốc độ mạng real-time, giải phóng bộ nhớ thông minh, quản lý tiến trình chiếm RAM và lịch sử Clipboard đa năng.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item"><span class="tag-dot"></span>Menu Bar Live Status</span>
+          <span class="tag-item"><span class="tag-dot"></span>Smart RAM Auto-Clean</span>
+          <span class="tag-item"><span class="tag-dot"></span>Real-time Bandwidth (↑/↓)</span>
+          <span class="tag-item"><span class="tag-dot"></span>Process Task Manager</span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Clipboard History & Pin</span><span class="i18n-vi">Lịch sử Clipboard & Ghim</span></span>
+          <span class="tag-item"><span class="tag-dot"></span><span class="i18n-en">Launch at Login</span><span class="i18n-vi">Khởi động cùng macOS</span></span>
+          <span class="tag-item"><span class="tag-dot"></span>Universal Binary (M1-M4 & Intel)</span>
+          <span class="tag-item"><span class="tag-dot"></span>In-App 1-Click Auto-Update</span>
+        </div>
+
+        <!-- Spec Line -->
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">1.0 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">macOS 13.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">16/11/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="mactools/MacTools-v1.1.1-macOS-universal.zip" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download macOS App (v1.1.1)</span>
+              <span class="i18n-vi">Tải macOS App (v1.1.1)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('MacTools v1.1.1', 'mactools/icon.svg', '/mactools/MacTools-latest.zip')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('mactools', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.1</span>
+                  <span class="timeline-date">16/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>In-app Auto-Update feature with 1-click install.</li>
+                  <li>Cleaned popover status bar view and optimized system resource footprint.</li>
+                  <li>Direct distribution and OTA updates via Leeorichi App Store.</li>
+                  <li>Universal Binary supporting Apple Silicon (M1-M4) & Intel Macs.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tính năng Tự động Cập nhật trực tiếp 1 chạm bên trong ứng dụng.</li>
+                  <li>Dọn gọn thanh tiêu đề Popover, tối ưu hoá hiệu năng và tiết kiệm tài nguyên.</li>
+                  <li>Universal Binary hỗ trợ toàn diện cả Apple Silicon (M1-M4) và Intel.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">16/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Integrated OTA Version Check connected to Leeorichi App Store.</li>
+                  <li>Configurable threshold Smart Memory Auto-Clean.</li>
+                  <li>Universal Binary support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tích hợp hệ thống OTA Version Check kết nối trực tiếp với App Store Hub.</li>
+                  <li>Tự động dọn dẹp RAM thông minh (Smart Auto-Clean) theo ngưỡng cấu hình.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <!-- Clean QR Code Modal Dialog -->
+  <div id="qrModal" class="modal-backdrop" onclick="onModalBackdropClick(event)">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" onclick="closeQRModal()" aria-label="Close dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header-app">
+        <div class="modal-app-icon">
+          <img id="modalAppIcon" src="" alt="">
+        </div>
+        <h3 id="modalAppTitle" class="modal-app-title">App Name</h3>
+      </div>
+
+      <div class="modal-qr-frame">
+        <img id="modalQrImg" src="" alt="QR Code" class="modal-qr-img">
+      </div>
+
+      <p class="modal-instructions">
+        <span class="i18n-en">Scan with your phone camera to download directly to your device:</span>
+        <span class="i18n-vi">Mở máy ảnh điện thoại quét mã QR bên trên để tải trực tiếp:</span>
+      </p>
+
+      <div class="modal-url-box">
+        <span id="modalUrlText" class="modal-url-text">https://...</span>
+        <button type="button" class="modal-copy-url-btn" onclick="copyModalUrl(this)">
+          <span class="i18n-en">Copy URL</span>
+          <span class="i18n-vi">Chép URL</span>
+        </button>
+      </div>
+    </div>
   </div>
 
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <p>
+          <span class="i18n-en">© 2026 <strong>Leeorichi</strong>. Hosted on GitHub Pages with Fastly Edge CDN.</span>
+          <span class="i18n-vi">© 2026 <strong>Leeorichi</strong>. Lưu trữ trên GitHub Pages với Fastly Edge CDN.</span>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/leeorichi" target="_blank" rel="noopener">GitHub</a>
+        <span class="footer-dot">•</span>
+        <a href="https://github.com/leeorichi/app-store" target="_blank" rel="noopener">App Store Repo</a>
+        <span class="footer-dot">•</span>
+        <a href="reelcast/version.json" target="_blank">ReelCast OTA</a>
+        <span class="footer-dot">•</span>
+        <a href="tiyo2mp3/version.json" target="_blank">TiYo2mp3 OTA</a>
+        <span class="footer-dot">•</span>
+        <a href="sync-clipboard/version.json" target="_blank">Sync Clipboard OTA</a>
+        <span class="footer-dot">•</span>
+        <a href="mactools/version.json" target="_blank">MacTools OTA</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
   <script>
     const baseUrl = window.location.origin + window.location.pathname.replace(/\/$/, '');
+    let activeFilter = 'all';
+    let searchQuery = '';
 
-    // Language Switcher (Default: English 'en', Secondary: Vietnamese 'vi')
+    // Language Controller
     function setLanguage(lang) {
       if (lang !== 'en' && lang !== 'vi') lang = 'en';
       document.documentElement.lang = lang;
-      localStorage.setItem('appstore_lang', lang);
-      document.querySelectorAll('.lang-pill-btn').forEach(btn => {
+      try {
+        localStorage.setItem('appstore_lang', lang);
+      } catch (e) {}
+      document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
       });
     }
 
-    // Initialize Language from preference or default to 'en'
+    // Init Language
     (function initLanguage() {
-      const savedLang = localStorage.getItem('appstore_lang') || 'en';
-      setLanguage(savedLang);
+      let saved = 'en';
+      try {
+        saved = localStorage.getItem('appstore_lang') || 'en';
+      } catch (e) {}
+      setLanguage(saved);
     })();
 
-    function setupQR(imgId, path) {
-      const img = document.getElementById(imgId);
-      if (img) {
-        img.src = 'https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=10&data=' + encodeURIComponent(baseUrl + path);
+    // Platform Filter
+    function filterPlatform(platform) {
+      activeFilter = platform;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === platform);
+      });
+      applyAppFilters();
+    }
+
+    // Search Filter
+    function filterSearch(query) {
+      searchQuery = (query || '').toLowerCase().trim();
+      applyAppFilters();
+    }
+
+    // Apply combined filters
+    function applyAppFilters() {
+      const cards = document.querySelectorAll('.app-card');
+      cards.forEach(card => {
+        const platforms = (card.getAttribute('data-platforms') || '').split(' ');
+        const matchesPlatform = (activeFilter === 'all') || platforms.includes(activeFilter);
+        
+        let matchesSearch = true;
+        if (searchQuery) {
+          const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
+          const text = card.textContent.toLowerCase();
+          matchesSearch = keywords.includes(searchQuery) || text.includes(searchQuery);
+        }
+
+        if (matchesPlatform && matchesSearch) {
+          card.classList.remove('is-hidden');
+        } else {
+          card.classList.add('is-hidden');
+        }
+      });
+    }
+
+    // Modal Controller
+    function openQRModal(appTitle, iconSrc, downloadRelPath) {
+      const fullUrl = baseUrl + downloadRelPath;
+      const modal = document.getElementById('qrModal');
+      const titleEl = document.getElementById('modalAppTitle');
+      const iconEl = document.getElementById('modalAppIcon');
+      const qrEl = document.getElementById('modalQrImg');
+      const urlEl = document.getElementById('modalUrlText');
+
+      titleEl.textContent = appTitle;
+      iconEl.src = iconSrc;
+      urlEl.textContent = fullUrl;
+      urlEl.dataset.copyValue = fullUrl;
+      
+      // High-resolution crisp QR Code
+      qrEl.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=12&data=' + encodeURIComponent(fullUrl);
+
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeQRModal() {
+      const modal = document.getElementById('qrModal');
+      modal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+
+    function onModalBackdropClick(e) {
+      if (e.target.id === 'qrModal') {
+        closeQRModal();
       }
     }
 
-    setupQR('qr-img-reelcast', '/reelcast/ReelCast-latest.apk');
-    setupQR('qr-img-sync-clipboard', '/sync-clipboard/SyncClipboard-latest.apk');
-    setupQR('qr-img-mactools', '/mactools/MacTools-latest.zip');
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeQRModal();
+    });
 
-    function toggleQR(panelId) {
-      const panel = document.getElementById(panelId);
-      if (panel) {
-        panel.classList.toggle('hidden');
-      }
-    }
-
+    // Copy App Anchor Link
     function copyAppLink(appId, btn) {
-      const shareUrl = window.location.origin + window.location.pathname.replace(/\/$/, '') + '/#' + appId;
+      const shareUrl = baseUrl + '/#' + appId;
       const isVi = document.documentElement.lang === 'vi';
       const onCopied = () => {
-        const textSpan = btn.querySelector('.btn-text');
-        if (textSpan) {
-          const originalHTML = textSpan.innerHTML;
-          textSpan.textContent = isVi ? '✓ Đã chép!' : '✓ Copied!';
-          btn.classList.add('copied');
-          setTimeout(() => {
-            textSpan.innerHTML = originalHTML;
-            btn.classList.remove('copied');
-          }, 2000);
-        }
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.classList.remove('copied');
+        }, 1800);
       };
 
       if (navigator.clipboard && window.isSecureContext) {
@@ -918,6 +920,30 @@
       }
     }
 
+    // Copy Modal Direct URL
+    function copyModalUrl(btn) {
+      const urlEl = document.getElementById('modalUrlText');
+      const text = urlEl.dataset.copyValue || urlEl.textContent;
+      const isVi = document.documentElement.lang === 'vi';
+      const originalText = btn.innerHTML;
+      
+      const onCopied = () => {
+        btn.textContent = isVi ? '✓ Đã chép!' : '✓ Copied!';
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+        }, 1800);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onCopied).catch(() => {
+          fallbackCopy(text, onCopied);
+        });
+      } else {
+        fallbackCopy(text, onCopied);
+      }
+    }
+
+    // Fallback copy for legacy environments
     function fallbackCopy(text, callback) {
       const textArea = document.createElement('textarea');
       textArea.value = text;
