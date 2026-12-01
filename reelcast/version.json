@@ -1,11 +1,11 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.4",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.4.apk",
+  "versionCode": 23,
+  "versionName": "1.1.5",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.5.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• New Cast App Logo: Replaced default launcher icon with a custom Cast adaptive icon.\n• Pinned List Compact Badge: Pinned items now display a clean pin icon only.\n• 3-Zone Fullscreen Gestures: Left third for brightness & double-tap rewind (<<), middle third neutral for swipe (tap/double-tap play-pause), right third for volume & double-tap forward (>>).\n• Cleaner Player Controls: Replaced Cast text button with Cast icon and moved Fullscreen toggle next to the bottom time bar.",
+  "changelog": "• High-Speed MP4 Video Downloader: Added a 1-tap multi-connection HTTP Range downloader (up to 8 parallel chunks) in History Detail to save videos directly to Downloads/ReelCast.\n• Firebase Auth & Cloud History (50 Items): Sign in with Google SSO or Email/Password in Settings to store up to 50 videos centrally on Firebase.\n• Background Audio & Sleep Timer: Listen with screen off via foreground media service, set sleep timers (auto-disables keep-screen-on on pause), and display 4-corner Clock + Estimated End Time overlay.\n• 4 Modern Dark Themes & UI Polish: Added Obsidian Carbon, OLED Pitch Black, Nordic Slate, and Espresso Noir themes, pull-to-refresh history, and edge-tuned 22% swipe gestures.",
   "forceUpdate": false,
   "releaseDate": "2026-12-01",
-  "fileSize": "11.5 MB",
+  "fileSize": "14.0 MB",
   "minSdkVersion": 24
 }
