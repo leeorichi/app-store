@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "1.1.3",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.3.apk",
+  "versionCode": 22,
+  "versionName": "1.1.4",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.4.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• True Immersive Fullscreen Player: Completely hides both top status bar and bottom navigation/gesture bar for edge-to-edge video playback.\n• Screen Awake Lock: Prevents screen timeout and auto-lock while watching video in fullscreen.\n• Smart Bluetooth & Headset Auto-Pause: Immediately pauses video playback whenever Bluetooth or wired headphones disconnect.\n• Direct Open in Facebook: Added a 1-tap Facebook icon button next to the Original Facebook Link in History Detail.",
+  "changelog": "• New Cast App Logo: Replaced default launcher icon with a custom Cast adaptive icon.\n• Pinned List Compact Badge: Pinned items now display a clean pin icon only.\n• 3-Zone Fullscreen Gestures: Left third for brightness & double-tap rewind (<<), middle third neutral for swipe (tap/double-tap play-pause), right third for volume & double-tap forward (>>).\n• Cleaner Player Controls: Replaced Cast text button with Cast icon and moved Fullscreen toggle next to the bottom time bar.",
   "forceUpdate": false,
-  "releaseDate": "2026-11-26",
-  "fileSize": "11.6 MB",
+  "releaseDate": "2026-12-01",
+  "fileSize": "11.5 MB",
   "minSdkVersion": 24
 }
