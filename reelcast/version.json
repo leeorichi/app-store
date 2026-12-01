@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "1.1.5",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.5.apk",
+  "versionCode": 24,
+  "versionName": "1.1.6",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.6.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• High-Speed MP4 Video Downloader: Added a 1-tap multi-connection HTTP Range downloader (up to 8 parallel chunks) in History Detail to save videos directly to Downloads/ReelCast.\n• Firebase Auth & Cloud History (50 Items): Sign in with Google SSO or Email/Password in Settings to store up to 50 videos centrally on Firebase.\n• Background Audio & Sleep Timer: Listen with screen off via foreground media service, set sleep timers (auto-disables keep-screen-on on pause), and display 4-corner Clock + Estimated End Time overlay.\n• 4 Modern Dark Themes & UI Polish: Added Obsidian Carbon, OLED Pitch Black, Nordic Slate, and Espresso Noir themes, pull-to-refresh history, and edge-tuned 22% swipe gestures.",
-  "forceUpdate": false,
+  "changelog": "• Mandatory Sign-In: Sign in via Google SSO or Email/Password is now required to access ReelCast and sync your 50-item library.\n• Smart Force Update: Force update is enforced on app relaunch while allowing temporary deferral during an active session.\n• High-Speed MP4 Downloader & Full v1.1.5 Suite: Multi-chunk HTTP Range downloader, Background Audio, Sleep Timer, 4-corner Clock/End-Time overlay, and 4 modern Dark Themes.",
+  "forceUpdate": true,
   "releaseDate": "2026-12-01",
   "fileSize": "14.0 MB",
   "minSdkVersion": 24
