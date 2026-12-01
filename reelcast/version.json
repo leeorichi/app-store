@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "1.1.7",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.7.apk",
+  "versionCode": 26,
+  "versionName": "1.1.8",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.8.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• Mandatory Sign-In & Force Update Verification Release (v1.1.7).\n• Includes High-Speed Multi-Chunk MP4 Downloader, Firebase Cloud Library (50 items), Background Audio, Sleep Timer, 4-Corner Clock Overlay, and 4 Modern Dark Themes.",
+  "changelog": "• Facebook Light & Facebook Dark Themes: Added two familiar Facebook-inspired themes in Settings.\n• Mandatory Sign-In & Next-Launch Force Update: Seamless Google SSO / Email-Password sign-in, plus High-Speed MP4 Downloader, Background Audio, Sleep Timer, and 4-Corner Clock Overlay.",
   "forceUpdate": true,
   "releaseDate": "2026-12-01",
   "fileSize": "14.0 MB",
