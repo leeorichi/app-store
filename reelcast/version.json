@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "1.1.8",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.8.apk",
+  "versionCode": 27,
+  "versionName": "1.1.9",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.1.9.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• Facebook Light & Facebook Dark Themes: Added two familiar Facebook-inspired themes in Settings.\n• Mandatory Sign-In & Next-Launch Force Update: Seamless Google SSO / Email-Password sign-in, plus High-Speed MP4 Downloader, Background Audio, Sleep Timer, and 4-Corner Clock Overlay.",
+  "changelog": "• Instant History Watch-Time Sync: Fixed playback progress not updating immediately when exiting the internal player back to the history list.\n• Faster History Refresh & Smooth Reload Effects: Added in-memory caching, DiffUtil partial updates, hairline loading bar, pulsing skeleton cards, and smooth list settle animations.\n• Includes Facebook Light/Dark themes, High-Speed MP4 Downloader, Mandatory Sign-In, and Next-Launch Force Update.",
   "forceUpdate": true,
-  "releaseDate": "2026-12-01",
+  "releaseDate": "2026-12-05",
   "fileSize": "14.0 MB",
   "minSdkVersion": 24
 }
