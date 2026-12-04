@@ -1,11 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://leeorichi.github.io/app-store/tiyo2mp3/TiYo2mp3-v1.0.2.apk",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://leeorichi.github.io/app-store/tiyo2mp3/TiYo2mp3-v1.0.3.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/tiyo2mp3/TiYo2mp3-latest.apk",
-  "changelog": "• 3-Launch Offline Grace Policy & Mandatory Update: Allows up to 3 offline launches if update or maintenance servers are unreachable; strictly enforces an unbypassable update dialog on the 4th launch.\n• Unified Startup Security Check: Automatically checks system maintenance status and minimum allowed versions at launch.\n• 100% English UI consistency across all dialogs, notifications, and update prompts.",
+  "changelog": "• Real Standard CBR MP3 Conversion: Transcodes downloaded audio into genuine 192kbps 44.1kHz Stereo MP3 with ID3v2.3 tags and full MediaStore metadata (IS_MUSIC, DURATION), fixing import issues in video editors like LightCut and Wink.\n• Fixed Pause-to-Play Resume Bug: Resolved AudioFocus conflict and playback state handling so Play reliably resumes after pausing.\n• Active Track Deletion with Confirmation: Enabled deleting even the currently playing track with a confirmation prompt.\n• 5 New Modern Themes: Added Obsidian Mono, Nordic Slate, Sunset Copper, Sage Paper, and Rose Velvet with theme-aware player accents.",
   "forceUpdate": false,
-  "releaseDate": "2026-11-18",
-  "fileSize": "7.6 MB",
+  "releaseDate": "2026-12-05",
+  "fileSize": "9.6 MB",
   "minSdkVersion": 24
 }
