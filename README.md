@@ -38,6 +38,11 @@ app-store/
     ├── TiYo2mp3-v1.0.2.apk              # Versioned APK
     ├── TiYo2mp3-latest.apk              # Latest APK permanent link
     └── icon.svg                         # Vector Icon
+└── tvdimmer/                            # Project 5: TV Dimmer (Android TV Overlay & HUD)
+    ├── version.json                     # OTA Update API endpoint for TV Dimmer
+    ├── TvDimmer-v1.5.apk                # Versioned APK
+    ├── TvDimmer-latest.apk              # Latest APK permanent link
+    └── icon.svg                         # Vector Icon
 ```
 
 ---
@@ -59,6 +64,11 @@ app-store/
 - **Latest App Download (ZIP):** `https://leeorichi.github.io/app-store/mactools/MacTools-latest.zip`
 - **Universal App (M-Series & Intel):** `https://leeorichi.github.io/app-store/mactools/MacTools-v1.1.1-macOS-universal.zip`
 
+### 4. TV Dimmer (Android TV)
+- **Showcase Link:** `https://leeorichi.github.io/app-store/#tvdimmer`
+- **Version Endpoint:** `https://leeorichi.github.io/app-store/tvdimmer/version.json`
+- **Latest APK Download:** `https://leeorichi.github.io/app-store/tvdimmer/TvDimmer-latest.apk`
+
 ---
 
 ## 📱 Apps Overview
@@ -69,6 +79,7 @@ app-store/
 | **TiYo2mp3** | Android | `v1.0.2` | [#tiyo2mp3](https://leeorichi.github.io/app-store/#tiyo2mp3) | [Tải APK](https://leeorichi.github.io/app-store/tiyo2mp3/TiYo2mp3-latest.apk) |
 | **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.github.io/app-store/#sync-clipboard) | [Tải APK](https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-macOS-universal.zip) |
 | **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.github.io/app-store/#mactools) | [Tải macOS ZIP](https://leeorichi.github.io/app-store/mactools/MacTools-latest.zip) |
+| **TV Dimmer** | Android TV | `v1.5` | [#tvdimmer](https://leeorichi.github.io/app-store/#tvdimmer) | [Tải APK](https://leeorichi.github.io/app-store/tvdimmer/TvDimmer-latest.apk) |
 
 ---
 
