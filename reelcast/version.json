@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "1.2.2",
-  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.2.2.apk",
+  "versionCode": 31,
+  "versionName": "1.2.3",
+  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.2.3.apk",
   "downloadUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk",
-  "changelog": "• Real-Time Two-Way History Sync (TV ↔ Phone): Uses foreground Firestore snapshot listeners so newly shared videos, pins, deletes, and watch progress update automatically across devices without manual Reload.\n• Live 15s Playback Progress Sync: Fixed debounce starvation during playback — now syncs smoothly every 15s while watching plus immediately on pause/exit.\n• Conflict-Safe Free-Tier Design: Preserves active playback progress during incoming updates and disconnects listeners in background to stay well within Firebase Spark Free Tier limits.",
+  "changelog": "• Multi-Device History Protection (Atomic Transactions): Replaced full-list cloud overwrites with Firestore atomic delta transactions (runTransaction) and Source.SERVER startup sync so opening another device with an older cache can never wipe newly added videos.\n• Batched Thumbnail & Throttled Progress Sync: Refreshed thumbnail URLs are batched over 10s and merged as safe per-item deltas; watch progress stays throttled at 15s and preserves live playback during remote updates.",
   "forceUpdate": true,
   "releaseDate": "2026-12-05",
   "fileSize": "5.1 MB",
