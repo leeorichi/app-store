@@ -314,6 +314,94 @@ html[lang="vi"] .i18n-en {
 }
 
 /* ==========================================================================
+   Leeorichi Appstore Client Banner
+   ========================================================================== */
+.store-app-banner {
+  background: linear-gradient(135deg, #141418 0%, #101013 100%);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-xl);
+  padding: 26px 28px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  scroll-margin-top: 80px;
+  transition: border-color var(--transition-normal), background-color var(--transition-normal);
+}
+
+.store-app-banner:hover {
+  border-color: var(--border-highlight);
+}
+
+.store-app-banner:target {
+  border-color: var(--border-active);
+  box-shadow: 0 0 0 1px var(--border-active);
+}
+
+.store-banner-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.store-banner-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.store-banner-icon {
+  width: 58px;
+  height: 58px;
+}
+
+.store-banner-title-group {
+  flex: 1;
+  min-width: 0;
+}
+
+.store-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: var(--radius-full);
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34D399;
+  line-height: 1.4;
+}
+
+.store-banner-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.store-banner-tags {
+  margin-bottom: 0;
+}
+
+.store-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.store-download-btn {
+  flex: none;
+  padding: 12px 20px;
+}
+
+.store-banner-secondary-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ==========================================================================
    Apps Grid & Cards
    ========================================================================== */
 .apps-grid {
@@ -885,7 +973,7 @@ details[open] .toggle-arrow {
 .site-footer {
   border-top: 1px solid var(--border-subtle);
   background: var(--bg-canvas);
-  padding: 36px 24px;
+  padding: 32px 24px;
 }
 
 .footer-container {
@@ -893,46 +981,33 @@ details[open] .toggle-arrow {
   margin: 0 auto;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
 }
 
-.footer-left {
-  font-size: 0.82rem;
+.footer-copy {
+  font-size: 0.84rem;
   color: var(--text-tertiary);
 }
 
-.footer-left strong {
+.footer-copy strong {
   color: var(--text-secondary);
-}
-
-.footer-links {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  font-size: 0.82rem;
-  flex-wrap: wrap;
-}
-
-.footer-links a {
-  color: var(--text-secondary);
-  text-decoration: none;
-  transition: color var(--transition-fast);
-}
-
-.footer-links a:hover {
-  color: var(--accent-white);
-}
-
-.footer-dot {
-  color: var(--border-default);
 }
 
 /* ==========================================================================
    Responsive Adaptations
    ========================================================================== */
 @media (max-width: 960px) {
+  .store-app-banner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .store-banner-actions {
+    width: 100%;
+  }
+  .store-download-btn {
+    flex: 1;
+  }
   .apps-grid {
     grid-template-columns: 1fr;
   }

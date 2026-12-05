@@ -2,11 +2,10 @@
 
 Personal Multi-Platform App Showcase, Direct Distribution & Over-The-Air (OTA) Serverless Hub (Android & macOS).
 
-Hosted globally via **GitHub Pages** with Fastly Edge CDN.
+Hosted globally via **Cloudflare Pages**.
 
 ## 🌐 Live Web Showcase
-👉 **Custom Domain:** **[https://leeorichi.is-a.dev](https://leeorichi.is-a.dev)**  
-👉 **GitHub Pages Origin:** **[https://leeorichi.github.io/app-store/](https://leeorichi.github.io/app-store/)**
+👉 **Official Domain:** **[https://leeorichi.pages.dev/](https://leeorichi.pages.dev/)**
 
 ---
 
@@ -16,6 +15,13 @@ Hosted globally via **GitHub Pages** with Fastly Edge CDN.
 app-store/
 ├── index.html                           # Showcase Landing Page & Mini App Store
 ├── style.css                            # Modern Glassmorphic Dark UI
+├── favicon.svg                          # Synced Brand Logo (Web & Appstore)
+├── apps.json                            # Dynamic Catalog API for Leeorichi Appstore
+├── appstore/                            # Official Android Appstore Client
+│   ├── version.json                     # Self-OTA Endpoint for Leeorichi Appstore
+│   ├── LeeorichiAppStore-v1.0.0.apk     # Versioned APK
+│   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
+│   └── icon.svg                         # Synced Vector Icon
 ├── reelcast/                            # Project 1: ReelCast (Android & Android TV)
 │   ├── version.json                     # OTA Update API endpoint for ReelCast
 │   ├── ReelCast-v1.2.2.apk              # Versioned APK
@@ -33,11 +39,11 @@ app-store/
 │   ├── MacTools-latest.zip              # Latest ZIP permanent link
 │   ├── MacTools-macOS-universal.zip     # Universal Binary permanent alias
 │   └── icon.svg                         # Vector Icon
-└── tiyo2mp3/                            # Project 4: TiYo2mp3 (Android Media Downloader)
-    ├── version.json                     # OTA Update API endpoint for TiYo2mp3
-    ├── TiYo2mp3-v1.0.3.apk              # Versioned APK
-    ├── TiYo2mp3-latest.apk              # Latest APK permanent link
-    └── icon.svg                         # Vector Icon
+├── tiyo2mp3/                            # Project 4: TiYo2mp3 (Android Media Downloader)
+│   ├── version.json                     # OTA Update API endpoint for TiYo2mp3
+│   ├── TiYo2mp3-v1.0.3.apk              # Versioned APK
+│   ├── TiYo2mp3-latest.apk              # Latest APK permanent link
+│   └── icon.svg                         # Vector Icon
 └── tvdimmer/                            # Project 5: TV Dimmer (Android TV Overlay & HUD)
     ├── version.json                     # OTA Update API endpoint for TV Dimmer
     ├── TvDimmer-v1.5.apk                # Versioned APK
@@ -49,25 +55,34 @@ app-store/
 
 ## 📡 OTA Endpoints
 
+### 0. Leeorichi Appstore (Android & Android TV)
+- **Catalog Endpoint:** `https://leeorichi.pages.dev/apps.json`
+- **Version Endpoint:** `https://leeorichi.pages.dev/appstore/version.json`
+- **Latest APK Download:** `https://leeorichi.pages.dev/appstore/LeeorichiAppStore-latest.apk`
+
 ### 1. ReelCast (Android & Android TV)
-- **Version Endpoint:** `https://leeorichi.github.io/app-store/reelcast/version.json`
-- **Latest APK Download:** `https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk`
+- **Version Endpoint:** `https://leeorichi.pages.dev/reelcast/version.json`
+- **Latest APK Download:** `https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk`
 
 ### 2. Sync Clipboard (Android & macOS)
-- **Version Endpoint:** `https://leeorichi.github.io/app-store/sync-clipboard/version.json`
-- **Latest APK Download:** `https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-latest.apk`
-- **macOS Universal App:** `https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-macOS-universal.zip`
+- **Version Endpoint:** `https://leeorichi.pages.dev/sync-clipboard/version.json`
+- **Latest APK Download:** `https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk`
+- **macOS Universal App:** `https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip`
 
 ### 3. MacTools (macOS 13+)
-- **Showcase Link:** `https://leeorichi.github.io/app-store/#mactools`
-- **Version Endpoint:** `https://leeorichi.github.io/app-store/mactools/version.json`
-- **Latest App Download (ZIP):** `https://leeorichi.github.io/app-store/mactools/MacTools-latest.zip`
-- **Universal App (M-Series & Intel):** `https://leeorichi.github.io/app-store/mactools/MacTools-v1.1.1-macOS-universal.zip`
+- **Showcase Link:** `https://leeorichi.pages.dev/#mactools`
+- **Version Endpoint:** `https://leeorichi.pages.dev/mactools/version.json`
+- **Latest App Download (ZIP):** `https://leeorichi.pages.dev/mactools/MacTools-latest.zip`
+- **Universal App (M-Series & Intel):** `https://leeorichi.pages.dev/mactools/MacTools-v1.1.1-macOS-universal.zip`
 
-### 4. TV Dimmer (Android TV)
-- **Showcase Link:** `https://leeorichi.github.io/app-store/#tvdimmer`
-- **Version Endpoint:** `https://leeorichi.github.io/app-store/tvdimmer/version.json`
-- **Latest APK Download:** `https://leeorichi.github.io/app-store/tvdimmer/TvDimmer-latest.apk`
+### 4. TiYo2mp3 (Android)
+- **Version Endpoint:** `https://leeorichi.pages.dev/tiyo2mp3/version.json`
+- **Latest APK Download:** `https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk`
+
+### 5. TV Dimmer (Android TV)
+- **Showcase Link:** `https://leeorichi.pages.dev/#tvdimmer`
+- **Version Endpoint:** `https://leeorichi.pages.dev/tvdimmer/version.json`
+- **Latest APK Download:** `https://leeorichi.pages.dev/tvdimmer/TvDimmer-latest.apk`
 
 ---
 
@@ -75,11 +90,12 @@ app-store/
 
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **ReelCast** | Android / TV | `v1.2.2` | [#reelcast](https://leeorichi.github.io/app-store/#reelcast) | [Tải APK](https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk) |
-| **TiYo2mp3** | Android | `v1.0.3` | [#tiyo2mp3](https://leeorichi.github.io/app-store/#tiyo2mp3) | [Tải APK](https://leeorichi.github.io/app-store/tiyo2mp3/TiYo2mp3-latest.apk) |
-| **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.github.io/app-store/#sync-clipboard) | [Tải APK](https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.github.io/app-store/sync-clipboard/SyncClipboard-macOS-universal.zip) |
-| **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.github.io/app-store/#mactools) | [Tải macOS ZIP](https://leeorichi.github.io/app-store/mactools/MacTools-latest.zip) |
-| **TV Dimmer** | Android TV | `v1.5` | [#tvdimmer](https://leeorichi.github.io/app-store/#tvdimmer) | [Tải APK](https://leeorichi.github.io/app-store/tvdimmer/TvDimmer-latest.apk) |
+| **Leeorichi Appstore** | Android / TV | `v1.0.0` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://leeorichi.pages.dev/appstore/LeeorichiAppStore-latest.apk) |
+| **ReelCast** | Android / TV | `v1.2.2` | [#reelcast](https://leeorichi.pages.dev/#reelcast) | [Tải APK](https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk) |
+| **TiYo2mp3** | Android | `v1.0.3` | [#tiyo2mp3](https://leeorichi.pages.dev/#tiyo2mp3) | [Tải APK](https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk) |
+| **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.pages.dev/#sync-clipboard) | [Tải APK](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip) |
+| **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.pages.dev/#mactools) | [Tải macOS ZIP](https://leeorichi.pages.dev/mactools/MacTools-latest.zip) |
+| **TV Dimmer** | Android TV | `v1.5` | [#tvdimmer](https://leeorichi.pages.dev/#tvdimmer) | [Tải APK](https://leeorichi.pages.dev/tvdimmer/TvDimmer-latest.apk) |
 
 ---
 
@@ -98,5 +114,5 @@ app-store/
 2. **Add a Brand New App:**
    - Create a new directory, e.g. `myapp/`.
    - Add `version.json`, release binaries (`.apk` or `.zip`), and `icon.svg`.
-   - Add a new App Card inside `index.html`.
+   - Add the app entry to `apps.json` (for Leeorichi Appstore) and add an App Card inside `index.html`.
    - Commit & push.

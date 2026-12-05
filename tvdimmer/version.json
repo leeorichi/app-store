@@ -1,8 +1,8 @@
 {
   "versionCode": 6,
   "versionName": "1.5",
-  "apkUrl": "https://leeorichi.github.io/app-store/tvdimmer/TvDimmer-v1.5.apk",
-  "downloadUrl": "https://leeorichi.github.io/app-store/tvdimmer/TvDimmer-latest.apk",
+  "apkUrl": "https://leeorichi.pages.dev/tvdimmer/TvDimmer-v1.5.apk",
+  "downloadUrl": "https://leeorichi.pages.dev/tvdimmer/TvDimmer-latest.apk",
   "changelog": "• Persistent Player OSD Protection: Keeps anti-banding overlay active whenever seekbars or player menus remain open on SmartTube and video apps, then auto-hides cleanly when dismissed.\n• Live Clock & Network Speed HUD: 6 selectable screen corners/edges with real-time KB/s & MB/s monitor.\n• Mandatory Permission Setup & Cast Auto-Hide: Dedicated 3-permission setup gate plus Chromecast/Miracast auto-hide with configurable OSD delay (default 6s).",
   "forceUpdate": false,
   "releaseDate": "2026-12-04",

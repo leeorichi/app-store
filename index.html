@@ -5,11 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Leeorichi Apps — Direct Downloads & OTA Updates</title>
   <meta name="description" content="Direct Android APK and macOS Universal downloads with built-in OTA updates.">
+  <link rel="canonical" href="https://leeorichi.pages.dev/">
+  <meta property="og:url" content="https://leeorichi.pages.dev/">
+  <meta property="og:title" content="Leeorichi Apps — Direct Downloads & OTA Updates">
+  <meta property="og:description" content="Download Leeorichi Appstore APK and direct Android & macOS apps with built-in OTA updates.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261201">
+  <link rel="stylesheet" href="style.css?v=20261205">
 </head>
 <body>
 
@@ -30,11 +34,11 @@
         <button type="button" class="filter-btn active" data-filter="all" onclick="filterPlatform('all')">
           <span class="i18n-en">All Apps</span>
           <span class="i18n-vi">Tất cả</span>
-          <span class="filter-count">4</span>
+          <span class="filter-count">5</span>
         </button>
         <button type="button" class="filter-btn" data-filter="android" onclick="filterPlatform('android')">
           Android
-          <span class="filter-count">3</span>
+          <span class="filter-count">4</span>
         </button>
         <button type="button" class="filter-btn" data-filter="macos" onclick="filterPlatform('macos')">
           macOS
@@ -84,6 +88,81 @@
         <span class="i18n-vi">Tải trực tiếp APK Android và ứng dụng macOS Universal, hỗ trợ cập nhật OTA trong app.</span>
       </p>
     </header>
+
+    <!-- Dedicated Leeorichi Appstore Client Download Section -->
+    <section id="leeorichi-appstore" class="store-app-banner">
+      <div class="store-banner-info">
+        <div class="store-banner-header">
+          <div class="app-icon-container store-banner-icon">
+            <img src="appstore/icon.svg" alt="Leeorichi Appstore Logo" class="app-icon-img">
+          </div>
+          <div class="store-banner-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">Leeorichi Appstore</h2>
+              <span class="version-pill">v1.0.0</span>
+              <span class="store-badge">
+                <span class="i18n-en">Official Android Client</span>
+                <span class="i18n-vi">Ứng dụng Store chính thức</span>
+              </span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android &amp; Android TV
+              </span>
+              <span class="meta-separator">•</span>
+              <span>1.8 MB</span>
+              <span class="meta-separator">•</span>
+              <span>Android 7.0+</span>
+              <span class="meta-separator">•</span>
+              <span>05/12/2026</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="store-banner-desc">
+          <span class="i18n-en">Install and update all Leeorichi Android &amp; Android TV apps directly inside one lightweight native app — no browser downloads needed. Automatically detects installed versions and updates in-app.</span>
+          <span class="i18n-vi">Tải và cài đặt trực tiếp tất cả ứng dụng Leeorichi cho Android &amp; Android TV ngay bên trong app mà không cần tải qua trình duyệt. Tự động nhận diện phiên bản đang cài và cập nhật 1 chạm.</span>
+        </p>
+
+        <div class="tag-list store-banner-tags">
+          <span class="tag-item"><span class="i18n-en">In-App APK Installer</span><span class="i18n-vi">Cài APK trực tiếp</span></span>
+          <span class="tag-item"><span class="i18n-en">Auto Version Check</span><span class="i18n-vi">Kiểm tra bản mới tự động</span></span>
+          <span class="tag-item">Android TV D-pad</span>
+          <span class="tag-item">Self-OTA</span>
+        </div>
+      </div>
+
+      <div class="store-banner-actions">
+        <a href="appstore/LeeorichiAppStore-v1.0.0.apk" class="btn btn-solid-primary store-download-btn" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          <span class="i18n-en">Download Leeorichi Appstore (v1.0.0)</span>
+          <span class="i18n-vi">Tải Leeorichi Appstore (v1.0.0)</span>
+        </a>
+
+        <div class="store-banner-secondary-btns">
+          <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('Leeorichi Appstore v1.0.0', 'appstore/icon.svg', '/appstore/LeeorichiAppStore-latest.apk')" title="Scan QR Code">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+          </button>
+
+          <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('leeorichi-appstore', this)" title="Copy Link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
 
     <!-- Apps Bento Grid -->
     <div class="apps-grid" id="appsGrid">
@@ -1010,30 +1089,15 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-container">
-      <div class="footer-left">
-        <p>© 2026 <strong>Leeorichi</strong></p>
-      </div>
-      <div class="footer-links">
-        <a href="https://github.com/leeorichi" target="_blank" rel="noopener">GitHub</a>
-        <span class="footer-dot">•</span>
-        <a href="https://github.com/leeorichi/app-store" target="_blank" rel="noopener">App Store Repo</a>
-        <span class="footer-dot">•</span>
-        <a href="reelcast/version.json" target="_blank">ReelCast OTA</a>
-        <span class="footer-dot">•</span>
-        <a href="tiyo2mp3/version.json" target="_blank">TiYo2mp3 OTA</a>
-        <span class="footer-dot">•</span>
-        <a href="sync-clipboard/version.json" target="_blank">Sync Clipboard OTA</a>
-        <span class="footer-dot">•</span>
-        <a href="mactools/version.json" target="_blank">MacTools OTA</a>
-        <span class="footer-dot">•</span>
-        <a href="tvdimmer/version.json" target="_blank">TV Dimmer OTA</a>
-      </div>
+      <p class="footer-copy">© 2026 <strong>Leeorichi</strong></p>
     </div>
   </footer>
 
   <!-- Scripts -->
   <script>
-    const baseUrl = window.location.origin + window.location.pathname.replace(/\/$/, '');
+    const baseUrl = window.location.protocol === 'file:'
+      ? 'https://leeorichi.pages.dev'
+      : window.location.origin + window.location.pathname.replace(/\/$/, '');
     let activeFilter = 'all';
     let searchQuery = '';
 

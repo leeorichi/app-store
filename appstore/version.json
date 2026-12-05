@@ -1,0 +1,11 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://leeorichi.pages.dev/appstore/LeeorichiAppStore-v1.0.0.apk",
+  "downloadUrl": "https://leeorichi.pages.dev/appstore/LeeorichiAppStore-latest.apk",
+  "changelog": "• Initial release of Leeorichi Appstore (Android & Android TV).\n• Browse, download with live progress/speed, and install or update all Leeorichi apps directly inside the app without a browser.\n• Automatic local version detection, self-OTA update banner, and instant English / Vietnamese language switching.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-05",
+  "fileSize": "1.8 MB",
+  "minSdkVersion": 24
+}
