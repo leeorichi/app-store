@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.2.3",
-  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.2.3.apk",
+  "versionCode": 32,
+  "versionName": "1.2.4",
+  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.2.4.apk",
   "downloadUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk",
-  "changelog": "• Multi-Device History Protection (Atomic Transactions): Replaced full-list cloud overwrites with Firestore atomic delta transactions (runTransaction) and Source.SERVER startup sync so opening another device with an older cache can never wipe newly added videos.\n• Batched Thumbnail & Throttled Progress Sync: Refreshed thumbnail URLs are batched over 10s and merged as safe per-item deltas; watch progress stays throttled at 15s and preserves live playback during remote updates.",
+  "changelog": "• Keep Completed Watch Progress (100%): Finishing a video in the internal player or via Google Cast now preserves 100% watch progress and shows a ✓ Watched badge instead of resetting the progress bar to 0.\n• Smart Replay From Start: Re-opening a video that was already watched to the end automatically starts playback cleanly from 00:00 while preserving your watched progress.",
   "forceUpdate": true,
   "releaseDate": "2026-12-05",
   "fileSize": "5.1 MB",

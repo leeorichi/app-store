@@ -24,7 +24,7 @@ app-store/
 │   └── icon.svg                         # Synced Vector Icon
 ├── reelcast/                            # Project 1: ReelCast (Android & Android TV)
 │   ├── version.json                     # OTA Update API endpoint for ReelCast
-│   ├── ReelCast-v1.2.3.apk              # Versioned APK
+│   ├── ReelCast-v1.2.4.apk              # Versioned APK
 │   ├── ReelCast-latest.apk              # Latest APK permanent link
 │   └── icon.svg                         # Vector Icon
 ├── sync-clipboard/                      # Project 2: Sync Clipboard (E2EE) (Android & macOS)
@@ -91,7 +91,7 @@ app-store/
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
 | **Leeorichi Appstore** | Android / TV | `v1.0.0` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://leeorichi.pages.dev/appstore/LeeorichiAppStore-latest.apk) |
-| **ReelCast** | Android / TV | `v1.2.3` | [#reelcast](https://leeorichi.pages.dev/#reelcast) | [Tải APK](https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk) |
+| **ReelCast** | Android / TV | `v1.2.4` | [#reelcast](https://leeorichi.pages.dev/#reelcast) | [Tải APK](https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk) |
 | **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.pages.dev/#tiyo2mp3) | [Tải APK](https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk) |
 | **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.pages.dev/#sync-clipboard) | [Tải APK](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip) |
 | **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.pages.dev/#mactools) | [Tải macOS ZIP](https://leeorichi.pages.dev/mactools/MacTools-latest.zip) |
