@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.0",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.2.0.apk",
+  "versionCode": 29,
+  "versionName": "1.2.1",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.2.1.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• Full Android TV Support: Added Leanback TV launcher banner, D-pad remote controls, high-contrast dark theme focus rings, and fullscreen TV settings & detail screens.\n• Black Splash Screen: New black startup screen with centered ReelCast logo and tagline.\n• Player Double-Tap & Remote Seek Toggle: Added option in Player Settings to disable double-tap edge seeking and TV Left/Right seeking.\n• Delete Confirmation & Lighter Build: Allow deleting any item with confirmation dialog; compressed wallpapers to WebP & enabled R8 optimization (APK reduced from 14.0 MB to 5.1 MB).",
+  "changelog": "• Lazy Facebook Thumbnails & Smooth Shimmer: Extracts & caches Facebook thumbnail URLs locally (no server storage) and loads thumbnails lazily as you scroll with an animated shimmer placeholder.\n• List & Thumbnail Grid Views: Toggle between List View (with thumbnail) and Thumbnail Grid View directly in Share History.\n• Modern Detail Screen: Added Hero Thumbnail header, dd/MM/yyyy HH:mm:ss timestamp, Pin chip moved before quality & date, and side-by-side Cast buttons (from time / from 00:00).\n• TV Player Sync: Top title bar and bottom progress bar now hide together simultaneously on Android TV.",
   "forceUpdate": true,
   "releaseDate": "2026-12-05",
   "fileSize": "5.1 MB",
