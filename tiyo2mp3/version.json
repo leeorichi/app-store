@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-v1.0.3.apk",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-v1.0.4.apk",
   "downloadUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk",
-  "changelog": "• Real Standard CBR MP3 Conversion: Transcodes downloaded audio into genuine 192kbps 44.1kHz Stereo MP3 with ID3v2.3 tags and full MediaStore metadata (IS_MUSIC, DURATION), fixing import issues in video editors like LightCut and Wink.\n• Fixed Pause-to-Play Resume Bug: Resolved AudioFocus conflict and playback state handling so Play reliably resumes after pausing.\n• Active Track Deletion with Confirmation: Enabled deleting even the currently playing track with a confirmation prompt.\n• 5 New Modern Themes: Added Obsidian Mono, Nordic Slate, Sunset Copper, Sage Paper, and Rose Velvet with theme-aware player accents.",
+  "changelog": "• Redesigned App Icon & Logo: Larger, bolder full-bleed Android Adaptive Icon (squircle gradient backdrop, translucent obsidian vinyl disc, oversized pure-white music note, plus Material You monochrome support) and upgraded in-app/App Store logo.",
   "forceUpdate": false,
   "releaseDate": "2026-12-05",
   "fileSize": "9.6 MB",
