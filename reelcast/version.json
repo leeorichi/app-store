@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.2.1",
-  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.2.1.apk",
+  "versionCode": 30,
+  "versionName": "1.2.2",
+  "apkUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-v1.2.2.apk",
   "downloadUrl": "https://leeorichi.github.io/app-store/reelcast/ReelCast-latest.apk",
-  "changelog": "• Lazy Facebook Thumbnails & Smooth Shimmer: Extracts & caches Facebook thumbnail URLs locally (no server storage) and loads thumbnails lazily as you scroll with an animated shimmer placeholder.\n• List & Thumbnail Grid Views: Toggle between List View (with thumbnail) and Thumbnail Grid View directly in Share History.\n• Modern Detail Screen: Added Hero Thumbnail header, dd/MM/yyyy HH:mm:ss timestamp, Pin chip moved before quality & date, and side-by-side Cast buttons (from time / from 00:00).\n• TV Player Sync: Top title bar and bottom progress bar now hide together simultaneously on Android TV.",
+  "changelog": "• Real-Time Two-Way History Sync (TV ↔ Phone): Uses foreground Firestore snapshot listeners so newly shared videos, pins, deletes, and watch progress update automatically across devices without manual Reload.\n• Live 15s Playback Progress Sync: Fixed debounce starvation during playback — now syncs smoothly every 15s while watching plus immediately on pause/exit.\n• Conflict-Safe Free-Tier Design: Preserves active playback progress during incoming updates and disconnects listeners in background to stay well within Firebase Spark Free Tier limits.",
   "forceUpdate": true,
   "releaseDate": "2026-12-05",
   "fileSize": "5.1 MB",
