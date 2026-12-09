@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.2.0.apk",
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.3.0.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Added 5 modern themes with live switching: Obsidian Dark, aMD Dark, GitHub Dark, Nord, and Clean Light.\n• Improved typography & font sizes (17sp titles, 14sp descriptions, 13sp chips/meta) for cleaner readability.\n• Polished card spacing, search bar, and top navigation bar.",
+  "changelog": "• Completely redesigned Play Store / Linear-inspired UI with 3-tab bottom navigation (Discover, Installed, Themes).\n• Replaced heavy bordered cards with clean airy app rows, 56dp squircle icons, pill Get/Update/Open buttons, and collapsible search.\n• Dedicated Themes tab with interactive swatch cards for Obsidian Dark, aMD Dark, GitHub Dark, Nord, and Clean Light.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
   "fileSize": "1.9 MB",
