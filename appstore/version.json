@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.3.0.apk",
+  "versionCode": 5,
+  "versionName": "1.3.1",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.3.1.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Completely redesigned Play Store / Linear-inspired UI with 3-tab bottom navigation (Discover, Installed, Themes).\n• Replaced heavy bordered cards with clean airy app rows, 56dp squircle icons, pill Get/Update/Open buttons, and collapsible search.\n• Dedicated Themes tab with interactive swatch cards for Obsidian Dark, aMD Dark, GitHub Dark, Nord, and Clean Light.",
+  "changelog": "• Simplified app cards to 3 clean elements: App Name, 1-line Category/Version/Size, and 2-line summary with pill action button.\n• Removed redundant status pills and stacked spec lines for a cleaner, clutter-free layout.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
   "fileSize": "1.9 MB",
