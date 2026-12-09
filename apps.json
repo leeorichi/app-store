@@ -111,11 +111,7 @@
       "fallbackFileSize": "21 MB",
       "fallbackReleaseDate": "2026-11-18",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+",
-      "screenshots": [
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
-      ]
+      "minOsLabel": "Android 8.0+"
     },
     {
       "id": "tvdimmer",
@@ -188,11 +184,7 @@
       "fallbackFileSize": "2.6 MB",
       "fallbackReleaseDate": "2026-12-07",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+",
-      "screenshots": [
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
-      ]
+      "minOsLabel": "Android 8.0+"
     },
     {
       "id": "gitsync",
@@ -226,11 +218,7 @@
       "fallbackFileSize": "1.5 MB",
       "fallbackReleaseDate": "2026-12-09",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+",
-      "screenshots": [
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
-      ]
+      "minOsLabel": "Android 8.0+"
     },
     {
       "id": "noticefix",
@@ -264,11 +252,7 @@
       "fallbackFileSize": "14.3 MB",
       "fallbackReleaseDate": "2026-12-10",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+",
-      "screenshots": [
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
-      ]
+      "minOsLabel": "Android 8.0+"
     },
     {
       "id": "archive-shizuku",
