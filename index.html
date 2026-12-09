@@ -2333,6 +2333,29 @@
     </div>
   </div>
 
+  <!-- Screenshot Preview Modal -->
+  <div id="screenshotModal" class="modal-backdrop" onclick="onScreenshotBackdropClick(event)">
+    <div class="screenshot-modal-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" onclick="closeScreenshotModal()" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="screenshot-modal-header">
+        <span id="screenshotModalTitle" class="screenshot-modal-title">Preview</span>
+        <span id="screenshotModalCounter" class="screenshot-modal-counter">1 / 1</span>
+      </div>
+      <div class="screenshot-modal-stage">
+        <img id="screenshotModalImg" class="screenshot-modal-img" src="" alt="Screenshot Preview">
+      </div>
+      <div class="screenshot-modal-nav">
+        <button type="button" class="btn btn-outline" onclick="stepScreenshot(-1)">← Prev</button>
+        <button type="button" class="btn btn-outline" onclick="stepScreenshot(1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Footer -->
   <footer class="site-footer">
     <div class="footer-container">
@@ -2444,8 +2467,75 @@
     }
 
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeQRModal();
+      if (e.key === 'Escape') {
+        closeQRModal();
+        closeScreenshotModal();
+      } else if (document.getElementById('screenshotModal').classList.contains('is-open')) {
+        if (e.key === 'ArrowLeft') stepScreenshot(-1);
+        if (e.key === 'ArrowRight') stepScreenshot(1);
+      }
     });
+
+    // Screenshot Preview Lightbox + Auto Preview Button
+    let previewImages = [];
+    let previewIndex = 0;
+
+    function openScreenshotModal(title, images, startIdx = 0) {
+      if (!images || !images.length) return;
+      previewImages = images;
+      previewIndex = Math.max(0, Math.min(startIdx, images.length - 1));
+      document.getElementById('screenshotModalTitle').textContent = title;
+      renderScreenshotSlide();
+      document.getElementById('screenshotModal').classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function renderScreenshotSlide() {
+      document.getElementById('screenshotModalImg').src = previewImages[previewIndex];
+      document.getElementById('screenshotModalCounter').textContent = `${previewIndex + 1} / ${previewImages.length}`;
+    }
+
+    function stepScreenshot(delta) {
+      if (!previewImages.length) return;
+      previewIndex = (previewIndex + delta + previewImages.length) % previewImages.length;
+      renderScreenshotSlide();
+    }
+
+    function closeScreenshotModal() {
+      document.getElementById('screenshotModal').classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+
+    function onScreenshotBackdropClick(e) {
+      if (e.target.id === 'screenshotModal') closeScreenshotModal();
+    }
+
+    (function initScreenshotButtons() {
+      document.querySelectorAll('.app-card').forEach(card => {
+        const imgs = Array.from(card.querySelectorAll('.app-screenshots img'));
+        if (!imgs.length) return;
+        const srcs = imgs.map(img => img.getAttribute('src'));
+        const appName = card.querySelector('.app-name')?.textContent?.trim() || 'Screenshots';
+
+        card.querySelectorAll('.app-screenshot-link').forEach((link, idx) => {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            openScreenshotModal(appName, srcs, idx);
+          });
+        });
+
+        const row = card.querySelector('.actions-primary-row');
+        if (row) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-outline btn-icon-only';
+          btn.title = 'Preview Screenshots';
+          btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>';
+          btn.addEventListener('click', () => openScreenshotModal(appName, srcs, 0));
+          row.appendChild(btn);
+        }
+      });
+    })();
 
     // Copy App Anchor Link
     function copyAppLink(appId, btn) {
