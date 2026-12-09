@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-v1.1.0.apk",
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-v1.1.1.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Red version badge, EN/VI language switcher (defaults to device language), and uniform Material 3 cards.\n• Added hidden settings shortcuts: Wireless Debugging, Private DNS, and Build Number.\n• Added Caffeine (5m / 10m / 30m / Forever) and Volume Quick Settings tiles.",
+  "changelog": "• Black splash screen (#09090B) and Realme China ROM Notice Fix header subtitle.\n• Auto-whitelist NoticeFix itself via Shizuku + onResume refresh to prevent background kills.\n• Fixed Private DNS shortcut (wireless.settings.PRIVATE_DNS_SETTINGS) and Build Number instructions.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
   "fileSize": "14.3 MB",
