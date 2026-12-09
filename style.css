@@ -404,6 +404,26 @@ html[lang="vi"] .i18n-en {
 /* ==========================================================================
    Apps Grid & Cards
    ========================================================================== */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.card-title-group,
+.store-banner-title-group,
+.store-banner-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.app-name,
+.app-desc,
+.app-meta-tags,
+.store-banner-desc,
+.timeline-list {
+  overflow-wrap: anywhere;
+}
+
 .apps-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1009,7 +1029,27 @@ details[open] .toggle-arrow {
   .store-download-btn {
     flex: 1;
   }
-  .apps-grid {
+  html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.card-title-group,
+.store-banner-title-group,
+.store-banner-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.app-name,
+.app-desc,
+.app-meta-tags,
+.store-banner-desc,
+.timeline-list {
+  overflow-wrap: anywhere;
+}
+
+.apps-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -1023,13 +1063,21 @@ details[open] .toggle-arrow {
   .nav-filters {
     order: 3;
     width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
+    max-width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
     gap: 4px;
   }
+  .nav-filters::-webkit-scrollbar {
+    display: none;
+  }
   .filter-btn {
-    padding: 6px 10px;
+    padding: 6px 11px;
     font-size: 0.78rem;
+    flex-shrink: 0;
   }
   .search-wrapper {
     display: none;
@@ -1041,7 +1089,7 @@ details[open] .toggle-arrow {
     font-size: 0.9rem;
   }
   .main-container {
-    padding: 24px 14px 56px;
+    padding: 20px 14px 56px;
   }
   .store-app-banner {
     padding: 18px 16px;
@@ -1059,6 +1107,10 @@ details[open] .toggle-arrow {
   .actions-primary-row {
     flex-wrap: wrap;
   }
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
   .btn-solid-primary {
     min-width: 0;
     padding: 10px 12px;
@@ -1071,10 +1123,7 @@ details[open] .toggle-arrow {
 }
 
 .app-screenshots {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  margin: 14px 0 16px;
+  display: none;
 }
 
 .app-screenshot-link {
