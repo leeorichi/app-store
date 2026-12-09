@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-v1.1.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-latest.apk",
+  "changelog": "• Parallel blob downloads (up to 6 concurrent) & SAF folder caching for 5-6x faster syncing.\n• Fast HEAD commit SHA pre-check, Include/Exclude glob filters, and default Download/git-sync-data storage.\n• Added aMD Dark & gradient themes, Task Detail file browser, Quick Settings Tile, Home Widget, and JSON Export/Import.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-09",
+  "fileSize": "1.5 MB",
+  "minSdkVersion": 26
+}
