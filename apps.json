@@ -111,7 +111,11 @@
       "fallbackFileSize": "21 MB",
       "fallbackReleaseDate": "2026-11-18",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+"
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
+      ]
     },
     {
       "id": "tvdimmer",
@@ -145,7 +149,11 @@
       "fallbackFileSize": "37 KB",
       "fallbackReleaseDate": "2026-12-04",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+"
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
+      ]
     },
     {
       "id": "amd",
@@ -180,7 +188,11 @@
       "fallbackFileSize": "2.6 MB",
       "fallbackReleaseDate": "2026-12-07",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+"
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
+      ]
     },
     {
       "id": "gitsync",
@@ -214,7 +226,11 @@
       "fallbackFileSize": "1.5 MB",
       "fallbackReleaseDate": "2026-12-09",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+"
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
+      ]
     },
     {
       "id": "noticefix",
@@ -248,7 +264,11 @@
       "fallbackFileSize": "14.3 MB",
       "fallbackReleaseDate": "2026-12-10",
       "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+"
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
+        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
+      ]
     },
     {
       "id": "archive-shizuku",
