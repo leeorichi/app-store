@@ -1,0 +1,11 @@
+{
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-v1.0.4.apk",
+  "downloadUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk",
+  "changelog": "• Redesigned App Icon & Logo: Larger, bolder full-bleed Android Adaptive Icon (squircle gradient backdrop, translucent obsidian vinyl disc, oversized pure-white music note, plus Material You monochrome support) and upgraded in-app/App Store logo.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-05",
+  "fileSize": "9.6 MB",
+  "minSdkVersion": 24
+}

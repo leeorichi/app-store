@@ -1,0 +1,11 @@
+{
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://leeorichi.pages.dev/amd/aMD-v1.0.6.apk",
+  "downloadUrl": "https://leeorichi.pages.dev/amd/aMD-latest.apk",
+  "changelog": "• Fixed Android TV Folder Browser Freeze: Replaced AlertDialog + LazyColumn with a D-pad-safe Dialog + scrollable Column so navigating folders and tapping Open This Folder never invalidates focus or freezes.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-07",
+  "fileSize": "2.6 MB",
+  "minSdkVersion": 26
+}
