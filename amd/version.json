@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://leeorichi.pages.dev/amd/aMD-v1.0.6.apk",
-  "downloadUrl": "https://leeorichi.pages.dev/amd/aMD-latest.apk",
-  "changelog": "• Fixed Android TV Folder Browser Freeze: Replaced AlertDialog + LazyColumn with a D-pad-safe Dialog + scrollable Column so navigating folders and tapping Open This Folder never invalidates focus or freezes.",
+  "versionCode": 8,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-v1.1.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-latest.apk",
+  "changelog": "• Native Offline PDF Reader: Open single .pdf files, folders mixing .md & .pdf, relative PDF links (#page=N), or remote PDF URLs with smooth zoom, page jump, and progress memory.\n• PDF Dark & Sepia Themes: Optional night-mode page inversion for Dark/AMOLED themes plus warm Sepia tint and Android TV D-pad navigation.\n• Reliable GitHub OTA & Force-Update Support: Switched in-app OTA updater strictly to GitHub Raw endpoints.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-07",
+  "releaseDate": "2026-12-10",
   "fileSize": "2.6 MB",
   "minSdkVersion": 26
 }
