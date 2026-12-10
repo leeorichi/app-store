@@ -4,20 +4,38 @@
     "path": "archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
     "type": "file",
     "size": 66587761,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28%28arm64-v8a%29%28360%2C400%2C420%2C480dpi%29_apkmirror.com.apk"
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28%28arm64-v8a%29%28360%2C400%2C420%2C480dpi%29_apkmirror.com.apk",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger",
+    "versionCode": 330015416,
+    "versionName": "500.1.0.71.108",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/d4ca75d91f779049.png"
   },
   {
     "name": "com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
     "path": "archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
     "type": "file",
     "size": 154818206,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28%28arm64-v8a%29%28nodpi%29_apkmirror.com.apk"
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28%28arm64-v8a%29%28nodpi%29_apkmirror.com.apk",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger",
+    "versionCode": 345815174,
+    "versionName": "579.0.0.61.91",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/204f48bd30f843c4.png"
   },
   {
     "name": "Shizuku.apk",
     "path": "archive-apk/Shizuku.apk",
     "type": "file",
     "size": 2571964,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Shizuku.apk"
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Shizuku.apk",
+    "packageName": "moe.shizuku.privileged.api",
+    "appName": "Shizuku",
+    "versionCode": 1086,
+    "versionName": "13.6.0.r1086.2650830c",
+    "minSdkVersion": 24,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/954e3d391ce57aa1.png"
   }
 ]

@@ -334,65 +334,6 @@ html[lang="vi"] .i18n-en {
   border-color: var(--border-highlight);
 }
 
-.store-preview-section {
-  margin: 28px 0 44px;
-}
-
-.store-preview-heading {
-  margin-bottom: 18px;
-}
-
-.store-preview-heading h2 {
-  margin: 0 0 6px;
-  font-size: 1.35rem;
-}
-
-.store-preview-heading p {
-  margin: 0;
-  color: var(--text-secondary);
-}
-
-.store-preview-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.store-preview-card {
-  overflow: hidden;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-xl);
-  background: var(--bg-surface);
-  color: var(--text-primary);
-  text-decoration: none;
-  transition: transform 0.18s ease, border-color 0.18s ease;
-}
-
-.store-preview-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--border-highlight);
-}
-
-.store-preview-card img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 9 / 14;
-  object-fit: cover;
-  object-position: top;
-}
-
-.store-preview-card > span {
-  display: block;
-  padding: 12px 14px;
-  font-weight: 600;
-}
-
-@media (max-width: 640px) {
-  .store-preview-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 .store-app-banner:target {
   border-color: var(--border-active);
   box-shadow: 0 0 0 1px var(--border-active);
