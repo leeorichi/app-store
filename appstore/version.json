@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.1",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.4.1.apk",
+  "versionCode": 9,
+  "versionName": "1.4.3",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.4.3.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Replaced theme card list with a compact Theme dropdown selector.\n• Added Install Permission status check in Appearance/Settings with a direct button to open system Unknown Sources settings when not granted.",
+  "changelog": "• Improved Android TV D-pad focus, card selection, and remote-friendly controls.\n• Added adaptive 2–4 column layouts for wider TVs and larger focus targets.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
-  "fileSize": "1.8 MB",
+  "fileSize": "1.9 MB",
   "minSdkVersion": 24
 }
