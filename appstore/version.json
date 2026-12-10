@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.4.0.apk",
+  "versionCode": 7,
+  "versionName": "1.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.4.1.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Added dedicated Archive tab in bottom navigation for Archive-APK packages.\n• Added 4 new themes: AMOLED Black, Oceanic Deep, Forest Dusk, and Warm Paper (9 themes total).\n• Wider app cards with 2-line title/meta (no text clipping) and 3–4 line descriptions.",
+  "changelog": "• Replaced theme card list with a compact Theme dropdown selector.\n• Added Install Permission status check in Appearance/Settings with a direct button to open system Unknown Sources settings when not granted.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
   "fileSize": "1.8 MB",
