@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.5.2.apk",
+  "versionCode": 13,
+  "versionName": "1.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.0.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Refines bottom navigation and renames Themes to Settings.\n• Fixes theme selection and Archive app icons.\n• Updates the App Store title and Discover icon.",
+  "changelog": "• Shows APK names, versions and icons from Archive metadata.\n• Improves the Archive catalog and keeps it available offline.\n• Refines Android and TV navigation, card sizes, theme selection and Settings.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
   "fileSize": "1.9 MB",
