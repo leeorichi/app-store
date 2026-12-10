@@ -4,7 +4,7 @@ Personal Multi-Platform App Showcase, Direct Distribution & Over-The-Air (OTA) S
 
 Hosted globally via **Cloudflare Pages**.
 
-The Android Appstore reads APK files directly from `archive-apk/` through the GitHub Contents API. Add an `.apk` file to that folder to make it available in the app; no catalog entry is required. APK files in this folder are tracked with Git LFS, so large APKs work like ordinary folder uploads.
+The Android Appstore reads `archive-apk/index.json` from raw GitHub. Add an `.apk` to `archive-apk/` and push it; GitHub Actions updates the index automatically, so no catalog edit is required. APK files in this folder are tracked with Git LFS, and the index records their real sizes.
 
 ## 🌐 Live Web Showcase
 👉 **Official Domain:** **[https://leeorichi.pages.dev/](https://leeorichi.pages.dev/)**
@@ -25,7 +25,8 @@ app-store/
 │   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
 │   └── icon.svg                         # Synced Vector Icon
 ├── archive-apk/                         # APKs listed directly in the Android client's Archive tab
-│   └── *.apk                             # Add files here; large files use Git LFS
+│   ├── index.json                        # Generated list read by the Android app
+│   └── *.apk                             # Add files here; APKs use Git LFS
 ├── reelcast/                            # Project 1: ReelCast (Android & Android TV)
 │   ├── version.json                     # OTA Update API endpoint for ReelCast
 │   ├── ReelCast-v1.3.1.apk              # Versioned APK
