@@ -155,10 +155,10 @@
       "id": "amd",
       "name": "aMD",
       "packageName": "com.leeorichi.amd",
-      "categoryEn": "Markdown, Code & PDF Reader",
-      "categoryVi": "Trình đọc Markdown, Code & PDF",
-      "descriptionEn": "Offline Markdown, code & PDF reader for Android phones and Android TV. Open folders or single .md/.pdf files, navigate relative index links with Back history, and read comfortably with syntax highlighting, Mermaid diagrams, Study Mode, PDF zoom & night-mode inversion, TOC, search, and bookmarks. Web/macOS/Windows version: https://leeorichi.pages.dev/amd-online",
-      "descriptionVi": "Trình đọc Markdown, code & PDF offline cho điện thoại Android và Android TV. Mở cả thư mục hoặc file .md/.pdf lẻ, bấm link chỉ mục nội bộ có Back lịch sử, kèm tô màu code, Mermaid, Study Mode, đọc PDF zoom & đảo màu ban đêm, mục lục TOC, tìm kiếm và 4 theme. Bản Web/macOS/Windows: https://leeorichi.pages.dev/amd-online",
+      "categoryEn": "Dev Docs Reader",
+      "categoryVi": "Dev Docs Reader",
+      "descriptionEn": "Offline Dev Docs & Ebook Reader for Android phones and Android TV. Open folders or single .md, .pdf, .txt, .epub & .azw3 (.amz3) files, navigate relative index links with Back history, and read comfortably with syntax highlighting, Mermaid diagrams, Study Mode, flicker-free PDF zoom & night-mode inversion, TOC, search, and bookmarks. Web/macOS/Windows version: https://leeorichi.pages.dev/amd-online",
+      "descriptionVi": "Trình đọc tài liệu lập trình & sách offline (Dev Docs Reader) cho điện thoại Android và Android TV. Mở cả thư mục hoặc file .md, .pdf, .txt, .epub, .azw3 (.amz3) lẻ, bấm link chỉ mục nội bộ có Back lịch sử, kèm tô màu code, Mermaid, Study Mode, đọc PDF zoom mượt không chớp & đảo màu ban đêm, mục lục TOC, tìm kiếm và 4 theme. Bản Web/macOS/Windows: https://leeorichi.pages.dev/amd-online",
       "platforms": [
         "android",
         "tv"
@@ -167,21 +167,21 @@
       "tagsEn": [
         "GFM & Code",
         "Offline PDF",
-        "TOC & Search",
+        "TXT / EPUB / AZW3",
         "Phone & TV"
       ],
       "tagsVi": [
         "GFM & Code",
         "Đọc PDF Offline",
-        "Mục lục & Tìm kiếm",
+        "TXT / EPUB / AZW3",
         "Phone & TV"
       ],
       "iconUrl": "https://leeorichi.pages.dev/amd/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/version.json",
-      "fallbackVersionCode": 8,
-      "fallbackVersionName": "1.1.0",
+      "fallbackVersionCode": 9,
+      "fallbackVersionName": "1.2.0",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-latest.apk",
-      "fallbackFileSize": "2.6 MB",
+      "fallbackFileSize": "2.7 MB",
       "fallbackReleaseDate": "2026-12-10",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+",
