@@ -4,6 +4,8 @@ Personal Multi-Platform App Showcase, Direct Distribution & Over-The-Air (OTA) S
 
 Hosted globally via **Cloudflare Pages**.
 
+The Android Appstore reads APK files directly from `archive-apk/` through the GitHub Contents API. Add an `.apk` file to that folder to make it available in the app; no catalog entry is required. APK files in this folder are tracked with Git LFS, so large APKs work like ordinary folder uploads.
+
 ## 🌐 Live Web Showcase
 👉 **Official Domain:** **[https://leeorichi.pages.dev/](https://leeorichi.pages.dev/)**
 
@@ -19,9 +21,11 @@ app-store/
 ├── apps.json                            # Dynamic Catalog API for Leeorichi Appstore
 ├── appstore/                            # Official Android Appstore Client
 │   ├── version.json                     # Self-OTA Endpoint for Leeorichi Appstore
-│   ├── LeeorichiAppStore-v1.4.3.apk     # Versioned APK
+│   ├── LeeorichiAppStore-v1.5.0.apk     # Versioned APK
 │   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
 │   └── icon.svg                         # Synced Vector Icon
+├── archive-apk/                         # APKs listed directly in the Android client's Archive tab
+│   └── *.apk                             # Add files here; large files use Git LFS
 ├── reelcast/                            # Project 1: ReelCast (Android & Android TV)
 │   ├── version.json                     # OTA Update API endpoint for ReelCast
 │   ├── ReelCast-v1.3.1.apk              # Versioned APK
@@ -90,7 +94,7 @@ app-store/
 
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Leeorichi Appstore** | Android / TV | `v1.4.3` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
+| **Leeorichi Appstore** | Android / TV | `v1.5.0` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
 | **ReelCast** | Android / TV | `v1.3.1` | [#reelcast](https://leeorichi.pages.dev/#reelcast) | [Tải APK](https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk) |
 | **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.pages.dev/#tiyo2mp3) | [Tải APK](https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk) |
 | **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.pages.dev/#sync-clipboard) | [Tải APK](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip) |
