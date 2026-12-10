@@ -1,11 +1,11 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-v1.1.0.apk",
+  "versionCode": 9,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-v1.2.0.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-latest.apk",
-  "changelog": "• Native Offline PDF Reader: Open single .pdf files, folders mixing .md & .pdf, relative PDF links (#page=N), or remote PDF URLs with smooth zoom, page jump, and progress memory.\n• PDF Dark & Sepia Themes: Optional night-mode page inversion for Dark/AMOLED themes plus warm Sepia tint and Android TV D-pad navigation.\n• Reliable GitHub OTA & Force-Update Support: Switched in-app OTA updater strictly to GitHub Raw endpoints.",
+  "changelog": "• Dev Docs Reader: Renamed Home subtitle to Dev Docs Reader and updated document type icons & hints.\n• Flicker-Free PDF Zoom: Decoupled pinch/double-tap GPU scaling from PdfRenderer bitmap buckets so PDF pages never flash or show loading spinners while zooming on phones.\n• New Formats (.txt, .epub, .azw3 / .amz3): Added offline reading support for plain text files, EPUB ebooks (spine chapters, NCX/Nav TOC & embedded images), and Kindle AZW3/AMZ3/MOBI ebooks (PalmDOC/KF8 & embedded images) with full theme, font size, search, and progress support.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
-  "fileSize": "2.6 MB",
+  "fileSize": "2.7 MB",
   "minSdkVersion": 26
 }
