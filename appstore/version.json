@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.5.1.apk",
+  "versionCode": 12,
+  "versionName": "1.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.5.2.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Fixes Git LFS archive file sizes so large APKs display correctly.\n• Adds 17 coordinated themes, clearer Android TV D-pad navigation, and automatic archive folder listing with safe downgrade warnings.",
+  "changelog": "• Refines bottom navigation and renames Themes to Settings.\n• Fixes theme selection and Archive app icons.\n• Updates the App Store title and Discover icon.",
   "forceUpdate": false,
   "releaseDate": "2026-12-10",
   "fileSize": "1.9 MB",
