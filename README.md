@@ -4,10 +4,10 @@ Personal Multi-Platform App Showcase, Direct Distribution & Over-The-Air (OTA) S
 
 Hosted globally via **Cloudflare Pages**.
 
-The Android Appstore and web Archive read `archive-apk/index.json` from raw GitHub. Add an `.apk` to `archive-apk/` and push it; GitHub Actions extracts its app name, package, version, minimum Android version, size and icon. APK files in this folder are tracked with Git LFS. No catalog edit or app rebuild is needed for later additions.
+The Android Appstore and web Archive read `archive-apk/index.json` from raw GitHub. Use AKPatcher → Archive to choose a signed APK and publish it. AKPatcher reads its app name, package, version, minimum Android version, size and icon, then commits the APK and index together. Automatic GitHub index builds are disabled. Uploading a bare APK through the GitHub website alone no longer updates the index. APK files in this folder are tracked with Git LFS. No catalog edit or app rebuild is needed for later additions.
 
 ## 🌐 Live Web Showcase
-👉 **Official Domain:** **[https://leeorichi.pages.dev/](https://leeorichi.pages.dev/)**
+👉 **Official Domain:** **[https://leeorichi.cv/](https://leeorichi.cv/)**
 
 ---
 
@@ -21,7 +21,7 @@ app-store/
 ├── apps.json                            # Dynamic Catalog API for Leeorichi Appstore
 ├── appstore/                            # Official Android Appstore Client
 │   ├── version.json                     # Self-OTA Endpoint for Leeorichi Appstore
-│   ├── LeeorichiAppStore-v1.6.1.apk     # Versioned APK
+│   ├── LeeorichiAppStore-v1.6.2.apk     # Versioned APK
 │   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
 │   └── icon.svg                         # Synced Vector Icon
 ├── archive-apk/                         # APKs listed directly in the Android client's Archive tab
@@ -67,28 +67,28 @@ app-store/
 - **Latest APK Download:** `https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk`
 
 ### 1. ReelCast (Android & Android TV)
-- **Version Endpoint:** `https://leeorichi.pages.dev/reelcast/version.json`
-- **Latest APK Download:** `https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk`
+- **Version Endpoint:** `https://leeorichi.cv/reelcast/version.json`
+- **Latest APK Download:** `https://leeorichi.cv/reelcast/ReelCast-latest.apk`
 
 ### 2. Sync Clipboard (Android & macOS)
-- **Version Endpoint:** `https://leeorichi.pages.dev/sync-clipboard/version.json`
-- **Latest APK Download:** `https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk`
-- **macOS Universal App:** `https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip`
+- **Version Endpoint:** `https://leeorichi.cv/sync-clipboard/version.json`
+- **Latest APK Download:** `https://leeorichi.cv/sync-clipboard/SyncClipboard-latest.apk`
+- **macOS Universal App:** `https://leeorichi.cv/sync-clipboard/SyncClipboard-macOS-universal.zip`
 
 ### 3. MacTools (macOS 13+)
-- **Showcase Link:** `https://leeorichi.pages.dev/#mactools`
-- **Version Endpoint:** `https://leeorichi.pages.dev/mactools/version.json`
-- **Latest App Download (ZIP):** `https://leeorichi.pages.dev/mactools/MacTools-latest.zip`
-- **Universal App (M-Series & Intel):** `https://leeorichi.pages.dev/mactools/MacTools-v1.1.1-macOS-universal.zip`
+- **Showcase Link:** `https://leeorichi.cv/#mactools`
+- **Version Endpoint:** `https://leeorichi.cv/mactools/version.json`
+- **Latest App Download (ZIP):** `https://leeorichi.cv/mactools/MacTools-latest.zip`
+- **Universal App (M-Series & Intel):** `https://leeorichi.cv/mactools/MacTools-v1.1.1-macOS-universal.zip`
 
 ### 4. TiYo2mp3 (Android)
-- **Version Endpoint:** `https://leeorichi.pages.dev/tiyo2mp3/version.json`
-- **Latest APK Download:** `https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk`
+- **Version Endpoint:** `https://leeorichi.cv/tiyo2mp3/version.json`
+- **Latest APK Download:** `https://leeorichi.cv/tiyo2mp3/TiYo2mp3-latest.apk`
 
 ### 5. TV Dimmer (Android TV)
-- **Showcase Link:** `https://leeorichi.pages.dev/#tvdimmer`
-- **Version Endpoint:** `https://leeorichi.pages.dev/tvdimmer/version.json`
-- **Latest APK Download:** `https://leeorichi.pages.dev/tvdimmer/TvDimmer-latest.apk`
+- **Showcase Link:** `https://leeorichi.cv/#tvdimmer`
+- **Version Endpoint:** `https://leeorichi.cv/tvdimmer/version.json`
+- **Latest APK Download:** `https://leeorichi.cv/tvdimmer/TvDimmer-latest.apk`
 
 ---
 
@@ -96,13 +96,13 @@ app-store/
 
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Leeorichi Appstore** | Android / TV | `v1.6.1` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
-| **ReelCast** | Android / TV | `v1.3.1` | [#reelcast](https://leeorichi.pages.dev/#reelcast) | [Tải APK](https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk) |
-| **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.pages.dev/#tiyo2mp3) | [Tải APK](https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk) |
-| **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.pages.dev/#sync-clipboard) | [Tải APK](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip) |
-| **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.pages.dev/#mactools) | [Tải macOS ZIP](https://leeorichi.pages.dev/mactools/MacTools-latest.zip) |
-| **TV Dimmer** | Android TV | `v1.5` | [#tvdimmer](https://leeorichi.pages.dev/#tvdimmer) | [Tải APK](https://leeorichi.pages.dev/tvdimmer/TvDimmer-latest.apk) |
-| **GitSync** | Android | `v1.1.0` | [#gitsync](https://leeorichi.pages.dev/#gitsync) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-latest.apk) |
+| **Leeorichi Appstore** | Android / TV | `v1.6.2` | [#leeorichi-appstore](https://leeorichi.cv/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
+| **ReelCast** | Android / TV | `v1.3.1` | [#reelcast](https://leeorichi.cv/#reelcast) | [Tải APK](https://leeorichi.cv/reelcast/ReelCast-latest.apk) |
+| **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.cv/#tiyo2mp3) | [Tải APK](https://leeorichi.cv/tiyo2mp3/TiYo2mp3-latest.apk) |
+| **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.cv/#sync-clipboard) | [Tải APK](https://leeorichi.cv/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.cv/sync-clipboard/SyncClipboard-macOS-universal.zip) |
+| **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.cv/#mactools) | [Tải macOS ZIP](https://leeorichi.cv/mactools/MacTools-latest.zip) |
+| **TV Dimmer** | Android TV | `v1.5` | [#tvdimmer](https://leeorichi.cv/#tvdimmer) | [Tải APK](https://leeorichi.cv/tvdimmer/TvDimmer-latest.apk) |
+| **GitSync** | Android | `v1.1.0` | [#gitsync](https://leeorichi.cv/#gitsync) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-latest.apk) |
 
 ---
 
@@ -124,8 +124,10 @@ app-store/
    - Add the app entry to `apps.json` (for Leeorichi Appstore) and add an App Card inside `index.html`.
    - Commit & push.
 
-## Messenger Patcher
+## AKPatcher
 
-Messenger Patcher 1.0.1 is available in the catalog for Android 9 and later. It patches the exact verified Messenger 500 original APK on the device, supports a local signing identity with encrypted backup/import, and publishes an APK plus JSON report. Source lives in the private `leeorichi/MessengerPatcher` repository.
+AKPatcher 1.1.0 is available for Android 9 and later under package `com.leeorichi.akpatcher`. It supports a web operation catalog, signature verification, signed copies that preserve payloads, local created-file cleanup, GitHub Archive upload/delete tools and aMD themes. The catalog is in `patches/index.json`. Source lives in the private `leeorichi/MessengerPatcher` repository. The former Messenger version-bypass profiles are not included in this release.
 
-`archive-apk/Messenger-500-Fixed-reports-590.apk` is the previously tested fixed Messenger build: actual codebase 500, reported version 590. It uses a custom signing certificate and is distinct from Meta's original APKs. Optional display labels live in `archive-apk/labels.json`; ordinary uploaded APKs still get their metadata automatically.
+`archive-apk/Messenger-500-Fixed-reports-590.apk` is the previously tested fixed Messenger build: actual codebase 500, reported version 590. It uses a custom signing certificate and is distinct from Meta's original APKs. Optional display labels live in `archive-apk/labels.json`; AKPatcher generates metadata during confirmed uploads; the script remains available for manual recovery.
+
+Primary web domain: `https://leeorichi.cv/`, configured in GitHub Pages with HTTPS enforcement. APKs, catalog and OTA metadata remain accessible through GitHub raw URLs.

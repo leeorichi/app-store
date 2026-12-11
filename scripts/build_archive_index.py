@@ -138,9 +138,9 @@ for apk in sorted(ARCHIVE.glob("*.apk"), key=lambda path: path.name.casefold()):
             min_sdk_match = re.search(r"'(\d+)'", sdk_line)
             min_sdk = int(min_sdk_match.group(1)) if min_sdk_match else 0
             icon_path = value(application_line, "icon")
-            icon_name = hashlib.sha256(apk.name.encode()).hexdigest()[:16] + ".png"
+            icon_name = (package_name if re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+", package_name) else hashlib.sha256(apk.name.encode()).hexdigest()[:16]) + ".png"
             icon_file = ICONS / icon_name
-            if icon_path and render_icon(apk, archive, icon_path, resource_paths(aapt(apk, "--values", "resources")), icon_file):
+            if (icon_path and render_icon(apk, archive, icon_path, resource_paths(aapt(apk, "--values", "resources")), icon_file)) or icon_file.is_file():
                 icon_url = RAW_BASE + "icons/" + icon_name
             else:
                 icon_file.unlink(missing_ok=True)
