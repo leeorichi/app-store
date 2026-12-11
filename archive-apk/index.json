@@ -1,57 +1,71 @@
 [
   {
     "name": "com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
-    "path": "archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
+    "path": "archive-apk\/com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
     "type": "file",
     "size": 66587761,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28%28arm64-v8a%29%28360%2C400%2C420%2C480dpi%29_apkmirror.com.apk",
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/com.facebook.orca_500.1.0.71.108-330015416_minAPI28%28arm64-v8a%29%28360%2C400%2C420%2C480dpi%29_apkmirror.com.apk",
     "packageName": "com.facebook.orca",
     "appName": "Messenger",
     "versionCode": 330015416,
     "versionName": "500.1.0.71.108",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/d4ca75d91f779049.png"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/d4ca75d91f779049.png"
   },
   {
     "name": "com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
-    "path": "archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
+    "path": "archive-apk\/com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
     "type": "file",
     "size": 154818206,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28%28arm64-v8a%29%28nodpi%29_apkmirror.com.apk",
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/com.facebook.orca_579.0.0.61.91-345815174_minAPI28%28arm64-v8a%29%28nodpi%29_apkmirror.com.apk",
     "packageName": "com.facebook.orca",
     "appName": "Messenger",
     "versionCode": 345815174,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/204f48bd30f843c4.png"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/204f48bd30f843c4.png"
   },
   {
     "name": "Messenger-500-Fixed-reports-590.apk",
-    "path": "archive-apk/Messenger-500-Fixed-reports-590.apk",
+    "path": "archive-apk\/Messenger-500-Fixed-reports-590.apk",
     "type": "file",
     "size": 68766833,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-500-Fixed-reports-590.apk",
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/Messenger-500-Fixed-reports-590.apk",
     "packageName": "com.facebook.orca",
     "appName": "Messenger 500 Fixed",
     "versionCode": 348023507,
     "versionName": "590.0.0.61.199",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/d8cc868097b88437.png",
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/d8cc868097b88437.png",
     "actualVersionName": "500.1.0.71.108",
-    "description": "Base 500 with calling/version patches; reports 590. Signed with a custom key.",
+    "description": "Base 500 with calling\/version patches; reports 590. Signed with a custom key.",
     "patched": true
   },
   {
     "name": "Shizuku.apk",
-    "path": "archive-apk/Shizuku.apk",
+    "path": "archive-apk\/Shizuku.apk",
     "type": "file",
     "size": 2571964,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Shizuku.apk",
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/Shizuku.apk",
     "packageName": "moe.shizuku.privileged.api",
     "appName": "Shizuku",
     "versionCode": 1086,
     "versionName": "13.6.0.r1086.2650830c",
     "minSdkVersion": 24,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/954e3d391ce57aa1.png"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/954e3d391ce57aa1.png"
+  },
+  {
+    "name": "SyncClipboard-v1.0.3.apk",
+    "path": "archive-apk\/SyncClipboard-v1.0.3.apk",
+    "type": "file",
+    "size": 15339341,
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/SyncClipboard-v1.0.3.apk",
+    "packageName": "com.syncclipboard.app",
+    "appName": "Sync Clipboard",
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "minSdkVersion": 26,
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/b29d2ff9ee910314.png",
+    "sha256": "db37d5ec971b3f69ed0935a2704bb43948c7039f5c59b8730b8e4a2d69c3ce50"
   }
 ]
