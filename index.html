@@ -20,7 +20,7 @@
   <!-- Navigation Bar -->
   <nav class="site-nav">
     <div class="nav-container">
-      
+
       <!-- Brand -->
       <a href="#" class="nav-brand">
         <img src="favicon.svg" alt="Leeorichi Apps" class="brand-logo" width="26" height="26">
@@ -178,7 +178,7 @@
 
       <!-- APP 1: ReelCast -->
       <article id="reelcast" class="app-card" data-platforms="android" data-keywords="reelcast video cast stream tv xiaomi chromecast facebook player">
-        
+
         <header class="card-header">
           <div class="app-icon-container">
             <img src="reelcast/icon.svg" alt="ReelCast Icon" class="app-icon-img">
@@ -766,7 +766,7 @@
 
       <!-- APP 2: TiYo2mp3 -->
       <article id="tiyo2mp3" class="app-card" data-platforms="android" data-keywords="tiyo2mp3 youtube tiktok mp3 music audio extractor sound download shorts">
-        
+
         <header class="card-header">
           <div class="app-icon-container">
             <img src="tiyo2mp3/icon.svg" alt="TiYo2mp3 Icon" class="app-icon-img">
@@ -1020,7 +1020,7 @@
 
       <!-- APP 3: Sync Clipboard -->
       <article id="sync-clipboard" class="app-card" data-platforms="android macos" data-keywords="sync clipboard e2ee encryption cross platform aes macos menu bar android share">
-        
+
         <header class="card-header">
           <div class="app-icon-container">
             <img src="sync-clipboard/icon.svg" alt="Sync Clipboard Icon" class="app-icon-img">
@@ -1258,7 +1258,7 @@
 
       <!-- APP 4: MacTools -->
       <article id="mactools" class="app-card" data-platforms="macos" data-keywords="mactools macos menu bar system monitor ram auto clean bandwidth task manager clipboard universal apple silicon">
-        
+
         <header class="card-header">
           <div class="app-icon-container">
             <img src="mactools/icon.svg" alt="MacTools Icon" class="app-icon-img">
@@ -2499,7 +2499,7 @@
         const matchesPlatform = activeFilter === 'all'
           ? !isArchive
           : (activeFilter === 'archive' ? isArchive : (!isArchive && platforms.includes(activeFilter)));
-        
+
         let matchesSearch = true;
         if (searchQuery) {
           const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
@@ -2537,7 +2537,7 @@
       iconEl.src = iconSrc;
       urlEl.textContent = fullUrl;
       urlEl.dataset.copyValue = fullUrl;
-      
+
       // High-resolution crisp QR Code
       qrEl.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=12&data=' + encodeURIComponent(fullUrl);
 
@@ -2654,7 +2654,7 @@
       const text = urlEl.dataset.copyValue || urlEl.textContent;
       const isVi = document.documentElement.lang === 'vi';
       const originalText = btn.innerHTML;
-      
+
       const onCopied = () => {
         btn.textContent = isVi ? '✓ Đã chép!' : '✓ Copied!';
         setTimeout(() => {
