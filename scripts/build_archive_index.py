@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "archive-apk"
 ICONS = ARCHIVE / "icons"
 MEDIA_BASE = "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/"
-RAW_BASE = "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/"
+RAW_BASE = "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/"
 
 
 def find_aapt():

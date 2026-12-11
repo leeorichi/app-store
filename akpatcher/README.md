@@ -1,3 +1,5 @@
-# Withdrawn release
+# AKPatcher 1.0.2
 
-AKPatcher 1.1.0 has been withdrawn from distribution. The generic APK tools are being maintained separately on the private source branch `codex/general-apk-tools`. This does not uninstall or modify existing phone installations. No downgrade APK is supplied by this change.
+Restores the Messenger 500-specific patch workflow before the general catalog while retaining the AKPatcher interface, Archive management, themes and private signing keys. Package `com.leeorichi.akpatcher`, versionCode 4, supports updating installed 1.1.0 without uninstalling. The version name identifies the restored 1.0 feature line.
+
+Only the exact original Messenger 500 APK is supported. Generated APKs are independently signed; keep your signing-key backup for subsequent updates. APK Tools is a separate app.
