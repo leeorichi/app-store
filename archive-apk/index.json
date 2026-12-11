@@ -38,5 +38,19 @@
     "minSdkVersion": 28,
     "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png",
     "sha256": "fe01d0526f113b91eda50cbaeb7b48bd4bb1c24d14ebf438ab75a48200b8a5ff"
+  },
+  {
+    "name": "LeeorichiAppStore-v1.0.0.apk",
+    "path": "archive-apk\/LeeorichiAppStore-v1.0.0.apk",
+    "type": "file",
+    "size": 1922982,
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/LeeorichiAppStore-v1.0.0.apk",
+    "packageName": "com.leeorichi.appstore",
+    "appName": "Leeorichi Appstore",
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "minSdkVersion": 24,
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.leeorichi.appstore.png",
+    "sha256": "04882693f944ba39eb571bd2309a0db9fae6b374369d8393fb045ab1808eabe0"
   }
 ]
