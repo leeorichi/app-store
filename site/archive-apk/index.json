@@ -1,42 +1,59 @@
 [
   {
     "name": "com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
-    "path": "archive-apk\/com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
+    "path": "archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28(arm64-v8a)(360,400,420,480dpi)_apkmirror.com.apk",
     "type": "file",
     "size": 66587761,
-    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/com.facebook.orca_500.1.0.71.108-330015416_minAPI28%28arm64-v8a%29%28360%2C400%2C420%2C480dpi%29_apkmirror.com.apk",
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_500.1.0.71.108-330015416_minAPI28%28arm64-v8a%29%28360%2C400%2C420%2C480dpi%29_apkmirror.com.apk",
     "packageName": "com.facebook.orca",
     "appName": "Messenger",
     "versionCode": 330015416,
     "versionName": "500.1.0.71.108",
     "minSdkVersion": 28,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png"
   },
   {
     "name": "com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
-    "path": "archive-apk\/com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
+    "path": "archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
     "type": "file",
     "size": 154818206,
-    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/com.facebook.orca_579.0.0.61.91-345815174_minAPI28%28arm64-v8a%29%28nodpi%29_apkmirror.com.apk",
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/com.facebook.orca_579.0.0.61.91-345815174_minAPI28%28arm64-v8a%29%28nodpi%29_apkmirror.com.apk",
     "packageName": "com.facebook.orca",
     "appName": "Messenger",
     "versionCode": 345815174,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png"
   },
   {
     "name": "Messenger-500-fixed-1796979119031.apk",
-    "path": "archive-apk\/Messenger-500-fixed-1796979119031.apk",
+    "path": "archive-apk/Messenger-500-fixed-1796979119031.apk",
     "type": "file",
     "size": 67677049,
-    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/Messenger-500-fixed-1796979119031.apk",
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-500-fixed-1796979119031.apk",
     "packageName": "com.facebook.orca",
     "appName": "Messenger",
     "versionCode": 330015416,
     "versionName": "500.1.0.71.108",
     "minSdkVersion": 28,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png",
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
     "sha256": "fe01d0526f113b91eda50cbaeb7b48bd4bb1c24d14ebf438ab75a48200b8a5ff"
+  },
+  {
+    "name": "Messenger-579-N9-notification-fallback.apk",
+    "path": "archive-apk/Messenger-579-N9-notification-fallback.apk",
+    "type": "file",
+    "size": 155100767,
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-579-N9-notification-fallback.apk",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger 579 N9",
+    "versionCode": 348023508,
+    "versionName": "579.0.0.61.91",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "6544c9dd977c33737ecdfb85c60fe4622a6b34d72202d2c95c4f130ec0ba3864",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "Bản 579 với thông báo dự phòng N9 và icon Messenger. Kiểm tra bộ đếm tin chưa đọc mỗi 15 giây, hiện “Bạn có tin nhắn mới” khi tăng. Dùng khóa ký tùy chỉnh; chưa xác nhận mọi tình huống chạy nền lâu hoặc mute từng cuộc trò chuyện.",
+    "patched": true
   }
 ]
