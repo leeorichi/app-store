@@ -3,10 +3,12 @@
   "versionName": "1.1.0",
   "apkUrl": "",
   "downloadUrl": "",
-  "changelog": "Release 1.1.0 has been withdrawn. The generic APK tools are maintained separately; no automatic replacement is offered.",
+  "changelog": "Release 1.1.0 withdrawn. The previous release Messenger Patcher 1.0.1 is available separately under com.leeorichi.messengerpatcher. Export your signing key before changing applications; this is not an in-place Android downgrade.",
   "forceUpdate": false,
   "releaseDate": "2026-12-11",
   "fileSize": "17.3 MB",
   "minSdkVersion": 28,
-  "withdrawn": true
+  "withdrawn": true,
+  "previousReleaseUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/MessengerPatcher-v1.0.1.apk",
+  "previousPackageName": "com.leeorichi.messengerpatcher"
 }
