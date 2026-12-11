@@ -1,12 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-v1.0.3.apk",
+  "versionCode": 6,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-v1.0.4.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
-  "changelog": "• Visible vector More icon in compact Files actions.\n• Upload from Files opens the APK preview instead of Archive management mode.\n• Keeps the selected APK through first-time GitHub connection setup.\n• Branch-qualified raw metadata URLs and no-store refresh requests.",
+  "changelog": "• Add verified original Messenger 579 E2 notification patches alongside existing Messenger 500 options.\n• Filter mailbox events and use a 60-second healthy fallback (15 seconds when the listener is unavailable).\n• Keep private signing keys, Files, Archive and themes.\n• Notification delivery after process restart still needs further testing.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-11",
-  "fileSize": "19.7 MB",
+  "releaseDate": "2026-12-12",
+  "fileSize": "19.8 MB",
   "minSdkVersion": 28,
-  "sha256": "efcc036d9b692a4562160b93fd2a898e89978c835bc1b58d6333a138795d8e31"
+  "sha256": "dacef216899643dc9b5c0ab5ef0cb454c5c84c82019eebef2519484a03fed830"
 }

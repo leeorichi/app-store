@@ -1,1 +1,14 @@
-{}
+{
+  "Messenger-579-N9-notification-fallback.apk": {
+    "appName": "Messenger 579 N9",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "Bản 579 với thông báo dự phòng N9 và icon Messenger. Kiểm tra bộ đếm tin chưa đọc mỗi 15 giây, hiện “Bạn có tin nhắn mới” khi tăng. Dùng khóa ký tùy chỉnh; chưa xác nhận mọi tình huống chạy nền lâu hoặc mute từng cuộc trò chuyện.",
+    "patched": true
+  },
+  "Messenger-579-E2-filtered-notifications.apk": {
+    "appName": "Messenger 579 E2",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "E2: thông báo dự phòng theo sự kiện dữ liệu đã lọc, icon Messenger; dự phòng 60 giây khi bộ nghe hoạt động, 15 giây nếu không đăng ký được. Đã nhận thông báo trong thử nghiệm; lần bỏ lỡ sau thay tiến trình chưa xác định nguyên nhân. APK ký tùy chỉnh.",
+    "patched": true
+  }
+}

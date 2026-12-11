@@ -1,7 +1,7 @@
-# AKPatcher 1.0.3
+# AKPatcher 1.0.4
 
-Restores the Messenger 500-specific patch workflow before the general catalog while retaining the AKPatcher interface, Archive management, themes and private signing keys. Package `com.leeorichi.akpatcher`, versionCode 5, supports updating installed 1.1.0 without uninstalling. The version name identifies the restored 1.0 feature line.
+Supports the verified original Messenger 500.1.0.71.108 and 579.0.0.61.91 ARM64 APKs. Existing Messenger 500 options remain available. The 579 profile adds the E2 notification runtime: filtered mailbox events, a 60-second healthy fallback and a 15-second fallback when the listener is unavailable. Its actual 579 runtime identity is preserved; the installation version code matches the archived E2 build.
 
-Only the exact original Messenger 500 APK is supported. Generated APKs are independently signed; keep your signing-key backup for subsequent updates. APK Tools is a separate app.
+Package `com.leeorichi.akpatcher`, versionCode 6. Existing private signing keys, Files, Archive and themes are retained on update. Generated APKs use the user's signing key; retain a key backup for later updates. A different signing key cannot update an installed Messenger without uninstalling it.
 
-1.0.3 fixes the More action icon and the Files → Archive upload handoff, including preserving the selection while configuring GitHub. Fresh metadata uses refs/heads/main with no-store requests.
+E2 custom notifications have been observed on the test phone. Delivery immediately after process replacement remains under investigation; no battery or reliability guarantee is implied. Only the pinned original APK hashes are accepted.
