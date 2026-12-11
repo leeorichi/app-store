@@ -1,12 +1,6 @@
 name: Update APK archive index
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'archive-apk/*.apk'
-      - 'archive-apk/labels.json'
-      - 'scripts/build_archive_index.py'
   workflow_dispatch:
 
 permissions:

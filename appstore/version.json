@@ -1,12 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.1",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.1.apk",
+  "versionCode": 15,
+  "versionName": "1.6.2",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.2.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Adds Messenger Patcher to the catalog and offline snapshot.\n• Adds the tested Messenger 500 Fixed build to Archive with clear labeling.\n• Shows extra Archive metadata for custom patched APKs.",
+  "changelog": "• New primary website: https://leeorichi.cv/.\n• AKPatcher 1.1.0 catalog, package and offline metadata.\n• Shared Archive icons by Android package and updated snapshots.",
   "forceUpdate": false,
   "releaseDate": "2026-12-11",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "e24cfdea1aa1fbc532e7c99b86bf6416bae18a3ac2fdebd06222f972a0dd1a3e"
+  "sha256": "8ffb91d724dcf3f682c2108796c728e8fa8a44dd356ecbfa16899b3b212339fb"
 }

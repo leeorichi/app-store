@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
-  "storeBaseUrl": "https://leeorichi.pages.dev",
-  "updatedAt": "2026-12-10",
+  "storeBaseUrl": "https://leeorichi.cv",
+  "updatedAt": "2026-12-11",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
     "packageName": "com.leeorichi.appstore",
     "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/version.json",
-    "iconUrl": "https://leeorichi.pages.dev/appstore/icon.svg"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/icon.svg"
   },
   "apps": [
     {
-      "id": "messenger-patcher",
-      "name": "Messenger Patcher",
-      "packageName": "com.leeorichi.messengerpatcher",
+      "id": "akpatcher",
+      "name": "AKPatcher",
+      "packageName": "com.leeorichi.akpatcher",
       "categoryEn": "APK Tools",
       "categoryVi": "Công cụ APK",
-      "descriptionEn": "Patch the verified Messenger 500 APK on your phone. Apply the local calling-policy bypass, version identity spoof and Facebook permission fix, then sign, verify, save or install your APK. Includes private key backup and import.",
-      "descriptionVi": "Vá APK Messenger 500 đã kiểm chứng ngay trên điện thoại. Bỏ chặn nâng cấp khi gọi, giả thông tin phiên bản và sửa xung đột quyền Facebook; ký, kiểm tra, lưu hoặc cài APK. Có sao lưu và nhập khóa ký riêng.",
+      "descriptionEn": "APK verification and signed copies with a web operation catalog, local file cleanup and GitHub Archive upload/delete management.",
+      "descriptionVi": "Xác minh và ký bản sao APK, catalog thao tác trên web, xóa file đã tạo và quản lý upload/xóa file GitHub Archive.",
       "platforms": [
         "android"
       ],
       "platformLabel": "Android",
       "tagsEn": [
-        "On-device APK patching",
-        "Messenger 500",
-        "Signing key backup",
-        "OTA updates"
+        "APK catalog",
+        "Private signing keys",
+        "GitHub Archive",
+        "aMD themes"
       ],
       "tagsVi": [
-        "Vá APK trên thiết bị",
-        "Messenger 500",
-        "Sao lưu khóa ký",
-        "Cập nhật OTA"
+        "Catalog APK",
+        "Khóa ký riêng",
+        "GitHub Archive",
+        "Theme aMD"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/icon.svg",
-      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/version.json",
-      "fallbackVersionCode": 2,
-      "fallbackVersionName": "1.0.1",
-      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/MessengerPatcher-latest.apk",
-      "fallbackFileSize": "18.7 MB",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/version.json",
+      "fallbackVersionCode": 3,
+      "fallbackVersionName": "1.1.0",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/AKPatcher-latest.apk",
+      "fallbackFileSize": "17.3 MB",
       "fallbackReleaseDate": "2026-12-11",
       "minSdkVersion": 28,
       "minOsLabel": "Android 9.0+"
@@ -69,11 +69,11 @@
         "Cử chỉ 3 vùng",
         "OTA Updates"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/reelcast/icon.svg",
-      "versionJsonUrl": "https://leeorichi.pages.dev/reelcast/version.json",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/version.json",
       "fallbackVersionCode": 30,
       "fallbackVersionName": "1.2.2",
-      "fallbackApkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/ReelCast-latest.apk",
       "fallbackFileSize": "5.1 MB",
       "fallbackReleaseDate": "2026-12-05",
       "minSdkVersion": 24,
@@ -103,11 +103,11 @@
         "Trình phát đĩa than",
         "OTA Updates"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/tiyo2mp3/icon.svg",
-      "versionJsonUrl": "https://leeorichi.pages.dev/tiyo2mp3/version.json",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/version.json",
       "fallbackVersionCode": 5,
       "fallbackVersionName": "1.0.4",
-      "fallbackApkUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/TiYo2mp3-latest.apk",
       "fallbackFileSize": "9.6 MB",
       "fallbackReleaseDate": "2026-12-05",
       "minSdkVersion": 24,
@@ -137,11 +137,11 @@
         "Tự xoá 10 phút",
         "OTA Updates"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/sync-clipboard/icon.svg",
-      "versionJsonUrl": "https://leeorichi.pages.dev/sync-clipboard/version.json",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/version.json",
       "fallbackVersionCode": 4,
       "fallbackVersionName": "1.0.3",
-      "fallbackApkUrl": "https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/SyncClipboard-latest.apk",
       "fallbackFileSize": "21 MB",
       "fallbackReleaseDate": "2026-11-18",
       "minSdkVersion": 26,
@@ -171,18 +171,18 @@
         "Giờ & Tốc độ mạng",
         "37 KB Native"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/tvdimmer/icon.svg",
-      "versionJsonUrl": "https://leeorichi.pages.dev/tvdimmer/version.json",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/version.json",
       "fallbackVersionCode": 6,
       "fallbackVersionName": "1.5",
-      "fallbackApkUrl": "https://leeorichi.pages.dev/tvdimmer/TvDimmer-latest.apk",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/TvDimmer-latest.apk",
       "fallbackFileSize": "37 KB",
       "fallbackReleaseDate": "2026-12-04",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+",
       "screenshots": [
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-main.png",
-        "https://leeorichi.pages.dev/tvdimmer/screenshot-overlay.png"
+        "https://leeorichi.cv/tvdimmer/screenshot-main.png",
+        "https://leeorichi.cv/tvdimmer/screenshot-overlay.png"
       ]
     },
     {
@@ -191,8 +191,8 @@
       "packageName": "com.leeorichi.amd",
       "categoryEn": "Dev Docs Reader",
       "categoryVi": "Dev Docs Reader",
-      "descriptionEn": "Offline Dev Docs & Ebook Reader for Android phones and Android TV. Open folders or single .md, .pdf, .txt, .epub & .azw3 (.amz3) files, navigate relative index links with Back history, and read comfortably with syntax highlighting, Mermaid diagrams, Study Mode, flicker-free PDF zoom & night-mode inversion, TOC, search, and bookmarks. Web/macOS/Windows version: https://leeorichi.pages.dev/amd-online",
-      "descriptionVi": "Trình đọc tài liệu lập trình & sách offline (Dev Docs Reader) cho điện thoại Android và Android TV. Mở cả thư mục hoặc file .md, .pdf, .txt, .epub, .azw3 (.amz3) lẻ, bấm link chỉ mục nội bộ có Back lịch sử, kèm tô màu code, Mermaid, Study Mode, đọc PDF zoom mượt không chớp & đảo màu ban đêm, mục lục TOC, tìm kiếm và 4 theme. Bản Web/macOS/Windows: https://leeorichi.pages.dev/amd-online",
+      "descriptionEn": "Offline Dev Docs & Ebook Reader for Android phones and Android TV. Open folders or single .md, .pdf, .txt, .epub & .azw3 (.amz3) files, navigate relative index links with Back history, and read comfortably with syntax highlighting, Mermaid diagrams, Study Mode, flicker-free PDF zoom & night-mode inversion, TOC, search, and bookmarks. Web/macOS/Windows version: https://leeorichi.cv/amd-online",
+      "descriptionVi": "Trình đọc tài liệu lập trình & sách offline (Dev Docs Reader) cho điện thoại Android và Android TV. Mở cả thư mục hoặc file .md, .pdf, .txt, .epub, .azw3 (.amz3) lẻ, bấm link chỉ mục nội bộ có Back lịch sử, kèm tô màu code, Mermaid, Study Mode, đọc PDF zoom mượt không chớp & đảo màu ban đêm, mục lục TOC, tìm kiếm và 4 theme. Bản Web/macOS/Windows: https://leeorichi.cv/amd-online",
       "platforms": [
         "android",
         "tv"
@@ -210,7 +210,7 @@
         "TXT / EPUB / AZW3",
         "Phone & TV"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/amd/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/version.json",
       "fallbackVersionCode": 9,
       "fallbackVersionName": "1.2.0",
@@ -220,8 +220,8 @@
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+",
       "screenshots": [
-        "https://leeorichi.pages.dev/amd/screenshot-home.png",
-        "https://leeorichi.pages.dev/amd/screenshot-pdf.png"
+        "https://leeorichi.cv/amd/screenshot-home.png",
+        "https://leeorichi.cv/amd/screenshot-pdf.png"
       ]
     },
     {
@@ -248,7 +248,7 @@
         "SAF Storage",
         "Private Repo"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/gitsync/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/version.json",
       "fallbackVersionCode": 3,
       "fallbackVersionName": "1.1.1",
@@ -282,7 +282,7 @@
         "Cài đặt ẩn ColorOS",
         "QS Tiles"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/noticefix/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/version.json",
       "fallbackVersionCode": 3,
       "fallbackVersionName": "1.1.1",
@@ -314,7 +314,7 @@
         "Shizuku",
         "ADB không root"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/archive-apk/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
       "versionJsonUrl": "",
       "fallbackVersionCode": 1086,
       "fallbackVersionName": "13.5.4",
@@ -346,7 +346,7 @@
         "arm64-v8a",
         "Messenger"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/archive-apk/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
       "versionJsonUrl": "",
       "fallbackVersionCode": 341012448,
       "fallbackVersionName": "555.0.0.56.66",
@@ -378,7 +378,7 @@
         "arm64-v8a",
         "Messenger"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/archive-apk/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
       "versionJsonUrl": "",
       "fallbackVersionCode": 330015416,
       "fallbackVersionName": "500.1.0.71.108",
@@ -410,7 +410,7 @@
         "armeabi-v7a",
         "Messenger"
       ],
-      "iconUrl": "https://leeorichi.pages.dev/archive-apk/icon.svg",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
       "versionJsonUrl": "",
       "fallbackVersionCode": 328011583,
       "fallbackVersionName": "490.0.0.42.108",

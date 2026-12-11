@@ -1,0 +1,12 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/AKPatcher-v1.1.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/AKPatcher-latest.apk",
+  "changelog": "• Generic APK tools with an online compatibility catalog.\n• Verify APKs or create signed copies; application payloads stay unchanged.\n• Delete created files and manage GitHub Archive uploads/deletions.\n• New package com.leeorichi.akpatcher, aMD themes and optional Shizuku profile tools.\n• Former Messenger version-bypass profiles are not included.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-11",
+  "fileSize": "17.3 MB",
+  "minSdkVersion": 28,
+  "sha256": "42b2f1a3b409646ac6f0233aaef1d1555ec07de39b42a2d42277f49a6432f58d"
+}
