@@ -1,0 +1,12 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/MessengerPatcher-v1.0.1.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/MessengerPatcher-latest.apk",
+  "changelog": "• First release with a reviewed Messenger 500 patch profile.\n• Local calling-policy, version identity and shared-permission patches.\n• Private signing keys, encrypted backup/import, APK verification and export.\n• Vietnamese/English UI, light/dark themes and GitHub OTA updates.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-11",
+  "fileSize": "18.7 MB",
+  "minSdkVersion": 28,
+  "sha256": "e90386c62caec4e651a37b0ec7058c1eebabb985de81c7920ee5002e5970fc5c"
+}

@@ -1,0 +1,8 @@
+{
+  "Messenger-500-Fixed-reports-590.apk": {
+    "appName": "Messenger 500 Fixed",
+    "actualVersionName": "500.1.0.71.108",
+    "description": "Base 500 with calling/version patches; reports 590. Signed with a custom key.",
+    "patched": true
+  }
+}

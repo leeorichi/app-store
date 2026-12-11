@@ -115,6 +115,8 @@ def apk_size(path):
 
 
 ICONS.mkdir(exist_ok=True)
+labels_path = ARCHIVE / "labels.json"
+labels = json.loads(labels_path.read_text(encoding="utf-8")) if labels_path.exists() else {}
 files = []
 for apk in sorted(ARCHIVE.glob("*.apk"), key=lambda path: path.name.casefold()):
     package_name = ""
@@ -144,7 +146,7 @@ for apk in sorted(ARCHIVE.glob("*.apk"), key=lambda path: path.name.casefold()):
                 icon_file.unlink(missing_ok=True)
     except (zipfile.BadZipFile, subprocess.CalledProcessError, OSError, ValueError) as error:
         print(f"Could not read metadata for {apk.name}: {error}", file=sys.stderr)
-    files.append({
+    entry = {
             "name": apk.name,
             "path": f"archive-apk/{apk.name}",
             "type": "file",
@@ -156,7 +158,11 @@ for apk in sorted(ARCHIVE.glob("*.apk"), key=lambda path: path.name.casefold()):
             "versionName": version_name,
             "minSdkVersion": min_sdk,
             "iconUrl": icon_url,
-    })
+    }
+    for key in ("appName", "actualVersionName", "description", "patched"):
+        if key in labels.get(apk.name, {}):
+            entry[key] = labels[apk.name][key]
+    files.append(entry)
 
 used_icons = {Path(item["iconUrl"]).name for item in files if item["iconUrl"]}
 for icon in ICONS.glob("*.png"):

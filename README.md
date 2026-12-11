@@ -21,7 +21,7 @@ app-store/
 ├── apps.json                            # Dynamic Catalog API for Leeorichi Appstore
 ├── appstore/                            # Official Android Appstore Client
 │   ├── version.json                     # Self-OTA Endpoint for Leeorichi Appstore
-│   ├── LeeorichiAppStore-v1.6.0.apk     # Versioned APK
+│   ├── LeeorichiAppStore-v1.6.1.apk     # Versioned APK
 │   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
 │   └── icon.svg                         # Synced Vector Icon
 ├── archive-apk/                         # APKs listed directly in the Android client's Archive tab
@@ -96,7 +96,7 @@ app-store/
 
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Leeorichi Appstore** | Android / TV | `v1.6.0` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
+| **Leeorichi Appstore** | Android / TV | `v1.6.1` | [#leeorichi-appstore](https://leeorichi.pages.dev/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
 | **ReelCast** | Android / TV | `v1.3.1` | [#reelcast](https://leeorichi.pages.dev/#reelcast) | [Tải APK](https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk) |
 | **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.pages.dev/#tiyo2mp3) | [Tải APK](https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk) |
 | **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.pages.dev/#sync-clipboard) | [Tải APK](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip) |
@@ -123,3 +123,9 @@ app-store/
    - Add `version.json`, release binaries (`.apk` or `.zip`), and `icon.svg`.
    - Add the app entry to `apps.json` (for Leeorichi Appstore) and add an App Card inside `index.html`.
    - Commit & push.
+
+## Messenger Patcher
+
+Messenger Patcher 1.0.1 is available in the catalog for Android 9 and later. It patches the exact verified Messenger 500 original APK on the device, supports a local signing identity with encrypted backup/import, and publishes an APK plus JSON report. Source lives in the private `leeorichi/MessengerPatcher` repository.
+
+`archive-apk/Messenger-500-Fixed-reports-590.apk` is the previously tested fixed Messenger build: actual codebase 500, reported version 590. It uses a custom signing certificate and is distinct from Meta's original APKs. Optional display labels live in `archive-apk/labels.json`; ordinary uploaded APKs still get their metadata automatically.

@@ -11,6 +11,40 @@
   },
   "apps": [
     {
+      "id": "messenger-patcher",
+      "name": "Messenger Patcher",
+      "packageName": "com.leeorichi.messengerpatcher",
+      "categoryEn": "APK Tools",
+      "categoryVi": "Công cụ APK",
+      "descriptionEn": "Patch the verified Messenger 500 APK on your phone. Apply the local calling-policy bypass, version identity spoof and Facebook permission fix, then sign, verify, save or install your APK. Includes private key backup and import.",
+      "descriptionVi": "Vá APK Messenger 500 đã kiểm chứng ngay trên điện thoại. Bỏ chặn nâng cấp khi gọi, giả thông tin phiên bản và sửa xung đột quyền Facebook; ký, kiểm tra, lưu hoặc cài APK. Có sao lưu và nhập khóa ký riêng.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "On-device APK patching",
+        "Messenger 500",
+        "Signing key backup",
+        "OTA updates"
+      ],
+      "tagsVi": [
+        "Vá APK trên thiết bị",
+        "Messenger 500",
+        "Sao lưu khóa ký",
+        "Cập nhật OTA"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/version.json",
+      "fallbackVersionCode": 2,
+      "fallbackVersionName": "1.0.1",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/messenger-patcher/MessengerPatcher-latest.apk",
+      "fallbackFileSize": "18.7 MB",
+      "fallbackReleaseDate": "2026-12-11",
+      "minSdkVersion": 28,
+      "minOsLabel": "Android 9.0+"
+    },
+    {
       "id": "reelcast",
       "name": "ReelCast",
       "packageName": "com.mytv.reelcast",
