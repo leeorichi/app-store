@@ -10,7 +10,7 @@
     "versionCode": 330015416,
     "versionName": "500.1.0.71.108",
     "minSdkVersion": 28,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/com.facebook.orca.png"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png"
   },
   {
     "name": "com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
@@ -23,6 +23,20 @@
     "versionCode": 345815174,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/com.facebook.orca.png"
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png"
+  },
+  {
+    "name": "Messenger-500-fixed-1796979119031.apk",
+    "path": "archive-apk\/Messenger-500-fixed-1796979119031.apk",
+    "type": "file",
+    "size": 67677049,
+    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/Messenger-500-fixed-1796979119031.apk",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger",
+    "versionCode": 330015416,
+    "versionName": "500.1.0.71.108",
+    "minSdkVersion": 28,
+    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png",
+    "sha256": "fe01d0526f113b91eda50cbaeb7b48bd4bb1c24d14ebf438ab75a48200b8a5ff"
   }
 ]
