@@ -26,6 +26,22 @@
     "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/204f48bd30f843c4.png"
   },
   {
+    "name": "Messenger-500-Fixed-reports-590.apk",
+    "path": "archive-apk/Messenger-500-Fixed-reports-590.apk",
+    "type": "file",
+    "size": 68766833,
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-500-Fixed-reports-590.apk",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger 500 Fixed",
+    "versionCode": 348023507,
+    "versionName": "590.0.0.61.199",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icons/d8cc868097b88437.png",
+    "actualVersionName": "500.1.0.71.108",
+    "description": "Base 500 with calling/version patches; reports 590. Signed with a custom key.",
+    "patched": true
+  },
+  {
     "name": "Shizuku.apk",
     "path": "archive-apk/Shizuku.apk",
     "type": "file",

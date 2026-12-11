@@ -1,11 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.0.apk",
+  "versionCode": 14,
+  "versionName": "1.6.1",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.1.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Shows APK names, versions and icons from Archive metadata.\n• Improves the Archive catalog and keeps it available offline.\n• Refines Android and TV navigation, card sizes, theme selection and Settings.",
+  "changelog": "• Adds Messenger Patcher to the catalog and offline snapshot.\n• Adds the tested Messenger 500 Fixed build to Archive with clear labeling.\n• Shows extra Archive metadata for custom patched APKs.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-10",
+  "releaseDate": "2026-12-11",
   "fileSize": "1.9 MB",
-  "minSdkVersion": 24
+  "minSdkVersion": 24,
+  "sha256": "e24cfdea1aa1fbc532e7c99b86bf6416bae18a3ac2fdebd06222f972a0dd1a3e"
 }
