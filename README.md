@@ -21,7 +21,7 @@ app-store/
 ├── apps.json                            # Dynamic Catalog API for Leeorichi Appstore
 ├── appstore/                            # Official Android Appstore Client
 │   ├── version.json                     # Self-OTA Endpoint for Leeorichi Appstore
-│   ├── LeeorichiAppStore-v1.6.2.apk     # Versioned APK
+│   ├── LeeorichiAppStore-v1.6.3.apk     # Versioned APK
 │   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
 │   └── icon.svg                         # Synced Vector Icon
 ├── archive-apk/                         # APKs listed directly in the Android client's Archive tab
@@ -96,7 +96,7 @@ app-store/
 
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Leeorichi Appstore** | Android / TV | `v1.6.2` | [#leeorichi-appstore](https://leeorichi.cv/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
+| **Leeorichi Appstore** | Android / TV | `v1.6.3` | [#leeorichi-appstore](https://leeorichi.cv/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
 | **ReelCast** | Android / TV | `v1.3.1` | [#reelcast](https://leeorichi.cv/#reelcast) | [Tải APK](https://leeorichi.cv/reelcast/ReelCast-latest.apk) |
 | **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.cv/#tiyo2mp3) | [Tải APK](https://leeorichi.cv/tiyo2mp3/TiYo2mp3-latest.apk) |
 | **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.cv/#sync-clipboard) | [Tải APK](https://leeorichi.cv/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.cv/sync-clipboard/SyncClipboard-macOS-universal.zip) |
@@ -126,8 +126,18 @@ app-store/
 
 ## AKPatcher
 
-AKPatcher 1.1.0 is available for Android 9 and later under package `com.leeorichi.akpatcher`. It supports a web operation catalog, signature verification, signed copies that preserve payloads, local created-file cleanup, GitHub Archive upload/delete tools and aMD themes. The catalog is in `patches/index.json`. Source lives in the private `leeorichi/MessengerPatcher` repository. The former Messenger version-bypass profiles are not included in this release.
+AKPatcher 1.1.0 has been withdrawn from public distribution. Generic APK tools are maintained on a separate private development branch `codex/general-apk-tools`, with standalone application ID `com.leeorichi.apktools`; no replacement APK is published in this update.
 
 `archive-apk/Messenger-500-Fixed-reports-590.apk` is the previously tested fixed Messenger build: actual codebase 500, reported version 590. It uses a custom signing certificate and is distinct from Meta's original APKs. Optional display labels live in `archive-apk/labels.json`; AKPatcher generates metadata during confirmed uploads; the script remains available for manual recovery.
 
 Primary web domain: `https://leeorichi.cv/`, configured in GitHub Pages with HTTPS enforcement. APKs, catalog and OTA metadata remain accessible through GitHub raw URLs.
+
+## Lightweight local web publishing
+
+Run `python3 scripts/build_site.py` locally, then commit `site/` together with source changes. GitHub Pages uses the deploy-only `deploy-site.yml`; no website/APK compilation runs in the Pages job. Cloudflare Pages reads `pages_build_output_dir = ./site` from `wrangler.jsonc`. The snapshot contains no APKs, ZIPs or other release binaries. Download links point directly to GitHub raw/media URLs, avoiding Cloudflare's per-asset size limit.
+
+The parallel site for havanlong.cv is maintained in `leeorichi/appstore-domain-alias`. Run `python3 scripts/sync_site_mirror.py /path/to/mirror-checkout`, then commit/push that checkout to publish the same snapshot. Each GitHub Pages site has its own CNAME. Neither domain redirects to the other.
+
+Archive changes do not require a website deployment. The web reads the GitHub index with a fresh URL when Archive opens, when focus returns and every 15 seconds while visible; the Refresh button forces a reload. Android AppStore 1.6.3 similarly reloads on resume and polls while Archive is visible. A failed request retains the most recent successful cache, rather than silently resurrecting an older bundled list.
+
+AKPatcher 1.1.0 distribution has been withdrawn. Generic APK tooling continues separately on private branch `codex/general-apk-tools`; no replacement or forced downgrade is delivered by this website change.

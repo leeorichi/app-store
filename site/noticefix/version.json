@@ -1,0 +1,11 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-v1.1.1.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-latest.apk",
+  "changelog": "• Black splash screen (#09090B) and Realme China ROM Notice Fix header subtitle.\n• Auto-whitelist NoticeFix itself via Shizuku + onResume refresh to prevent background kills.\n• Fixed Private DNS shortcut (wireless.settings.PRIVATE_DNS_SETTINGS) and Build Number instructions.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-10",
+  "fileSize": "14.3 MB",
+  "minSdkVersion": 26
+}

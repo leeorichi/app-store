@@ -1,12 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "1.6.2",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.2.apk",
+  "versionCode": 16,
+  "versionName": "1.6.3",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.3.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• New primary website: https://leeorichi.cv/.\n• AKPatcher 1.1.0 catalog, package and offline metadata.\n• Shared Archive icons by Android package and updated snapshots.",
+  "changelog": "• Archive refreshes on resume, opening and every 15 seconds while visible.\n• Fresh GitHub requests bypass stale index/icon caches.\n• Offline fallback uses the latest successful list and is clearly reported.\n• Withdrawn APK tool release is no longer promoted.",
   "forceUpdate": false,
   "releaseDate": "2026-12-11",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "8ffb91d724dcf3f682c2108796c728e8fa8a44dd356ecbfa16899b3b212339fb"
+  "sha256": "2bcbc4066dbd9190beb8c3d88c2718428b913d138610b7315f91a64910ed7a41"
 }
