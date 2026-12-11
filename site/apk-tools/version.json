@@ -1,0 +1,12 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/apk-tools/APKTools-v1.0.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/apk-tools/APKTools-latest.apk",
+  "changelog": "• First standalone APK Tools release; package com.leeorichi.apktools.\n• Compact created-file actions, signature verification and signed copies.\n• Online operation catalog, GitHub Archive upload/delete and shared package icons.\n• aMD themes, private signing keys and optional Shizuku profile tools.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-11",
+  "fileSize": "17.3 MB",
+  "minSdkVersion": 28,
+  "sha256": "a2d34502ca785033ca243f793182ec1edff6315513571a1352b6f1a514f41b13"
+}
