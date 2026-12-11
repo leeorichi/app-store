@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -16,31 +16,31 @@
       "packageName": "com.leeorichi.akpatcher",
       "categoryEn": "APK Tools",
       "categoryVi": "Công cụ APK",
-      "descriptionEn": "Messenger 500 patches restored with the AKPatcher interface: calling-policy, version identity and Facebook permission fixes. Manage created APKs, GitHub Archive, private signing keys and aMD themes.",
-      "descriptionVi": "Khôi phục bản vá Messenger 500 trong giao diện AKPatcher: kiểm tra phiên bản khi gọi, giả phiên bản và sửa quyền Facebook. Quản lý APK đã tạo, GitHub Archive, khóa ký riêng và theme aMD.",
+      "descriptionEn": "Patch verified original Messenger 500 or 579 APKs on your phone. Adds E2 event-based notification patches for 579 while retaining existing 500 options, Files, GitHub Archive, private signing keys and themes.",
+      "descriptionVi": "Vá APK Messenger 500 hoặc 579 gốc đã kiểm chứng ngay trên điện thoại. Thêm thông báo E2 theo sự kiện cho 579, giữ các lựa chọn 500, Files, GitHub Archive, khóa ký riêng và theme.",
       "platforms": [
         "android"
       ],
       "platformLabel": "Android",
       "tagsEn": [
         "On-device APK patching",
-        "Messenger 500",
+        "Messenger 500 / 579 E2",
         "Signing key backup",
         "OTA updates"
       ],
       "tagsVi": [
         "Vá APK trên thiết bị",
-        "Messenger 500",
+        "Messenger 500 / 579 E2",
         "Sao lưu khóa ký",
         "Cập nhật OTA"
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/version.json",
-      "fallbackVersionCode": 5,
-      "fallbackVersionName": "1.0.3",
+      "fallbackVersionCode": 6,
+      "fallbackVersionName": "1.0.4",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
-      "fallbackFileSize": "19.7 MB",
-      "fallbackReleaseDate": "2026-12-11",
+      "fallbackFileSize": "19.8 MB",
+      "fallbackReleaseDate": "2026-12-12",
       "minSdkVersion": 28,
       "minOsLabel": "Android 9.0+"
     },
