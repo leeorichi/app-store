@@ -1,12 +1,12 @@
 {
-  "versionCode": 18,
-  "versionName": "1.6.5",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-v1.6.5.apk",
+  "versionCode": 19,
+  "versionName": "1.6.6",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-v1.6.6.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Removed discontinued APK Tools from the AppStore catalog and bundled offline list.\n• Preserves AKPatcher and current Archive contents.\n• Keeps branch-qualified GitHub URLs and live refresh behavior.",
+  "changelog": "• Removed all bundled app catalogs, Archive snapshots and Archive app icons.\n• Saves the last complete validated GitHub catalog, Archive and version metadata for offline use.\n• Bad or incomplete JSON never overwrites good caches; valid empty lists are preserved.\n• New installations without cached data show a connect-and-refresh empty state.\n• Future app/Archive additions and removals require JSON updates only, with no Android rebuild.",
   "forceUpdate": false,
   "releaseDate": "2026-12-11",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "1edd2f1382beda9c24da85c652515a43af25dc7127af27ec0894abe204f17084"
+  "sha256": "8a0883b1ce75a497db44fdf9a7cc69b3876d279d6f71d7e729081c773a954e61"
 }
