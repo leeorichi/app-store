@@ -1,12 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-v1.0.2.apk",
+  "versionCode": 5,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-v1.0.3.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
-  "changelog": "• Restored Messenger 500 calling-policy, version identity and Facebook permission patches.\n• Retains AKPatcher package, signing keys, Archive management and aMD themes.\n• Compact created-file actions, deletion, and branch-qualified GitHub metadata URLs.\n• General APK catalog stays in the separate APK Tools app.",
+  "changelog": "• Visible vector More icon in compact Files actions.\n• Upload from Files opens the APK preview instead of Archive management mode.\n• Keeps the selected APK through first-time GitHub connection setup.\n• Branch-qualified raw metadata URLs and no-store refresh requests.",
   "forceUpdate": false,
   "releaseDate": "2026-12-11",
   "fileSize": "19.7 MB",
   "minSdkVersion": 28,
-  "sha256": "97a65ad6793c4851683150e4fd9ea7c9ec54e3b78b7ae325574337b1746f45ba"
+  "sha256": "efcc036d9b692a4562160b93fd2a898e89978c835bc1b58d6333a138795d8e31"
 }
