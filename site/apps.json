@@ -11,6 +11,40 @@
   },
   "apps": [
     {
+      "id": "apk-tools",
+      "name": "APK Tools",
+      "packageName": "com.leeorichi.apktools",
+      "categoryEn": "APK Tools",
+      "categoryVi": "Công cụ APK",
+      "descriptionEn": "A separate APK utility: verify signatures, create signed copies and manage local files or your GitHub Archive. Includes aMD themes and optional Shizuku profile tools.",
+      "descriptionVi": "Công cụ APK độc lập: xác minh chữ ký, tạo bản ký lại, quản lý file trên máy và kho GitHub. Có theme aMD và công cụ hồ sơ qua Shizuku.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "APK catalog",
+        "Signing keys",
+        "GitHub Archive",
+        "aMD themes"
+      ],
+      "tagsVi": [
+        "Catalog APK",
+        "Khóa ký",
+        "GitHub Archive",
+        "Theme aMD"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/apk-tools/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/apk-tools/version.json",
+      "fallbackVersionCode": 2,
+      "fallbackVersionName": "1.0.0",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/apk-tools/APKTools-latest.apk",
+      "fallbackFileSize": "17.3 MB",
+      "fallbackReleaseDate": "2026-12-11",
+      "minSdkVersion": 28,
+      "minOsLabel": "Android 9.0+"
+    },
+    {
       "id": "reelcast",
       "name": "ReelCast",
       "packageName": "com.mytv.reelcast",

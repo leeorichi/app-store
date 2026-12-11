@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "profiles": [
+    {
+      "id": "apk-tools-v1",
+      "packageName": "*",
+      "operations": [
+        {
+          "id": "verify_apk",
+          "titleVi": "Xác minh APK",
+          "titleEn": "Verify APK",
+          "descriptionVi": "Kiểm tra chữ ký, cấu trúc và mã SHA-256 của APK.",
+          "descriptionEn": "Verify the APK signature, structure and SHA-256."
+        },
+        {
+          "id": "resign_apk",
+          "titleVi": "Tạo bản ký bằng khóa của bạn",
+          "titleEn": "Create a copy signed with your key",
+          "descriptionVi": "Giữ nguyên nội dung ứng dụng. Bản ký khác khóa không thể cài đè app hiện có.",
+          "descriptionEn": "Preserve application payloads. A different signing key cannot update an installed app."
+        }
+      ]
+    }
+  ]
+}
