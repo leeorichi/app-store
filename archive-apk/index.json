@@ -53,33 +53,5 @@
     "versionName": "13.6.0.r1086.2650830c",
     "minSdkVersion": 24,
     "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/954e3d391ce57aa1.png"
-  },
-  {
-    "name": "SyncClipboard-v1.0.3.apk",
-    "path": "archive-apk\/SyncClipboard-v1.0.3.apk",
-    "type": "file",
-    "size": 15339341,
-    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/SyncClipboard-v1.0.3.apk",
-    "packageName": "com.syncclipboard.app",
-    "appName": "Sync Clipboard",
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "minSdkVersion": 26,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/b29d2ff9ee910314.png",
-    "sha256": "db37d5ec971b3f69ed0935a2704bb43948c7039f5c59b8730b8e4a2d69c3ce50"
-  },
-  {
-    "name": "revanced-manager-2.6.0.apk",
-    "path": "archive-apk\/revanced-manager-2.6.0.apk",
-    "type": "file",
-    "size": 46860298,
-    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/revanced-manager-2.6.0.apk",
-    "packageName": "app.revanced.manager.flutter",
-    "appName": "ReVanced Manager",
-    "versionCode": 200600099,
-    "versionName": "2.6.0",
-    "minSdkVersion": 26,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/main\/archive-apk\/icons\/bdd076817a5648e5.png",
-    "sha256": "cba4c461553ea74eb25a7b2e1842419c7f4f40adc619b10d518c114204b7e846"
   }
 ]
