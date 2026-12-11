@@ -1,0 +1,2694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Leeorichi Apps — Direct Downloads & OTA Updates</title>
+  <meta name="description" content="Direct Android APK and macOS Universal downloads with built-in OTA updates.">
+  <link rel="canonical" href="https://leeorichi.cv/">
+  <meta property="og:url" content="https://leeorichi.cv/">
+  <meta property="og:title" content="Leeorichi Apps — Direct Downloads & OTA Updates">
+  <meta property="og:description" content="Download Leeorichi Appstore APK and direct Android & macOS apps with built-in OTA updates.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261211">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="site-nav">
+    <div class="nav-container">
+      
+      <!-- Brand -->
+      <a href="#" class="nav-brand">
+        <img src="favicon.svg" alt="Leeorichi Apps" class="brand-logo" width="26" height="26">
+        <span>Leeorichi</span>
+        <span class="brand-divider">/</span>
+        <span class="brand-sub">Apps</span>
+      </a>
+
+      <!-- Platform Filter Tabs -->
+      <div class="nav-filters">
+        <button type="button" class="filter-btn active" data-filter="all" onclick="filterPlatform('all')">
+          <span class="i18n-en">All Apps</span>
+          <span class="i18n-vi">Tất cả</span>
+          <span class="filter-count">9</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="android" onclick="filterPlatform('android')">
+          Android
+          <span class="filter-count">7</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="macos" onclick="filterPlatform('macos')">
+          macOS
+          <span class="filter-count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="web" onclick="filterPlatform('web')">
+          Web
+          <span class="filter-count">1</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="archive" onclick="filterPlatform('archive')">
+          Archive
+          <span class="filter-count">4</span>
+        </button>
+      </div>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Instant Search Input -->
+        <div class="search-wrapper">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="appSearch" class="search-input" placeholder="Search apps..." oninput="filterSearch(this.value)">
+        </div>
+
+        <!-- Language Switcher -->
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="en" onclick="setLanguage('en')">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" onclick="setLanguage('vi')">VI</button>
+        </div>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="main-container">
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1 class="page-title">
+        <span class="i18n-en">Leeorichi Apps</span>
+        <span class="i18n-vi">Ứng dụng Leeorichi</span>
+      </h1>
+      <p class="page-subtitle">
+        <span class="i18n-en">Direct Android APK and macOS Universal downloads with built-in OTA updates.</span>
+        <span class="i18n-vi">Tải trực tiếp APK Android và ứng dụng macOS Universal, hỗ trợ cập nhật OTA trong app.</span>
+      </p>
+    </header>
+
+    <!-- Dedicated Leeorichi Appstore Client Download Section -->
+    <section id="leeorichi-appstore" class="store-app-banner">
+      <div class="store-banner-info">
+        <div class="store-banner-header">
+          <div class="app-icon-container store-banner-icon">
+            <img src="appstore/icon.svg" alt="Leeorichi Appstore Logo" class="app-icon-img">
+          </div>
+          <div class="store-banner-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">Leeorichi Appstore</h2>
+              <span class="version-pill">v1.6.3</span>
+              <span class="store-badge">
+                <span class="i18n-en">Official Android Client</span>
+                <span class="i18n-vi">Ứng dụng Store chính thức</span>
+              </span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android &amp; Android TV
+              </span>
+              <span class="meta-separator">•</span>
+              <span>1.9 MB</span>
+              <span class="meta-separator">•</span>
+              <span>Android 7.0+</span>
+              <span class="meta-separator">•</span>
+              <span>11/12/2026</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="store-banner-desc">
+          <span class="i18n-en">Install and update all Leeorichi Android &amp; Android TV apps directly inside one lightweight native app — no browser downloads needed. Automatically detects installed versions and updates in-app.</span>
+          <span class="i18n-vi">Tải và cài đặt trực tiếp tất cả ứng dụng Leeorichi cho Android &amp; Android TV ngay bên trong app mà không cần tải qua trình duyệt. Tự động nhận diện phiên bản đang cài và cập nhật 1 chạm.</span>
+        </p>
+
+        <div class="tag-list store-banner-tags">
+          <span class="tag-item"><span class="i18n-en">In-App APK Installer</span><span class="i18n-vi">Cài APK trực tiếp</span></span>
+          <span class="tag-item"><span class="i18n-en">Auto Version Check</span><span class="i18n-vi">Kiểm tra bản mới tự động</span></span>
+          <span class="tag-item">Android TV D-pad</span>
+          <span class="tag-item">Self-OTA</span>
+        </div>
+
+</div>
+
+      <div class="store-banner-actions">
+        <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-v1.6.3.apk" class="btn btn-solid-primary store-download-btn" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          <span class="i18n-en">Download Leeorichi Appstore (v1.6.3)</span>
+          <span class="i18n-vi">Tải Leeorichi Appstore (v1.6.3)</span>
+        </a>
+
+        <div class="store-banner-secondary-btns">
+          <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('Leeorichi Appstore v1.6.3', 'appstore/icon.svg', '/appstore/LeeorichiAppStore-latest.apk')" title="Scan QR Code">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+          </button>
+
+          <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('leeorichi-appstore', this)" title="Copy Link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+              <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div id="archiveToolbar" style="display:none;align-items:center;justify-content:space-between;gap:16px;margin:16px 0" aria-label="Archive sync">
+      <span id="archiveStatus" role="status" aria-live="polite">Archive</span>
+      <button id="archiveRefresh" type="button" class="btn btn-outline" onclick="loadArchiveCards(true)"><span class="i18n-en">Refresh</span><span class="i18n-vi">Làm mới</span></button>
+    </div>
+    <!-- Apps Bento Grid -->
+    <div class="apps-grid" id="appsGrid">
+
+
+
+
+      <!-- APP 1: ReelCast -->
+      <article id="reelcast" class="app-card" data-platforms="android" data-keywords="reelcast video cast stream tv xiaomi chromecast facebook player">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="reelcast/icon.svg" alt="ReelCast Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">ReelCast</h2>
+              <span class="version-pill">v1.3.1</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android & Android TV
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">Video Streaming & Cast</span>
+              <span class="i18n-vi">Truyền phát Video & Cast</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Cast Facebook Reels and videos directly to <strong>Xiaomi TV, Android TV, and Chromecast</strong> in HD with 1 tap. Includes an in-app player with swipe gestures, up to 4.0x speed, and custom themes.</span>
+          <span class="i18n-vi">Truyền phát Facebook Reels và Video lên <strong>Xiaomi TV, Android TV và Chromecast</strong> chất lượng HD chỉ 1 chạm. Tích hợp trình phát video với cử chỉ vuốt, tốc độ tới 4.0x và theme Tiên Hiệp.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item">Google Cast</span>
+          <span class="tag-item"><span class="i18n-en">In-app Player</span><span class="i18n-vi">Trình phát nội bộ</span></span>
+          <span class="tag-item"><span class="i18n-en">3-Zone Gestures</span><span class="i18n-vi">Cử chỉ 3 vùng</span></span>
+          <span class="tag-item">OTA Updates</span>
+        </div>
+
+        <!-- Spec Line -->
+<div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">5.2 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">08/12/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/ReelCast-v1.3.1.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.3.1)</span>
+              <span class="i18n-vi">Tải APK (v1.3.1)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('ReelCast v1.3.1', 'reelcast/icon.svg', '/reelcast/ReelCast-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('reelcast', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.1</span>
+                  <span class="timeline-date">08/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Detail Screen Category Label: Displays the assigned category badge right next to the video quality pill (e.g. 720p) in the Video Detail sheet.</li>
+                  <li>Reliable Firebase &ldquo;Tu Ti&ecirc;n&rdquo; Migration: Automatically assigns all existing History &amp; Archive videos on Firebase to the &ldquo;Tu Ti&ecirc;n&rdquo; category upon sync.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị nhãn Category ở màn hình Chi tiết: Hiện badge danh mục ngay cạnh nhãn chất lượng video (ví dụ 720p).</li>
+                  <li>Đồng bộ &ldquo;Tu Tiên&rdquo; trên Firebase: Đảm bảo toàn bộ video History &amp; Archive hiện có trên Firebase được tự động gắn vào danh mục &ldquo;Tu Tiên&rdquo;.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">08/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Video Archive (Up to 70 Videos): Dedicated fullscreen Archive page accessible from the Home toolbar, synced lazily with Firebase, with its own Search, Category Filter, List/Grid toggle, and Restore-to-History support.</li>
+                  <li>Video Categories &amp; Filtering: Organize both History and Archive with custom categories, a header Filter button, quick assignment inside Detail, and Default Category + full management inside Settings.</li>
+                  <li>&ldquo;Tu Ti&ecirc;n&rdquo; Category Migration: Automatically creates the &ldquo;Tu Ti&ecirc;n&rdquo; category and assigns existing videos to it.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Kho Lưu trữ Video (tối đa 70 video): Trang Lưu trữ riêng mở từ Toolbar, đồng bộ Firebase tiết kiệm (chỉ tải khi mở trang), hỗ trợ Search, lọc Category, List/Grid và Khôi phục về History.</li>
+                  <li>Phân loại theo Category: Lọc nhanh ngay trên header Home &amp; Archive, gán danh mục trong Chi tiết video, chọn Danh mục mặc định khi Share mới và quản lý (Tạo/Đổi tên/Xóa) trong Cài đặt.</li>
+                  <li>Tạo sẵn danh mục &ldquo;Tu Tiên&rdquo;: Tự động tạo danh mục &ldquo;Tu Tiên&rdquo; và gắn toàn bộ video hiện có vào danh mục này.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.13</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Cleaner Mobile History Cards: Removed inline Play and Delete buttons from Home History list and grid cards so titles and thumbnails have full breathing room.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thẻ History trên điện thoại gọn gàng hơn: Bỏ nút Play và Delete trực tiếp trên danh sách Home History để mở rộng không gian hiển thị tiêu đề (vẫn đầy đủ nút trong màn Chi tiết).</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.12</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Balanced List-View Thumbnails: Expanded Home History list thumbnail sizing (136&times;80dp on mobile, 216&times;122dp on Android TV) with sharper thumbnail loading to balance with the info column.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Cân đối Thumbnail ở chế độ List: Tăng kích thước khung thumbnail (136&times;80dp trên điện thoại, 216&times;122dp trên TV) và nâng độ nét tải ảnh để cân bằng với phần thông tin bên phải.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.11</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Zero White Flash on TV Launch: Fixed the brief white window flash before the black Splash Screen when third-party TV launchers open MainActivity directly.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hết chớp trắng khi mở app trên TV: Sửa lỗi nháy màn hình trắng trước khi vào Splash Screen đen khi launcher TV mở thẳng MainActivity.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.10</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>TV Theme Dropdown Focus Visibility: Fixed invisible white focus border on the Theme dropdown inside TV Settings on dark/black themes.</li>
+                  <li>Restored TV Splash Screen: Ensures the splash screen displays properly even when third-party TV launchers open MainActivity directly.</li>
+                  <li>Refined Splash Tagline: Updated splash screen subtitle to &ldquo;Cast every reel, everywhere&rdquo;.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị rõ viền focus Dropdown Theme trên TV: Sửa lỗi mất viền focus trắng ở ô chọn giao diện trong Cài đặt trên TV nền tối.</li>
+                  <li>Khôi phục Splash Screen trên Android TV: Đảm bảo màn hình khởi động luôn hiển thị ngay cả khi launcher TV mở thẳng MainActivity.</li>
+                  <li>Cập nhật câu mô tả Splash Screen: Đổi tagline thành &ldquo;Cast every reel, everywhere&rdquo;.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.9</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Faster TV Seeking &amp; Startup Buffering: Restored 80 MB TV disk cache, CLOSEST_SYNC keyframe seeking, skipped redundant CDN redirect checks, and fast-start LoadControl thresholds.</li>
+                  <li>Black Screen Fix &amp; Fullscreen Settings: Fixed black player background when closing Player Settings (X) via translucent fullscreen window, and unified both Home &amp; Player Settings as fullscreen panels with a top-right X button.</li>
+                  <li>Silent Free-Tier Error Telemetry &amp; Polished Cards: Added deduplicated Firestore error/crash logging (24h cooldown, 5 writes/day cap), unified Mobile watched badge with TV, added default --:-- duration placeholder for aligned rows, and removed redundant duration next to quality badge in Detail.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tua &amp; Mở video nhanh hơn trên TV: Bật lại cache đĩa 80 MB cho TV, tua bám keyframe tức thì, bỏ bước kiểm tra redirect thừa và tối ưu ngưỡng buffer khởi động nhanh.</li>
+                  <li>Hết nền đen &amp; Cài đặt toàn màn hình: Sửa lỗi tắt cài đặt Player (X) bị nền đen bằng cửa sổ trong suốt và đồng bộ cả Home lẫn Player Settings full màn hình dùng chung nút X đóng.</li>
+                  <li>Ghi nhận lỗi ẩn tiết kiệm Firebase &amp; Căn chỉnh UI: Tự động lưu lỗi/crash khử trùng lặp miễn phí (cooldown 24h, giới hạn 5 lần/ngày/máy), đồng bộ badge đã xem Mobile giống TV, thêm mặc định --:-- cho duration tránh lệch dòng và bỏ duration cạnh nhãn chất lượng trong Chi tiết.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.8</span>
+                  <span class="timeline-date">06/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>TV Ultra-Long Video Fix: Added largeHeap, memory-bounded buffering, decoder fallback, cache bypass on TV, and bounded quality fallback so 20h+ videos play smoothly on Android TV without OutOfMemory errors.</li>
+                  <li>Cleaner Home, TV &amp; Detail Layout: Moved Search and Reload neatly onto the toolbar, restored TV thumbnail watched pill, replaced estimated finish time with video Duration, kept Link &amp; Stream Info always expanded with clean spacing from Notes, and updated Pin icons to violet (hidden when unpinned).</li>
+                  <li>Custom Theme &amp; Unified Player UI: Removed grid column adjustment, added Custom Theme with white borders (#FFFFFF) and conditional Wallpaper/Blur settings, modernized Player loading indicators, and synced Player Settings theme &amp; width with Home Settings.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Sửa lỗi phát video siêu dài trên TV: Bổ sung largeHeap, tối ưu bộ đệm theo RAM, bật fallback codec, bỏ cache trên TV và retry chuyển luồng thông minh giúp video dài 20h+ phát ổn định trên Android TV.</li>
+                  <li>Giao diện Home, TV &amp; Chi tiết gọn gàng: Sắp xếp Search và Reload lên Toolbar, khôi phục badge đã xem trên thumbnail TV, thay giờ ước tính kết thúc bằng Thời lượng video, luôn mở rộng Link &amp; Thông tin luồng với khoảng cách rõ với Ghi chú và đổi icon Pin tím hiện đại (ẩn khi chưa ghim).</li>
+                  <li>Custom Theme &amp; Đồng bộ Player: Bỏ chỉnh số cột hàng, đưa Custom Theme xuống cuối với viền trắng (#FFFFFF) và chỉ hiện chọn ảnh nền/độ mờ khi chọn theme này, làm mới icon loading và đồng bộ giao diện/độ rộng Cài đặt Player với Home.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.7</span>
+                  <span class="timeline-date">06/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Dedicated TV Search Page: Fullscreen TV search screen with recent search history, automatic keyboard hide when focus leaves text input, and unified monochrome icons.</li>
+                  <li>Redesigned Video Detail &amp; Controls: Cleaner uncluttered Detail screen across TV and mobile, TV focus skips Resume onto Watch from Start, removed Extracted Stream URL Play button, and set 1-minute D-pad seek step.</li>
+                  <li>Polished History &amp; Focus UI: Green watched duration inside watched/total time, estimated finish time and total duration below titles, disabled TV focus on Version badge, fixed TV focus border clipping, fixed Language selector white-on-white contrast, and replaced colored emojis with clean monochrome icons.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Trang tìm kiếm riêng cho TV: Giao diện tìm kiếm toàn màn hình kèm lịch sử từ khóa đã tìm, tự ẩn bàn phím khi chuyển focus ra ngoài ô nhập và dùng icon đơn sắc đồng bộ.</li>
+                  <li>Làm gọn màn hình Chi tiết &amp; Điều khiển: Giao diện Chi tiết gọn gàng đồng bộ giữa TV và điện thoại, TV tự bỏ qua nút Resume để focus vào nút chính, bỏ nút Play ở link stream, và chỉnh tua phím D-pad thành 1 phút mỗi lần bấm.</li>
+                  <li>Tinh chỉnh hiển thị &amp; Focus TV: Tô xanh lá thời gian đã xem trong chuỗi đã xem/tổng thời lượng, hiển thị thời lượng + giờ kết thúc dự kiến dưới tiêu đề, bỏ focus khỏi nhãn Version, sửa mất nét viền nút khi focus trên TV, sửa chữ trắng nền trắng ở nút chọn Ngôn ngữ và chuyển toàn bộ icon sang đơn sắc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.6</span>
+                  <span class="timeline-date">06/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>App Language Switcher (EN / VI): Choose English or Vietnamese directly inside Settings.</li>
+                  <li>Smoother TV Navigation &amp; Player: Fixed focus loss from Version pill and Detail items, added TV Detail Resume &amp; Watch from Start buttons, removed 1s Back lag on Player exit, fixed black screen when closing Player Settings (X), prevented black gap on opening History items, and added a TV-friendly Search dialog.</li>
+                  <li>Smart Re-Share &amp; Polished Cards: Re-sharing an existing link moves it to top and validates/refreshes expired stream links and thumbnails; sleeker watched/total duration pill on thumbnails and cleaner Mobile Cast buttons (Resume + Cast icon).</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chọn ngôn ngữ trong Cài đặt (EN / VI): Chuyển đổi trực tiếp giữa Tiếng Anh và Tiếng Việt.</li>
+                  <li>Mượt mà hơn trên TV: Sửa mất focus từ mục version và màn hình Chi tiết, thêm 2 nút Tiếp tục / Xem lại từ đầu ở Chi tiết trên TV, hết khựng 1s khi bấm Back thoát Player, hết nền đen khi bấm nút X ở Cài đặt Player, hết ô đen khi mở video từ History và thêm hộp tìm kiếm thân thiện cho TV.</li>
+                  <li>Chia sẻ lại thông minh &amp; Hiển thị gọn đẹp: Share lại link đã có sẽ đẩy lên đầu và tự kiểm tra/làm mới link + thumbnail hết hạn; badge thời gian đã xem/tổng thời lượng kiểu YouTube trên thumbnail và nút Cast gọn hơn (Resume + icon Cast).</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.5</span>
+                  <span class="timeline-date">06/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Reliable Mobile Share &amp; Title Search: Persists shared links immediately before extraction so early exit never loses a video, plus instant title search and per-item Notes.</li>
+                  <li>History, Grid &amp; Detail Improvements: Displays total video duration on cards, configurable Grid columns (1–6 per row), sorts only on Play/Cast, updated Settings labels and Cast labels (Resume At / At 00:00).</li>
+                  <li>Enhanced Android TV &amp; Player UX: Thumbnail backdrop loading screen, red live dot badge, smart D-pad Up navigation, hidden Aspect Ratio &amp; Cast on TV, double-Back exit guard, and crisp dark-theme focus.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chống mất link Share &amp; Tìm kiếm: Lưu link ngay khi bấm Share kể cả thoát sớm, thêm ô tìm kiếm theo tiêu đề và ghi chú (Notes) cho từng video.</li>
+                  <li>Cải tiến History, Lưới &amp; Chi tiết: Hiển thị thời lượng tổng phim, tùy chỉnh số cột Grid (1–6 cột, mặc định 3 TV / 2 Mobile), chỉ đẩy lên đầu khi bấm Play/Cast, cập nhật nhãn Resume At / At 00:00.</li>
+                  <li>Tối ưu TV &amp; Trình phát: Màn hình chờ có backdrop thumbnail thay nền đen, icon chấm đỏ Streaming, nút Lên ưu tiên Play và ẩn bảng ở tiêu đề, ẩn Cast/Aspect Ratio trên TV, Back 2 lần để thoát và viền focus sáng trên nền tối.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.4</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Keep Completed Watch Progress (100%): Finishing a video in the internal player or via Google Cast preserves the 100% progress bar and ✓ badge instead of resetting to 0.</li>
+                  <li>Smart Replay From Start: Re-opening a fully watched video automatically replays from 00:00 while keeping its watched status.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Giữ nguyên tiến độ đã xem hết (100%): Sửa lỗi thanh tiến trình bị reset về 0 khi xem hết video trên trình phát nội bộ hoặc Google Cast, hiển thị huy hiệu ✓ đã xem hết.</li>
+                  <li>Phát lại thông minh từ 00:00: Mở lại video đã xem hết sẽ tự phát từ đầu mượt mà nhưng vẫn giữ dấu đã xem.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.3</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Multi-Device History Protection: Switched all cloud mutations to atomic Firestore transactions (runTransaction) with Source.SERVER sync so another device opening with an older cache can never wipe new items.</li>
+                  <li>Safe Batched Delta Sync: Refreshed thumbnails batch over 10s and merge only their own URL fields alongside 15s throttled watch progress updates.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chống mất History đa thiết bị: Chuyển toàn bộ ghi dữ liệu sang Firestore Atomic Transaction (runTransaction) + đồng bộ Source.SERVER để máy khác mở lên không thể ghi đè làm mất video mới.</li>
+                  <li>Gom delta Thumbnail &amp; Tiến độ an toàn: Link thumbnail mới được gom 10s và chỉ cập nhật đúng trường ảnh, không đụng chạm danh sách video từ máy khác.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.2</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Real-Time Two-Way History Sync: Phone and Android TV automatically update shared videos, pins, deletes, and watch progress via foreground Firestore listeners.</li>
+                  <li>15s Live Playback Progress Sync: Fixed debounce starvation so watch time syncs every 15s during playback plus immediately on pause/exit without exceeding Firebase Free Tier.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đồng bộ History Real-time 2 chiều (TV ↔ Điện thoại): Tự động cập nhật video mới share, ghim, xóa và tiến độ xem mà không cần bấm Reload thủ công.</li>
+                  <li>Lưu tiến độ xem mỗi 15s + khi Pause: Sửa lỗi nghẽn debounce lúc đang phát, đồng bộ tức thì mà vẫn tối ưu 100% gói Firebase miễn phí.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.1</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Lazy Facebook Thumbnails &amp; Shimmer: Loads video thumbnails on scroll with local cache &amp; animated shimmer placeholder (no server image storage).</li>
+                  <li>List &amp; Thumbnail Grid Modes: Switch between compact List view and Thumbnail Grid view in Share History.</li>
+                  <li>Redesigned Detail Sheet &amp; TV Player Sync: Hero thumbnail header, dd/MM/yyyy HH:mm:ss time, Pin chip before quality/date, 1-row Cast buttons, and synced TV player bar hiding.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thumbnail Facebook Lazy &amp; Shimmer: Cuộn tới đâu tải ảnh tới đó kèm cache cục bộ và hiệu ứng shimmer mượt (không lưu ảnh trên server).</li>
+                  <li>Chế độ xem List &amp; Grid Thumbnail: Chuyển đổi linh hoạt giữa danh sách dọc có thumbnail và lưới thumbnail lớn.</li>
+                  <li>Giao diện Detail mới &amp; đồng bộ Player TV: Thêm thumbnail đầu trang, giờ dd/MM/yyyy HH:mm:ss, nút Pin trước chất lượng/ngày giờ, 2 nút Cast nằm 1 hàng và thanh tiêu đề TV ẩn đồng bộ với thanh tiến trình.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Full Android TV Support: Leanback TV launcher banner, D-pad remote controls, crisp high-contrast dark focus highlights, and fullscreen TV settings screens.</li>
+                  <li>Black Splash Screen &amp; Seek Toggle: New dark startup screen, unified Player Settings styles, double-tap &amp; remote Left/Right seek toggle, and delete confirmation for any item.</li>
+                  <li>Lightweight Optimized Build: R8 shrinking + WebP wallpapers reduced APK size from 14.0 MB down to 5.1 MB.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ toàn diện Android TV: Thêm banner TV launcher, điều khiển remote D-pad, viền focus sáng rõ trên dark theme và giao diện cài đặt fullscreen trên TV.</li>
+                  <li>Splash Screen nền đen &amp; Tắt tua nhanh: Màn hình khởi động mới, đồng bộ giao diện Player Settings, thêm tuỳ chọn tắt double-tap/phím Trái-Phải để tua và xác nhận xóa mọi video.</li>
+                  <li>Tối ưu dung lượng siêu nhẹ: Bật R8 + nén ảnh WebP giúp giảm APK từ 14.0 MB xuống chỉ còn 5.1 MB.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.9</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Instant Watch-Time Sync: Fixed playback progress not updating immediately on the history list after exiting the internal player.</li>
+                  <li>Faster Refresh &amp; Smooth Reload UI: Added in-memory caching, DiffUtil updates, hairline loading bar, and pulsing skeleton placeholders.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Cập nhật tiến độ xem tức thì: Sửa lỗi chưa lưu/hiển thị kịp thời gian đã xem khi thoát trình phát nội bộ về danh sách lịch sử.</li>
+                  <li>Làm mới mượt mà &amp; nhanh hơn: Tối ưu cache bộ nhớ + DiffUtil, kèm thanh tải mảnh và hiệu ứng skeleton nhấp nháy khi reload.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.8</span>
+                  <span class="timeline-date">01/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Facebook Light &amp; Facebook Dark Themes: Two new Facebook-inspired themes for a familiar look and feel.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Theme Facebook Light &amp; Facebook Dark: Thêm 2 giao diện sáng/tối lấy cảm hứng từ Facebook quen thuộc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.7</span>
+                  <span class="timeline-date">01/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Force Update &amp; Mandatory Sign-In Release: Ensures all users run the latest build with Firebase Cloud Library enabled.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Phiên bản cập nhật bắt buộc: Đảm bảo đồng bộ đầy đủ tính năng đăng nhập bắt buộc và kiểm tra cập nhật khi mở lại app.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.6</span>
+                  <span class="timeline-date">01/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Mandatory Sign-In: Sign in via Google SSO or Email/Password is required to use ReelCast and access your cloud library.</li>
+                  <li>Next-Launch Force Update: Required updates are enforced on next app launch while allowing temporary deferral mid-session.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bắt buộc đăng nhập: Yêu cầu đăng nhập Google SSO hoặc Email/Password để sử dụng ReelCast và đồng bộ thư viện.</li>
+                  <li>Bắt buộc cập nhật khi mở lại app: Cho phép tạm hoãn khi đang dùng và bắt buộc cập nhật vào lần mở app kế tiếp.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.5</span>
+                  <span class="timeline-date">01/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>High-Speed MP4 Downloader: Multi-connection HTTP Range download (up to 8 parallel chunks) directly to Downloads/ReelCast.</li>
+                  <li>Firebase Auth &amp; 50-Item Cloud History: Google SSO &amp; Email/Password login in Theme Settings.</li>
+                  <li>Background Audio &amp; Sleep Timer: Listen with screen off, auto-disable keep-screen-on when paused, plus 4-corner Clock &amp; Estimated End Time overlay.</li>
+                  <li>4 Modern Dark Themes &amp; UI Polish: Obsidian Carbon, OLED Pitch Black, Nordic Slate, Espresso Noir, pull-to-refresh history, and edge-tuned 22% gestures.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tải MP4 siêu tốc đa luồng: Hỗ trợ tải song song tới 8 luồng HTTP Range lưu thẳng vào Downloads/ReelCast.</li>
+                  <li>Đăng nhập Firebase &amp; Lưu tới 50 video: Hỗ trợ Google SSO và Email/Password ngay trong phần Cài đặt Theme.</li>
+                  <li>Nghe dưới nền &amp; Hẹn giờ tạm dừng: Tự tắt giữ sáng màn hình khi pause, kèm hiển thị đồng hồ &amp; giờ kết thúc dự kiến ở 4 góc.</li>
+                  <li>4 Dark Theme hiện đại: Obsidian Carbon, OLED Pitch Black, Nordic Slate, Espresso Noir, kéo xuống để làm mới và tối ưu gesture 22% hai mép.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.4</span>
+                  <span class="timeline-date">01/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>New Cast App Logo: Custom adaptive Cast launcher icon.</li>
+                  <li>Compact Pinned Badge: Pinned items now show only the pin icon.</li>
+                  <li>3-Zone Fullscreen Gestures: Left third for brightness/rewind (&lt;&lt;), middle third neutral for swipe, right third for volume/forward (&gt;&gt;).</li>
+                  <li>Cleaner Player Controls: Cast icon button &amp; fullscreen toggle moved next to the bottom time bar.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Logo App Cast mới: Đổi icon ứng dụng thành biểu tượng Cast.</li>
+                  <li>Pinned List gọn gàng: Chỉ hiển thị icon ghim thay cho chữ PINNED.</li>
+                  <li>Cử chỉ 3 vùng Fullscreen: Trái chỉnh sáng/tua lùi (&lt;&lt;), giữa không tác động vuốt, phải chỉnh âm lượng/tua tới (&gt;&gt;).</li>
+                  <li>Tối ưu thanh điều khiển: Dùng icon Cast và chuyển nút Fullscreen xuống cạnh thanh thời gian.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.3</span>
+                  <span class="timeline-date">26/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>True Immersive Fullscreen: Completely hides status bar and gesture pill for edge-to-edge playback.</li>
+                  <li>Screen Awake Lock: Prevents screen timeout and auto-lock during video playback.</li>
+                  <li>Bluetooth & Headset Auto-Pause: Pauses playback immediately on disconnect.</li>
+                  <li>Direct Open in Facebook: Added 1-tap Facebook icon button in History Detail.</li>
+                  <li>Expanded speeds: Added 2.5x, 3.0x, 3.5x, and 4.0x playback controls.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Trình phát Fullscreen thực thụ: Ẩn hoàn toàn status bar và thanh gesture dưới đáy.</li>
+                  <li>Giữ màn hình luôn sáng: Ngăn màn hình tự tắt hoặc khóa khi đang xem video.</li>
+                  <li>Tự động tạm dừng tai nghe: Lập tức pause video khi ngắt kết nối Bluetooth/tai nghe có dây.</li>
+                  <li>Mở trực tiếp bằng Facebook: Thêm nút icon Facebook cạnh link gốc trong chi tiết lịch sử.</li>
+                  <li>Tốc độ mở rộng: Thêm các mức tua 2.5x, 3.0x, 3.5x, 4.0x.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.2</span>
+                  <span class="timeline-date">24/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Direct unthrottled CDN resolution for TV Cast, eliminating Facebook rate-limiting.</li>
+                  <li>Direct Cast speed initialization via MediaLoadOptions.</li>
+                  <li>3-Launch Offline Grace Policy before enforcing security updates.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Khắc phục triệt để nghẽn mạng Cast TV: Ưu tiên luồng trực tiếp không giới hạn băng thông.</li>
+                  <li>Khởi tạo tốc độ Cast tức thì với đồng bộ động liên tục.</li>
+                  <li>Chính sách dự phòng ngoại tuyến 3 lần trước khi bắt buộc cập nhật an toàn.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">17/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Double-tap seek gestures (rewind/fast-forward 10s with ripple effects).</li>
+                  <li>Built-in Player with swipe brightness/volume and aspect ratio controls.</li>
+                  <li>Smart link validation before regenerating Facebook stream.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Cử chỉ chạm đúp (Double-Tap) tua nhanh 10s kèm hiệu ứng ripple HUD.</li>
+                  <li>Trình phát video trực tiếp trong app với vuốt chỉnh độ sáng/âm lượng.</li>
+                  <li>Tự động kiểm tra link stream còn sống trước khi quét lại từ Facebook.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 2: TiYo2mp3 -->
+      <article id="tiyo2mp3" class="app-card" data-platforms="android" data-keywords="tiyo2mp3 youtube tiktok mp3 music audio extractor sound download shorts">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="tiyo2mp3/icon.svg" alt="TiYo2mp3 Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">TiYo2mp3</h2>
+              <span class="version-pill">v1.0.4</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">YouTube & TikTok to MP3</span>
+              <span class="i18n-vi">Tách MP3 YouTube & TikTok</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Extract and save MP3 audio from <strong>YouTube videos, Shorts, and TikTok</strong> with 1 tap. Includes a vinyl record player with audio visualizer and MediaStore sync.</span>
+          <span class="i18n-vi">Tách và lưu file MP3 từ <strong>YouTube, Shorts và nhạc TikTok</strong> chỉ với 1 chạm. Tích hợp trình phát đĩa than với sóng nhạc và lưu MediaStore chuẩn.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item">YouTube & TikTok</span>
+          <span class="tag-item"><span class="i18n-en">Multi-threaded</span><span class="i18n-vi">Tải đa luồng</span></span>
+          <span class="tag-item"><span class="i18n-en">Vinyl Player</span><span class="i18n-vi">Trình phát đĩa than</span></span>
+          <span class="tag-item">OTA Updates</span>
+        </div>
+
+        <!-- Spec Line -->
+<div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">9.6 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">05/12/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/TiYo2mp3-v1.0.4.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.0.4)</span>
+              <span class="i18n-vi">Tải APK (v1.0.4)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('TiYo2mp3 v1.0.4', 'tiyo2mp3/icon.svg', '/tiyo2mp3/TiYo2mp3-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('tiyo2mp3', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.4</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Redesigned App Icon &amp; Logo: Larger, bolder full-bleed Android Adaptive Icon (gradient backdrop, obsidian-glass vinyl disc, oversized music note, plus Material You monochrome support) and upgraded App Store icon.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thiết kế lại Icon &amp; Logo mới: Icon Adaptive tràn viền to và sắc nét hơn (nền gradient rực rỡ, đĩa than kính tối giản, nốt nhạc trắng lớn nổi bật, hỗ trợ Material You monochrome) cùng icon mới đồng bộ trên App Store.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.3</span>
+                  <span class="timeline-date">05/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Real standard CBR 192kbps 44.1kHz Stereo MP3 transcoding with ID3v2.3 tags &amp; full MediaStore metadata (<code>IS_MUSIC</code>, <code>DURATION</code>), fixing LightCut and Wink import compatibility.</li>
+                  <li>Fixed pause-to-play AudioFocus bug so Play reliably resumes after pausing.</li>
+                  <li>Enabled deleting currently playing tracks with a confirmation dialog before removing files.</li>
+                  <li>Added 5 modern themes (Obsidian Mono, Nordic Slate, Sunset Copper, Sage Paper, Rose Velvet) with theme-aware accents.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chuyển đổi chuẩn MP3 CBR 192kbps 44.1kHz Stereo kèm thẻ ID3v2.3 và metadata MediaStore đầy đủ (<code>IS_MUSIC</code>, <code>DURATION</code>), khắc phục lỗi không import được vào LightCut / Wink.</li>
+                  <li>Sửa triệt để lỗi sau khi Pause không bấm Play lại được.</li>
+                  <li>Mở khóa xóa cả bài đang phát kèm hộp thoại hỏi xác nhận trước khi xóa file.</li>
+                  <li>Bổ sung 5 theme hiện đại mới (Obsidian Mono, Nordic Slate, Sunset Copper, Sage Paper, Rose Velvet) đồng bộ màu giao diện.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.2</span>
+                  <span class="timeline-date">18/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>3-Launch Offline Grace Policy before enforcing security updates.</li>
+                  <li>Unified startup security checks and maintenance mode validation.</li>
+                  <li>100% English UI consistency across all dialogs.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chính sách ngoại tuyến 3 lần trước khi kích hoạt cập nhật bảo mật.</li>
+                  <li>Tự động kiểm tra chế độ bảo trì và tính toàn vẹn khi mở ứng dụng.</li>
+                  <li>Chuẩn hóa ngôn ngữ tiếng Anh đồng nhất cho toàn bộ hộp thoại.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.1</span>
+                  <span class="timeline-date">18/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Accelerated YouTube downloads by 25x via Concurrent HTTP Range Requests chunking.</li>
+                  <li>Fixed cold-start sharing issues from external social apps.</li>
+                  <li>Added Re-download & Overwrite in Track Details to prevent duplicates.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tăng tốc tải YouTube gấp 25 lần nhờ phân đoạn HTTP Range Requests đa luồng.</li>
+                  <li>Khắc phục lỗi chia sẻ cold-start khi ứng dụng chưa mở.</li>
+                  <li>Thêm nút Tải Lại Ghi Đè trực tiếp trong chi tiết bài hát.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 3: Sync Clipboard -->
+      <article id="sync-clipboard" class="app-card" data-platforms="android macos" data-keywords="sync clipboard e2ee encryption cross platform aes macos menu bar android share">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="sync-clipboard/icon.svg" alt="Sync Clipboard Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">Sync Clipboard</h2>
+              <span class="version-pill">v1.0.3</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.78 1.06-1.86.94-2.95-1 .04-2.14.66-2.82 1.45-.58.67-1.09 1.76-.96 2.82 1.11.08 2.21-.54 2.84-1.32z"/>
+                </svg>
+                macOS
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">E2EE Synchronization</span>
+              <span class="i18n-vi">Đồng bộ mã hoá E2EE</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Real-time cross-platform clipboard sync with <strong>End-to-End Encryption (AES-256-GCM)</strong>. Works via Android Share Sheet, native macOS Menu Bar app, and web dashboard.</span>
+          <span class="i18n-vi">Đồng bộ Clipboard thời gian thực giữa Android, macOS và Web với <strong>mã hoá đầu cuối (AES-256-GCM)</strong>. Gửi nhanh qua Android Share Sheet, app macOS Menu Bar và Web Dashboard.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item">AES-256-GCM</span>
+          <span class="tag-item">Android Share</span>
+          <span class="tag-item">macOS Menu Bar</span>
+          <span class="tag-item"><span class="i18n-en">10m Auto-Expire</span><span class="i18n-vi">Tự xoá 10 phút</span></span>
+        </div>
+
+        <!-- Spec Line -->
+
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">21 MB · 1.4 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android & macOS</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">18/11/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/SyncClipboard-v1.0.3.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.0.3)</span>
+              <span class="i18n-vi">Tải APK (v1.0.3)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('Sync Clipboard v1.0.3', 'sync-clipboard/icon.svg', '/sync-clipboard/SyncClipboard-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('sync-clipboard', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Secondary macOS Download -->
+          <div class="actions-secondary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/SyncClipboard-macOS-universal.zip" class="btn btn-outline btn-secondary-action" download>
+              <svg viewBox="0 0 24 24" fill="currentColor" style="width:14px; height:14px;">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.78 1.06-1.86.94-2.95-1 .04-2.14.66-2.82 1.45-.58.67-1.09 1.76-.96 2.82 1.11.08 2.21-.54 2.84-1.32z"/>
+              </svg>
+              <span>Download macOS App (Universal)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.3</span>
+                  <span class="timeline-date">18/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>3-Launch Offline Grace Policy before enforcing security updates.</li>
+                  <li>Unified startup security checks and maintenance mode validation.</li>
+                  <li>100% English UI consistency across all dialogs.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Chính sách ngoại tuyến 3 lần trước khi kích hoạt cập nhật bảo mật.</li>
+                  <li>Tự động kiểm tra chế độ bảo trì và tính toàn vẹn khi mở ứng dụng.</li>
+                  <li>Chuẩn hóa ngôn ngữ tiếng Anh đồng nhất cho toàn bộ hộp thoại.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.2</span>
+                  <span class="timeline-date">17/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Native SF Symbol toolbar icons for macOS app.</li>
+                  <li>Cross-device sync identifier for Android, Web & macOS.</li>
+                  <li>OTA endpoint compatibility harmonization.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thay thế toolbar bằng các icon SF Symbols native trên macOS.</li>
+                  <li>Định danh đồng bộ đa nền tảng cho Android, Web & MacOS.</li>
+                  <li>Tương thích hệ thống cập nhật OTA trực tiếp.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 4: MacTools -->
+      <article id="mactools" class="app-card" data-platforms="macos" data-keywords="mactools macos menu bar system monitor ram auto clean bandwidth task manager clipboard universal apple silicon">
+        
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="mactools/icon.svg" alt="MacTools Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">MacTools</h2>
+              <span class="version-pill">v1.1.1</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.63-.78 1.06-1.86.94-2.95-1 .04-2.14.66-2.82 1.45-.58.67-1.09 1.76-.96 2.82 1.11.08 2.21-.54 2.84-1.32z"/>
+                </svg>
+                macOS
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">System Monitor & Utilities</span>
+              <span class="i18n-vi">Giám sát Hệ thống & Tiện ích</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Native macOS Menu Bar utility for real-time RAM and network bandwidth tracking, threshold-based memory cleaning, process management, and clipboard history.</span>
+          <span class="i18n-vi">Tiện ích macOS Menu Bar native theo dõi RAM và tốc độ mạng thời gian thực, dọn bộ nhớ theo ngưỡng, quản lý tiến trình và lịch sử Clipboard.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item">Menu Bar Monitor</span>
+          <span class="tag-item">RAM Cleaner</span>
+          <span class="tag-item">Process Manager</span>
+          <span class="tag-item"><span class="i18n-en">Clipboard History</span><span class="i18n-vi">Lịch sử Clipboard</span></span>
+        </div>
+
+        <!-- Spec Line -->
+
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">1.0 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">macOS 13.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">16/11/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/mactools/MacTools-v1.1.1-macOS-universal.zip" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download macOS App (v1.1.1)</span>
+              <span class="i18n-vi">Tải macOS App (v1.1.1)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('MacTools v1.1.1', 'mactools/icon.svg', '/mactools/MacTools-latest.zip')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('mactools', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.1</span>
+                  <span class="timeline-date">16/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>In-app Auto-Update feature with 1-click install.</li>
+                  <li>Cleaned popover status bar view and optimized system resource footprint.</li>
+                  <li>Direct distribution and OTA updates via Leeorichi App Store.</li>
+                  <li>Universal Binary supporting Apple Silicon (M1-M4) & Intel Macs.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tính năng Tự động Cập nhật trực tiếp 1 chạm bên trong ứng dụng.</li>
+                  <li>Dọn gọn thanh tiêu đề Popover, tối ưu hoá hiệu năng và tiết kiệm tài nguyên.</li>
+                  <li>Universal Binary hỗ trợ toàn diện cả Apple Silicon (M1-M4) và Intel.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">16/11/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Integrated OTA Version Check connected to Leeorichi App Store.</li>
+                  <li>Configurable threshold Smart Memory Auto-Clean.</li>
+                  <li>Universal Binary support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Tích hợp hệ thống OTA Version Check kết nối trực tiếp với App Store Hub.</li>
+                  <li>Tự động dọn dẹp RAM thông minh (Smart Auto-Clean) theo ngưỡng cấu hình.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP 5: TV Dimmer -->
+      <article id="tvdimmer" class="app-card" data-platforms="android" data-keywords="tv dimmer overlay anti glare banding screen filter clock speed android tv xiaomi">
+
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="tvdimmer/icon.svg" alt="TV Dimmer Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">TV Dimmer</h2>
+              <span class="version-pill">v1.5</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android TV
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">Anti-Glare Overlay &amp; Live HUD</span>
+              <span class="i18n-vi">Lớp phủ giảm chói &amp; HUD mạng</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Lightweight fullscreen overlay for Android TV that tames harsh peak whites and vertical panel banding while preserving pure black levels. Features <strong>Smart Video/Cast Auto-Hide</strong>, persistent player OSD detection, and a customizable <strong>Clock &amp; Network Speed HUD</strong>.</span>
+          <span class="i18n-vi">Lớp phủ màn hình siêu nhẹ cho Android TV giúp hạ đỉnh trắng chói và giảm sọc dọc mà vẫn giữ nền đen sâu. Hỗ trợ <strong>tự ẩn thông minh khi xem video/Cast</strong>, giữ lớp lọc khi mở menu trình phát, kèm <strong>Đồng hồ &amp; Tốc độ mạng trực tiếp</strong>.</span>
+        </p>
+
+        <!-- Feature Tags -->
+        <div class="tag-list">
+          <span class="tag-item"><span class="i18n-en">Anti-Banding</span><span class="i18n-vi">Chống sọc tím</span></span>
+          <span class="tag-item"><span class="i18n-en">Smart Video / Cast</span><span class="i18n-vi">Tự ẩn Video / Cast</span></span>
+          <span class="tag-item"><span class="i18n-en">Clock &amp; Net HUD</span><span class="i18n-vi">Giờ &amp; Tốc độ mạng</span></span>
+          <span class="tag-item">37 KB Native</span>
+        </div>
+
+        <!-- Spec Line -->
+        <div class="app-screenshots">
+          <a href="tvdimmer/screenshot-main.png" target="_blank" class="app-screenshot-link" title="TV Dimmer Settings">
+            <img src="tvdimmer/screenshot-main.png" alt="TV Dimmer Settings" class="app-screenshot-img" loading="lazy">
+          </a>
+          <a href="tvdimmer/screenshot-overlay.png" target="_blank" class="app-screenshot-link" title="TV Dimmer Overlay">
+            <img src="tvdimmer/screenshot-overlay.png" alt="TV Dimmer Overlay" class="app-screenshot-img" loading="lazy">
+          </a>
+        </div>
+
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">37 KB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">04/12/2026</span>
+          </div>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/TvDimmer-v1.5.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.5)</span>
+              <span class="i18n-vi">Tải APK (v1.5)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('TV Dimmer v1.5', 'tvdimmer/icon.svg', '/tvdimmer/TvDimmer-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('tvdimmer', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Changelog Accordion -->
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History & Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.5</span>
+                  <span class="timeline-date">04/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Persistent player OSD detection: keeps overlay active while seekbars or menus remain visible on SmartTube/video apps, hiding cleanly when dismissed.</li>
+                  <li>Live Clock &amp; Network Speed HUD with 6 selectable screen positions.</li>
+                  <li>Mandatory 3-permission setup screen, Chromecast/Miracast auto-hide, configurable OSD delay (default 6s), and English/Vietnamese UI.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Giữ lớp phủ suốt thời gian menu/thanh tua đang mở trên SmartTube &amp; app video, tự ẩn ngay khi đóng menu.</li>
+                  <li>Hiển thị Đồng hồ &amp; Tốc độ mạng trực tiếp với 6 vị trí tuỳ chọn.</li>
+                  <li>Màn hình thiết lập đủ 3 quyền bắt buộc, hỗ trợ tự ẩn khi Cast, chỉnh số giây chờ OSD (mặc định 6s) và giao diện Anh/Việt.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- App Card: GitSync -->
+      <article id="gitsync" class="app-card" data-platforms="android" data-keywords="gitsync github sync selective folder single file pat saf android">
+
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="gitsync/icon.svg" alt="GitSync Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">GitSync</h2>
+              <span class="version-pill">v1.1.0</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">GitHub Selective Sync</span>
+              <span class="i18n-vi">Đồng bộ GitHub chọn lọc</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">One-way GitHub to Android sync for specific folders or single files from public and private repositories. Uses GitHub REST API with SHA diffing, Storage Access Framework (SAF), WorkManager background schedules, and Keystore-encrypted PAT storage.</span>
+          <span class="i18n-vi">Đồng bộ 1 chiều từ GitHub (repo public/private) về điện thoại Android theo từng thư mục hoặc file đơn lẻ. Tối ưu bằng SHA qua GitHub REST API, lưu qua Storage Access Framework (SAF), chạy nền WorkManager và mã hóa PAT bằng Android Keystore.</span>
+        </p>
+
+        <div class="tag-list">
+          <span class="tag-item">GitHub API</span>
+          <span class="tag-item"><span class="i18n-en">Folder &amp; Single File</span><span class="i18n-vi">Thư mục &amp; File lẻ</span></span>
+          <span class="tag-item">SAF Storage</span>
+          <span class="tag-item">Private Repos</span>
+        </div>
+
+<div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">1.5 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">09/12/2026</span>
+          </div>
+        </div>
+
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-v1.1.0.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.1.0)</span>
+              <span class="i18n-vi">Tải APK (v1.1.0)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('GitSync v1.1.0', 'gitsync/icon.svg', '/gitsync/GitSync-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('gitsync', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History &amp; Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.0</span>
+                  <span class="timeline-date">09/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Initial release: Sync selected folders or single files from public &amp; private GitHub repositories via SAF.</li>
+                  <li>In-app GitHub repo tree browser, SHA-based incremental sync, safe remote deletion tracking, and WorkManager scheduling.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Phiên bản đầu tiên: Đồng bộ thư mục hoặc file đơn lẻ từ repo GitHub public/private về máy qua SAF.</li>
+                  <li>Duyệt cây thư mục GitHub trực tiếp trong app, đồng bộ tăng dần theo SHA, xóa an toàn file bị xóa trên remote và chạy nền WorkManager.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- App Card: aMD -->
+      <article id="amd" class="app-card" data-platforms="android" data-keywords="amd dev docs reader markdown pdf txt epub azw3 amz3 code syntax highlight toc android tv">
+
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="amd/icon.svg" alt="aMD Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">aMD</h2>
+              <span class="version-pill">v1.2.0</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.551 0 .9993.4482.9993.9993.0001.5511-.4483.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4482.9993.9993 0 .5511-.4482.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.412 13.8533 8.082 12 8.082s-3.5902.33-5.1367.8677L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/>
+                </svg>
+                Android &amp; Android TV
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">Dev Docs Reader</span>
+              <span class="i18n-vi">Dev Docs Reader</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Offline Dev Docs &amp; Ebook Reader for Android phones and Android TV. Open folders or single <code>.md</code>, <code>.pdf</code>, <code>.txt</code>, <code>.epub</code> &amp; <code>.azw3</code> (<code>.amz3</code>) files, navigate <strong>relative index links</strong> with Back history, and read with syntax highlighting, Mermaid diagrams, Study Mode, flicker-free PDF zoom &amp; night-mode inversion, TOC, search, and bookmarks.<br>Need macOS, Windows, or Web? Try <a href="amd-online/" style="color: var(--accent, #2563eb); font-weight: 600; text-decoration: underline;">aMD Online</a>.</span>
+          <span class="i18n-vi">Trình đọc tài liệu lập trình &amp; sách offline (<strong>Dev Docs Reader</strong>) cho điện thoại Android và Android TV. Mở cả thư mục hoặc file <code>.md</code>, <code>.pdf</code>, <code>.txt</code>, <code>.epub</code>, <code>.azw3</code> (<code>.amz3</code>) lẻ, bấm <strong>link chỉ mục nội bộ</strong> có Back lịch sử, kèm tô màu code, Mermaid, Study Mode, đọc PDF zoom mượt không chớp &amp; đảo màu ban đêm, mục lục TOC, tìm kiếm và 4 theme.<br>Dùng trên macOS, Windows hoặc Web? Thử ngay <a href="amd-online/" style="color: var(--accent, #2563eb); font-weight: 600; text-decoration: underline;">aMD Online</a>.</span>
+        </p>
+
+        <div class="tag-list">
+          <span class="tag-item">GFM &amp; Code</span>
+          <span class="tag-item"><span class="i18n-en">Offline PDF</span><span class="i18n-vi">Đọc PDF Offline</span></span>
+          <span class="tag-item">TXT / EPUB / AZW3</span>
+          <span class="tag-item">Phone &amp; TV</span>
+        </div>
+
+        <div class="app-screenshots">
+          <a href="amd/screenshot-home.png" target="_blank" class="app-screenshot-link" title="aMD Home">
+            <img src="amd/screenshot-home.png" alt="aMD Home" class="app-screenshot-img" loading="lazy">
+          </a>
+          <a href="amd/screenshot-pdf.png" target="_blank" class="app-screenshot-link" title="aMD PDF Reader">
+            <img src="amd/screenshot-pdf.png" alt="aMD PDF Reader" class="app-screenshot-img" loading="lazy">
+          </a>
+        </div>
+
+<div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">2.7 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">10/12/2026</span>
+          </div>
+        </div>
+
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-v1.2.0.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+              </svg>
+              <span class="i18n-en">Download APK (v1.2.0)</span>
+              <span class="i18n-vi">Tải APK (v1.2.0)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('aMD v1.2.0', 'amd/icon.svg', '/amd/aMD-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('amd', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History &amp; Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Initial release for Android phones and Android TV (adaptive 1/2-pane UI + D-pad scrolling).</li>
+                  <li>Offline GFM Markdown &amp; syntax highlighting (highlight.js), code copy, line numbers, word-wrap toggle.</li>
+                  <li>Relative .md index links with Back history, auto TOC (H1–H4), in-file search, bookmarks, and 4 themes.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Phiên bản đầu tiên hỗ trợ điện thoại Android và Android TV (giao diện thích ứng 1/2 cột + cuộn D-pad).</li>
+                  <li>Render Markdown GFM &amp; tô màu code offline (highlight.js), nút Copy, số dòng, bật/tắt word-wrap.</li>
+                  <li>Mở link .md tương đối có Back lịch sử, mục lục tự động (H1–H4), tìm kiếm trong file, đánh dấu và 4 theme.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- App Card: aMD Online -->
+      <article id="amd-online" class="app-card" data-platforms="web macos" data-keywords="amd online web macos windows markdown reader code syntax highlight toc browser">
+
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="amd-online/icon.svg" alt="aMD Online Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">aMD Online</h2>
+              <span class="version-pill">v1.3.0</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+                Web / macOS / Windows
+              </span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">Web Markdown Reader</span>
+              <span class="i18n-vi">Trình đọc Markdown trên Web</span>
+            </div>
+          </div>
+        </header>
+
+        <p class="app-desc">
+          <span class="i18n-en">Client-side Markdown &amp; code reader for <strong>Web, macOS, and Windows</strong> browsers. Open local .md files, folders, or URLs directly in your browser with <strong>zero server upload</strong>, plus 5 themes, TOC, search, and bookmarks.</span>
+          <span class="i18n-vi">Trình đọc Markdown &amp; code chạy trực tiếp trên trình duyệt <strong>Web, macOS và Windows</strong>. Mở file .md, cả thư mục hoặc link URL ngay trên máy với <strong>0% upload lên server</strong>, kèm 5 theme, mục lục TOC, tìm kiếm và đánh dấu.</span>
+        </p>
+
+        <div class="tag-list">
+          <span class="tag-item"><span class="i18n-en">100% Local</span><span class="i18n-vi">100% Cục bộ</span></span>
+          <span class="tag-item"><span class="i18n-en">Folder &amp; Drag-Drop</span><span class="i18n-vi">Mở thư mục &amp; Kéo thả</span></span>
+          <span class="tag-item"><span class="i18n-en">5 Themes</span><span class="i18n-vi">5 Giao diện</span></span>
+          <span class="tag-item">PWA</span>
+        </div>
+
+
+        <div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Mode</span><span class="i18n-vi">Chế độ</span></span>
+            <span class="spec-value">Web / PWA</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">OS</span>
+            <span class="spec-value">macOS / Win / Web</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">07/12/2026</span>
+          </div>
+        </div>
+
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="amd-online/" class="btn btn-solid-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              <span class="i18n-en">Open Web App (v1.3.0)</span>
+              <span class="i18n-vi">Mở Web App (v1.3.0)</span>
+            </a>
+
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('aMD Online v1.3.0', 'amd-online/icon.svg', '/amd-online/')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </button>
+
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('amd-online', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="changelog-box">
+          <details>
+            <summary class="changelog-toggle">
+              <div class="changelog-toggle-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span class="i18n-en">Release History &amp; Changelog</span>
+                <span class="i18n-vi">Nhật ký cập nhật</span>
+              </div>
+              <svg class="toggle-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="changelog-drawer">
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Updated app subtitle to <strong>Dev Docs Reader</strong> with distinct icons for each document format.</li>
+                  <li>Fixed PDF pinch-zoom flickering on phones by decoupling GPU scaling from debounced high-DPI page rendering.</li>
+                  <li>Added offline reading support for <code>.txt</code>, <code>.epub</code> (chapters, TOC &amp; embedded images), and <code>.azw3</code> / <code>.amz3</code> Kindle ebooks with full theme, search, and progress support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Đổi tiêu đề phụ ứng dụng thành <strong>Dev Docs Reader</strong> kèm icon phân biệt cho từng định dạng tài liệu.</li>
+                  <li>Sửa lỗi chớp màn hình khi zoom PDF trên điện thoại bằng cách tách zoom GPU khỏi render trang độ phân giải cao.</li>
+                  <li>Hỗ trợ đọc offline các file <code>.txt</code>, <code>.epub</code> (chương, mục lục TOC &amp; ảnh nhúng) và <code>.azw3</code> / <code>.amz3</code> với đầy đủ theme, tìm kiếm và lưu vị trí đọc.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">10/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added native offline PDF reader supporting single .pdf files, folders mixing .md &amp; .pdf, relative PDF links (#page=N), and remote PDF URLs.</li>
+                  <li>Added smooth pinch/double-tap zoom, floating page navigator &amp; Go-to-Page dialog, Dark/AMOLED page inversion, Sepia tint, and Android TV D-pad controls.</li>
+                  <li>Switched in-app OTA updater strictly to GitHub Raw endpoints with forceUpdate dialog support.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Bổ sung trình đọc PDF offline (mở file .pdf lẻ, thư mục chung .md &amp; .pdf, link nội bộ #page=N và tải PDF từ URL).</li>
+                  <li>Hỗ trợ zoom 2 ngón / chạm đúp, thanh điều hướng &amp; nhảy trang nhanh, đảo màu PDF ban đêm (Dark/AMOLED), Sepia và điều khiển D-pad trên TV.</li>
+                  <li>Chuẩn hóa OTA cập nhật qua GitHub Raw kèm hỗ trợ forceUpdate.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.3.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid Preview lightbox with drag-to-pan and scroll/button zoom, plus Mermaid Theme selector in Settings.</li>
+                  <li>Added Study Mode (TOC Q&amp;A) gated by <code>&lt;!-- study-mode: true --&gt;</code> with single-card accordion answers, level filter, shuffle, and progress tracking.</li>
+                  <li>Added filename filter &amp; single Expand/Collapse toggle in sidebar, and separated Recent Folders above Recent Files.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Thêm chế độ Preview Mermaid phóng to/thu nhỏ và kéo thả, kèm cài đặt Mermaid Theme trong Settings.</li>
+                  <li>Thêm Study Mode (học thuộc theo TOC) kích hoạt qua cờ <code>&lt;!-- study-mode: true --&gt;</code>, mở từng đáp án một, lọc cấp heading, xáo trộn và đếm tiến độ.</li>
+                  <li>Thêm lọc tên file &amp; 1 nút toggle Expand/Collapse gọn ở sidebar, tách riêng Recent Folders bên trên Recent Files.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.2.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Added Mermaid diagram rendering (```mermaid / ```mmd) with automatic theme sync and Diagram/Source toggle.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hỗ trợ render biểu đồ Mermaid (```mermaid / ```mmd), tự đồng bộ theo theme và có nút chuyển Diagram/Source.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.1.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Nested folder tree view in sidebar with per-folder toggle and Expand/Collapse All buttons.</li>
+                  <li>Upgraded Recent Files to Recent Files &amp; Folders with offline folder caching.</li>
+                  <li>Added host/frame protection, build minification, and Copyright &copy; leeorichi notice.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Hiển thị cây thư mục lồng nhau ở sidebar kèm nút Collapse/Expand từng thư mục và tất cả.</li>
+                  <li>Nâng cấp Recent Files thành Recent Files &amp; Folders, hỗ trợ mở lại cả thư mục từ cache.</li>
+                  <li>Bổ sung bảo vệ domain/iframe, minify bản build và thông tin Copyright &copy; leeorichi.</li>
+                </ul>
+              </div>
+              <div class="timeline-entry">
+                <div class="timeline-dot"></div>
+                <div class="timeline-header">
+                  <span class="timeline-version">v1.0.0</span>
+                  <span class="timeline-date">07/12/2026</span>
+                </div>
+                <ul class="timeline-list i18n-en">
+                  <li>Initial Web/PWA release of aMD Online for macOS, Windows, and Web browsers.</li>
+                  <li>100% client-side reading: open local .md files, folders, drag &amp; drop, paste, or load from URL.</li>
+                  <li>Supports 5 themes (System, Light, Dark, AMOLED, Sepia), TOC, Ctrl/Cmd+F search, and local bookmarks.</li>
+                </ul>
+                <ul class="timeline-list i18n-vi">
+                  <li>Phiên bản Web/PWA đầu tiên của aMD Online cho trình duyệt macOS, Windows và Web.</li>
+                  <li>Đọc 100% phía client: mở file .md, mở cả thư mục, kéo-thả, dán nội dung hoặc tải từ URL.</li>
+                  <li>Hỗ trợ 5 giao diện (Hệ thống, Sáng, Tối, AMOLED, Sepia), mục lục TOC, tìm kiếm Ctrl/Cmd+F và đánh dấu cục bộ.</li>
+                </ul>
+              </div>
+            </div>
+          </details>
+        </div>
+
+      </article>
+
+      <!-- APP: NoticeFix -->
+      <article id="noticefix" class="app-card" data-platforms="android" data-keywords="noticefix realme coloros oppo oneplus notification fix shizuku doze caffeine volume">
+        <header class="card-header">
+          <div class="app-icon-container">
+            <img src="noticefix/icon.svg" alt="NoticeFix Icon" class="app-icon-img">
+          </div>
+          <div class="card-title-group">
+            <div class="card-title-row">
+              <h2 class="app-name">NoticeFix</h2>
+              <span class="version-pill">v1.1.1</span>
+            </div>
+            <div class="app-meta-tags">
+              <span class="platform-badge">Android</span>
+              <span class="meta-separator">•</span>
+              <span class="i18n-en">CN ROM Notification Fixer</span>
+              <span class="i18n-vi">Fix thông báo ROM nội địa</span>
+            </div>
+          </div>
+        </header>
+        <p class="app-desc">
+          <span class="i18n-en">Diagnose and fix delayed or missed notifications on Realme / OPPO / OnePlus Chinese ROMs via Shizuku (no root). Includes hidden ColorOS shortcuts (Wireless Debugging, Private DNS, Build Number) plus Caffeine &amp; Volume Quick Settings tiles.</span>
+          <span class="i18n-vi">Chẩn đoán và sửa lỗi trễ/mất thông báo trên ROM nội địa Realme / OPPO / OnePlus qua Shizuku (không cần root). Tích hợp mở nhanh cài đặt ẩn ColorOS (Wireless Debugging, Private DNS, Build Number) kèm Tile Caffeine &amp; Volume.</span>
+        </p>
+        <div class="tag-list">
+          <span class="tag-item">Shizuku</span>
+          <span class="tag-item">Doze Whitelist</span>
+          <span class="tag-item"><span class="i18n-en">ColorOS Shortcuts</span><span class="i18n-vi">Cài đặt ẩn ColorOS</span></span>
+          <span class="tag-item">Caffeine &amp; Volume Tiles</span>
+        </div>
+<div class="spec-row">
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Size</span><span class="i18n-vi">Dung lượng</span></span>
+            <span class="spec-value">14.3 MB</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label">Min OS</span>
+            <span class="spec-value">Android 8.0+</span>
+          </div>
+          <div class="spec-divider"></div>
+          <div class="spec-item">
+            <span class="spec-label"><span class="i18n-en">Updated</span><span class="i18n-vi">Cập nhật</span></span>
+            <span class="spec-value">10/12/2026</span>
+          </div>
+        </div>
+        <div class="actions-container">
+          <div class="actions-primary-row">
+            <a href="https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-v1.1.1.apk" class="btn btn-solid-primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span class="i18n-en">Download APK (v1.1.1)</span>
+              <span class="i18n-vi">Tải APK (v1.1.1)</span>
+            </a>
+            <button type="button" class="btn btn-outline btn-icon-only" onclick="openQRModal('NoticeFix v1.1.1', 'noticefix/icon.svg', '/noticefix/NoticeFix-latest.apk')" title="Scan QR Code">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+            </button>
+            <button type="button" class="btn btn-outline btn-icon-only btn-copy" onclick="copyAppLink('noticefix', this)" title="Copy Link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            </button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+  </main>
+
+  <!-- Clean QR Code Modal Dialog -->
+  <div id="qrModal" class="modal-backdrop" onclick="onModalBackdropClick(event)">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" onclick="closeQRModal()" aria-label="Close dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header-app">
+        <div class="modal-app-icon">
+          <img id="modalAppIcon" src="" alt="">
+        </div>
+        <h3 id="modalAppTitle" class="modal-app-title">App Name</h3>
+      </div>
+
+      <div class="modal-qr-frame">
+        <img id="modalQrImg" src="" alt="QR Code" class="modal-qr-img">
+      </div>
+
+      <p class="modal-instructions">
+        <span class="i18n-en">Scan with your phone camera to download directly to your device:</span>
+        <span class="i18n-vi">Mở máy ảnh điện thoại quét mã QR bên trên để tải trực tiếp:</span>
+      </p>
+
+      <div class="modal-url-box">
+        <span id="modalUrlText" class="modal-url-text">https://...</span>
+        <button type="button" class="modal-copy-url-btn" onclick="copyModalUrl(this)">
+          <span class="i18n-en">Copy URL</span>
+          <span class="i18n-vi">Chép URL</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Preview Modal -->
+  <div id="screenshotModal" class="modal-backdrop" onclick="onScreenshotBackdropClick(event)">
+    <div class="screenshot-modal-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close-btn" onclick="closeScreenshotModal()" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="screenshot-modal-header">
+        <span id="screenshotModalTitle" class="screenshot-modal-title">Preview</span>
+        <span id="screenshotModalCounter" class="screenshot-modal-counter">1 / 1</span>
+      </div>
+      <div class="screenshot-modal-stage">
+        <img id="screenshotModalImg" class="screenshot-modal-img" src="" alt="Screenshot Preview">
+      </div>
+      <div class="screenshot-modal-nav">
+        <button type="button" class="btn btn-outline" onclick="stepScreenshot(-1)">← Prev</button>
+        <button type="button" class="btn btn-outline" onclick="stepScreenshot(1)">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p class="footer-copy">© 2026 <strong>Leeorichi</strong></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    const baseUrl = window.location.protocol === 'file:'
+      ? 'https://leeorichi.cv'
+      : window.location.origin + window.location.pathname.replace(/\/$/, '');
+    let activeFilter = 'all';
+    let searchQuery = '';
+
+    let archiveLoading = false;
+    let archiveLoadedAt = 0;
+    let archiveFingerprint = null;
+    async function loadArchiveCards(force = false) {
+      if (archiveLoading || (!force && Date.now() - archiveLoadedAt < 10000)) return;
+      archiveLoading = true;
+      const grid = document.getElementById('appsGrid');
+      const status = document.getElementById('archiveStatus');
+      const refresh = document.getElementById('archiveRefresh');
+      if (refresh) refresh.disabled = true;
+      try {
+        const endpoint = 'https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/index.json?t=' + Date.now();
+        const response = await fetch(endpoint, { cache: 'no-store' });
+        if (!response.ok) throw new Error('Archive HTTP ' + response.status);
+        const files = await response.json();
+        if (!Array.isArray(files)) throw new Error('Invalid archive index');
+        archiveLoadedAt = Date.now();
+        if (status) status.textContent = (document.documentElement.lang === 'vi' ? 'Đã đồng bộ · ' : 'Synced · ') + new Date().toLocaleTimeString();
+        const fingerprint = JSON.stringify(files);
+        if (fingerprint === archiveFingerprint) return;
+        const fragment = document.createDocumentFragment();
+        files.filter(file => file.name && file.name.toLowerCase().endsWith('.apk')).forEach((file, index) => {
+          const name = file.appName || file.packageName || file.name.replace(/\.apk$/i, '');
+          const version = file.versionName || 'APK';
+          const size = file.size ? (file.size / 1048576).toFixed(1) + ' MB' : 'APK';
+          const card = document.createElement('article');
+          card.id = 'archive-file-' + index;
+          card.className = 'app-card is-hidden';
+          card.dataset.platforms = 'archive';
+          card.dataset.archiveDynamic = 'true';
+          card.dataset.keywords = ['archive', 'apk', name, file.packageName || '', version, file.name].join(' ');
+          card.innerHTML = '<header class="card-header"><div class="app-icon-container"><img class="app-icon-img" loading="lazy"></div><div class="card-title-group"><div class="card-title-row"><h2 class="app-name"></h2><span class="version-pill"></span></div><div class="app-meta-tags"><span class="platform-badge">Archive</span><span class="meta-separator">•</span><span class="archive-size"></span></div></div></header><p class="app-desc archive-file-name"></p><div class="spec-row"><div class="spec-item"><span class="spec-label">Package</span><span class="spec-value archive-package"></span></div><div class="spec-divider"></div><div class="spec-item"><span class="spec-label">Min API</span><span class="spec-value archive-min-sdk"></span></div></div><div class="actions-container"><div class="actions-primary-row"><a class="btn btn-solid-primary archive-download" target="_blank" rel="noopener noreferrer"></a></div></div>';
+          const icon = card.querySelector('.app-icon-img');
+          icon.src = file.iconUrl ? file.iconUrl + (file.iconUrl.includes('?') ? '&' : '?') + 'archive=' + archiveLoadedAt : 'archive-apk/icon.svg';
+          icon.alt = name + ' icon';
+          icon.onerror = () => { icon.onerror = null; icon.src = 'archive-apk/icon.svg'; };
+          card.querySelector('.app-name').textContent = name;
+          card.querySelector('.version-pill').textContent = 'v' + version;
+          card.querySelector('.archive-size').textContent = size;
+          card.querySelector('.archive-file-name').textContent = file.description ? file.description + ' · ' + file.name : file.name;
+          card.querySelector('.archive-package').textContent = file.packageName || '—';
+          card.querySelector('.archive-min-sdk').textContent = file.minSdkVersion || '—';
+          const download = card.querySelector('.archive-download');
+          download.href = file.download_url;
+          download.innerHTML = '<span class="i18n-en">Download APK</span><span class="i18n-vi">Tải APK</span>';
+          fragment.appendChild(card);
+        });
+        grid.querySelectorAll('[data-archive-dynamic]').forEach(card => card.remove());
+        grid.appendChild(fragment);
+        archiveFingerprint = fingerprint;
+        applyAppFilters();
+      } catch (error) {
+        if (status) status.textContent = document.documentElement.lang === 'vi' ? 'Chưa đồng bộ được. Bấm Làm mới để thử lại.' : 'Could not sync. Refresh to retry.';
+      } finally {
+        archiveLoading = false;
+        if (refresh) refresh.disabled = false;
+      }
+    }
+    loadArchiveCards();
+    setInterval(() => { if (!document.hidden && activeFilter === 'archive') loadArchiveCards(); }, 15000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && activeFilter === 'archive') loadArchiveCards(true); });
+    window.addEventListener('focus', () => { if (activeFilter === 'archive') loadArchiveCards(); });
+
+    // Language Controller
+    function setLanguage(lang) {
+      if (lang !== 'en' && lang !== 'vi') lang = 'en';
+      document.documentElement.lang = lang;
+      try {
+        localStorage.setItem('appstore_lang', lang);
+      } catch (e) {}
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      });
+    }
+
+    // Init Language
+    (function initLanguage() {
+      let saved = 'en';
+      try {
+        saved = localStorage.getItem('appstore_lang') || 'en';
+      } catch (e) {}
+      setLanguage(saved);
+      applyAppFilters();
+    })();
+
+    // Platform Filter
+    function filterPlatform(platform) {
+      activeFilter = platform;
+      const toolbar = document.getElementById('archiveToolbar');
+      if (toolbar) toolbar.style.display = platform === 'archive' ? 'flex' : 'none';
+      if (platform === 'archive') loadArchiveCards(true);
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-filter') === platform);
+      });
+      applyAppFilters();
+    }
+
+    // Search Filter
+    function filterSearch(query) {
+      searchQuery = (query || '').toLowerCase().trim();
+      applyAppFilters();
+    }
+
+    // Apply combined filters (Archive stays isolated from All & platform tabs)
+    function applyAppFilters() {
+      const cards = document.querySelectorAll('.app-card');
+      cards.forEach(card => {
+        const platforms = (card.getAttribute('data-platforms') || '').split(' ');
+        const isArchive = platforms.includes('archive');
+        const matchesPlatform = activeFilter === 'all'
+          ? !isArchive
+          : (activeFilter === 'archive' ? isArchive : (!isArchive && platforms.includes(activeFilter)));
+        
+        let matchesSearch = true;
+        if (searchQuery) {
+          const keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
+          const text = card.textContent.toLowerCase();
+          matchesSearch = keywords.includes(searchQuery) || text.includes(searchQuery);
+        }
+
+        if (matchesPlatform && matchesSearch) {
+          card.classList.remove('is-hidden');
+        } else {
+          card.classList.add('is-hidden');
+        }
+      });
+      document.querySelectorAll('.filter-btn[data-filter]').forEach(button => {
+        const filter = button.dataset.filter;
+        const count = Array.from(cards).filter(card => {
+          const platforms = (card.dataset.platforms || '').split(' ');
+          return filter === 'all' ? !platforms.includes('archive') : platforms.includes(filter);
+        }).length;
+        const badge = button.querySelector('.filter-count');
+        if (badge) badge.textContent = count;
+      });
+    }
+
+    // Modal Controller
+    function openQRModal(appTitle, iconSrc, downloadRelPath) {
+      const fullUrl = /\.(apk|zip|dmg|exe|pkg)$/i.test(downloadRelPath) ? 'https://raw.githubusercontent.com/leeorichi/app-store/main/' + downloadRelPath.replace(/^\//, '') : baseUrl + downloadRelPath;
+      const modal = document.getElementById('qrModal');
+      const titleEl = document.getElementById('modalAppTitle');
+      const iconEl = document.getElementById('modalAppIcon');
+      const qrEl = document.getElementById('modalQrImg');
+      const urlEl = document.getElementById('modalUrlText');
+
+      titleEl.textContent = appTitle;
+      iconEl.src = iconSrc;
+      urlEl.textContent = fullUrl;
+      urlEl.dataset.copyValue = fullUrl;
+      
+      // High-resolution crisp QR Code
+      qrEl.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=12&data=' + encodeURIComponent(fullUrl);
+
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeQRModal() {
+      const modal = document.getElementById('qrModal');
+      modal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+
+    function onModalBackdropClick(e) {
+      if (e.target.id === 'qrModal') {
+        closeQRModal();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeQRModal();
+        closeScreenshotModal();
+      } else if (document.getElementById('screenshotModal').classList.contains('is-open')) {
+        if (e.key === 'ArrowLeft') stepScreenshot(-1);
+        if (e.key === 'ArrowRight') stepScreenshot(1);
+      }
+    });
+
+    // Screenshot Preview Lightbox + Auto Preview Button
+    let previewImages = [];
+    let previewIndex = 0;
+
+    function openScreenshotModal(title, images, startIdx = 0) {
+      if (!images || !images.length) return;
+      previewImages = images;
+      previewIndex = Math.max(0, Math.min(startIdx, images.length - 1));
+      document.getElementById('screenshotModalTitle').textContent = title;
+      renderScreenshotSlide();
+      document.getElementById('screenshotModal').classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function renderScreenshotSlide() {
+      document.getElementById('screenshotModalImg').src = previewImages[previewIndex];
+      document.getElementById('screenshotModalCounter').textContent = `${previewIndex + 1} / ${previewImages.length}`;
+    }
+
+    function stepScreenshot(delta) {
+      if (!previewImages.length) return;
+      previewIndex = (previewIndex + delta + previewImages.length) % previewImages.length;
+      renderScreenshotSlide();
+    }
+
+    function closeScreenshotModal() {
+      document.getElementById('screenshotModal').classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+
+    function onScreenshotBackdropClick(e) {
+      if (e.target.id === 'screenshotModal') closeScreenshotModal();
+    }
+
+    (function initScreenshotButtons() {
+      document.querySelectorAll('.app-card').forEach(card => {
+        const imgs = Array.from(card.querySelectorAll('.app-screenshots img'));
+        if (!imgs.length) return;
+        const srcs = imgs.map(img => img.getAttribute('src'));
+        const appName = card.querySelector('.app-name')?.textContent?.trim() || 'Screenshots';
+
+        card.querySelectorAll('.app-screenshot-link').forEach((link, idx) => {
+          link.addEventListener('click', (e) => {
+            e.preventDefault();
+            openScreenshotModal(appName, srcs, idx);
+          });
+        });
+
+        const row = card.querySelector('.actions-primary-row');
+        if (row) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn btn-outline btn-icon-only';
+          btn.title = 'Preview Screenshots';
+          btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>';
+          btn.addEventListener('click', () => openScreenshotModal(appName, srcs, 0));
+          row.appendChild(btn);
+        }
+      });
+    })();
+
+    // Copy App Anchor Link
+    function copyAppLink(appId, btn) {
+      const shareUrl = baseUrl + '/#' + appId;
+      const isVi = document.documentElement.lang === 'vi';
+      const onCopied = () => {
+        btn.classList.add('copied');
+        setTimeout(() => {
+          btn.classList.remove('copied');
+        }, 1800);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(shareUrl).then(onCopied).catch(() => {
+          fallbackCopy(shareUrl, onCopied);
+        });
+      } else {
+        fallbackCopy(shareUrl, onCopied);
+      }
+    }
+
+    // Copy Modal Direct URL
+    function copyModalUrl(btn) {
+      const urlEl = document.getElementById('modalUrlText');
+      const text = urlEl.dataset.copyValue || urlEl.textContent;
+      const isVi = document.documentElement.lang === 'vi';
+      const originalText = btn.innerHTML;
+      
+      const onCopied = () => {
+        btn.textContent = isVi ? '✓ Đã chép!' : '✓ Copied!';
+        setTimeout(() => {
+          btn.innerHTML = originalText;
+        }, 1800);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onCopied).catch(() => {
+          fallbackCopy(text, onCopied);
+        });
+      } else {
+        fallbackCopy(text, onCopied);
+      }
+    }
+
+    // Fallback copy for legacy environments
+    function fallbackCopy(text, callback) {
+      const textArea = document.createElement('textarea');
+      textArea.value = text;
+      textArea.style.position = 'fixed';
+      textArea.style.left = '-9999px';
+      textArea.style.top = '0';
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        callback();
+      } catch (err) {
+        console.error('Fallback copy failed', err);
+      }
+      document.body.removeChild(textArea);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "versionCode": 9,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-v1.2.0.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-latest.apk",
+  "changelog": "• Dev Docs Reader: Renamed Home subtitle to Dev Docs Reader and updated document type icons & hints.\n• Flicker-Free PDF Zoom: Decoupled pinch/double-tap GPU scaling from PdfRenderer bitmap buckets so PDF pages never flash or show loading spinners while zooming on phones.\n• New Formats (.txt, .epub, .azw3 / .amz3): Added offline reading support for plain text files, EPUB ebooks (spine chapters, NCX/Nav TOC & embedded images), and Kindle AZW3/AMZ3/MOBI ebooks (PalmDOC/KF8 & embedded images) with full theme, font size, search, and progress support.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-10",
+  "fileSize": "2.7 MB",
+  "minSdkVersion": 26
+}

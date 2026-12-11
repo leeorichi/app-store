@@ -1,0 +1,12 @@
+{
+  "versionCode": 3,
+  "versionName": "1.1.0",
+  "apkUrl": "",
+  "downloadUrl": "",
+  "changelog": "Release 1.1.0 has been withdrawn. The generic APK tools are maintained separately; no automatic replacement is offered.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-11",
+  "fileSize": "17.3 MB",
+  "minSdkVersion": 28,
+  "withdrawn": true
+}

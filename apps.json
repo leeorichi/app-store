@@ -11,40 +11,6 @@
   },
   "apps": [
     {
-      "id": "akpatcher",
-      "name": "AKPatcher",
-      "packageName": "com.leeorichi.akpatcher",
-      "categoryEn": "APK Tools",
-      "categoryVi": "Công cụ APK",
-      "descriptionEn": "APK verification and signed copies with a web operation catalog, local file cleanup and GitHub Archive upload/delete management.",
-      "descriptionVi": "Xác minh và ký bản sao APK, catalog thao tác trên web, xóa file đã tạo và quản lý upload/xóa file GitHub Archive.",
-      "platforms": [
-        "android"
-      ],
-      "platformLabel": "Android",
-      "tagsEn": [
-        "APK catalog",
-        "Private signing keys",
-        "GitHub Archive",
-        "aMD themes"
-      ],
-      "tagsVi": [
-        "Catalog APK",
-        "Khóa ký riêng",
-        "GitHub Archive",
-        "Theme aMD"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/icon.svg",
-      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/version.json",
-      "fallbackVersionCode": 3,
-      "fallbackVersionName": "1.1.0",
-      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/akpatcher/AKPatcher-latest.apk",
-      "fallbackFileSize": "17.3 MB",
-      "fallbackReleaseDate": "2026-12-11",
-      "minSdkVersion": 28,
-      "minOsLabel": "Android 9.0+"
-    },
-    {
       "id": "reelcast",
       "name": "ReelCast",
       "packageName": "com.mytv.reelcast",

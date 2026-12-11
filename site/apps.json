@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "storeBaseUrl": "https://leeorichi.cv",
+  "updatedAt": "2026-12-11",
+  "selfApp": {
+    "id": "appstore",
+    "name": "Leeorichi Appstore",
+    "packageName": "com.leeorichi.appstore",
+    "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/version.json",
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/icon.svg"
+  },
+  "apps": [
+    {
+      "id": "reelcast",
+      "name": "ReelCast",
+      "packageName": "com.mytv.reelcast",
+      "categoryEn": "Video Streaming & Cast",
+      "categoryVi": "Truyền phát Video & Cast",
+      "descriptionEn": "Cast Facebook Reels and videos directly to Xiaomi TV, Android TV, and Chromecast in HD with 1 tap. Includes an in-app player with swipe gestures, up to 4.0x speed, and custom themes.",
+      "descriptionVi": "Truyền phát Facebook Reels và Video lên Xiaomi TV, Android TV và Chromecast chất lượng HD chỉ 1 chạm. Tích hợp trình phát video với cử chỉ vuốt, tốc độ tới 4.0x và nhiều theme.",
+      "platforms": [
+        "android",
+        "tv"
+      ],
+      "platformLabel": "Android & Android TV",
+      "tagsEn": [
+        "Google Cast",
+        "In-app Player",
+        "3-Zone Gestures",
+        "OTA Updates"
+      ],
+      "tagsVi": [
+        "Google Cast",
+        "Trình phát nội bộ",
+        "Cử chỉ 3 vùng",
+        "OTA Updates"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/version.json",
+      "fallbackVersionCode": 30,
+      "fallbackVersionName": "1.2.2",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/reelcast/ReelCast-latest.apk",
+      "fallbackFileSize": "5.1 MB",
+      "fallbackReleaseDate": "2026-12-05",
+      "minSdkVersion": 24,
+      "minOsLabel": "Android 7.0+"
+    },
+    {
+      "id": "tiyo2mp3",
+      "name": "TiYo2mp3",
+      "packageName": "com.mytv.tiyo2mp3",
+      "categoryEn": "YouTube & TikTok to MP3",
+      "categoryVi": "Tách MP3 YouTube & TikTok",
+      "descriptionEn": "Extract and save MP3 audio from YouTube videos, Shorts, and TikTok with 1 tap. Includes a vinyl record player with audio visualizer and MediaStore sync.",
+      "descriptionVi": "Tách và lưu file MP3 từ YouTube, Shorts và nhạc TikTok chỉ với 1 chạm. Tích hợp trình phát đĩa than với sóng nhạc và lưu MediaStore chuẩn.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "YouTube & TikTok",
+        "Multi-threaded",
+        "Vinyl Player",
+        "OTA Updates"
+      ],
+      "tagsVi": [
+        "YouTube & TikTok",
+        "Tải đa luồng",
+        "Trình phát đĩa than",
+        "OTA Updates"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/version.json",
+      "fallbackVersionCode": 5,
+      "fallbackVersionName": "1.0.4",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tiyo2mp3/TiYo2mp3-latest.apk",
+      "fallbackFileSize": "9.6 MB",
+      "fallbackReleaseDate": "2026-12-05",
+      "minSdkVersion": 24,
+      "minOsLabel": "Android 7.0+"
+    },
+    {
+      "id": "sync-clipboard",
+      "name": "Sync Clipboard",
+      "packageName": "com.syncclipboard.app",
+      "categoryEn": "E2EE Synchronization",
+      "categoryVi": "Đồng bộ mã hoá E2EE",
+      "descriptionEn": "Real-time cross-platform clipboard sync with End-to-End Encryption (AES-256-GCM). Works via Android Share Sheet, native macOS Menu Bar app, and web dashboard.",
+      "descriptionVi": "Đồng bộ Clipboard thời gian thực giữa Android, macOS và Web với mã hoá đầu cuối (AES-256-GCM). Gửi nhanh qua Android Share Sheet, app macOS Menu Bar và Web Dashboard.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "AES-256-GCM",
+        "Android Share",
+        "10m Auto-Expire",
+        "OTA Updates"
+      ],
+      "tagsVi": [
+        "AES-256-GCM",
+        "Android Share",
+        "Tự xoá 10 phút",
+        "OTA Updates"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/version.json",
+      "fallbackVersionCode": 4,
+      "fallbackVersionName": "1.0.3",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/sync-clipboard/SyncClipboard-latest.apk",
+      "fallbackFileSize": "21 MB",
+      "fallbackReleaseDate": "2026-11-18",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+"
+    },
+    {
+      "id": "tvdimmer",
+      "name": "TV Dimmer",
+      "packageName": "com.mytv.dimmer",
+      "categoryEn": "Anti-Glare Overlay & Live HUD",
+      "categoryVi": "Lớp phủ giảm chói & HUD mạng",
+      "descriptionEn": "Lightweight fullscreen overlay for Android TV that tames harsh peak whites and vertical panel banding while preserving pure black levels. Features Smart Video/Cast Auto-Hide, persistent player OSD detection, and a customizable Clock & Network Speed HUD.",
+      "descriptionVi": "Lớp phủ màn hình siêu nhẹ cho Android TV giúp hạ đỉnh trắng chói và giảm sọc dọc mà vẫn giữ nền đen sâu. Hỗ trợ tự ẩn thông minh khi xem video/Cast, giữ lớp lọc khi mở menu trình phát, kèm Đồng hồ & Tốc độ mạng trực tiếp.",
+      "platforms": [
+        "tv"
+      ],
+      "platformLabel": "Android TV",
+      "tagsEn": [
+        "Anti-Banding",
+        "Smart Video / Cast",
+        "Clock & Net HUD",
+        "37 KB Native"
+      ],
+      "tagsVi": [
+        "Chống sọc tím",
+        "Tự ẩn Video / Cast",
+        "Giờ & Tốc độ mạng",
+        "37 KB Native"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/version.json",
+      "fallbackVersionCode": 6,
+      "fallbackVersionName": "1.5",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/tvdimmer/TvDimmer-latest.apk",
+      "fallbackFileSize": "37 KB",
+      "fallbackReleaseDate": "2026-12-04",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.cv/tvdimmer/screenshot-main.png",
+        "https://leeorichi.cv/tvdimmer/screenshot-overlay.png"
+      ]
+    },
+    {
+      "id": "amd",
+      "name": "aMD",
+      "packageName": "com.leeorichi.amd",
+      "categoryEn": "Dev Docs Reader",
+      "categoryVi": "Dev Docs Reader",
+      "descriptionEn": "Offline Dev Docs & Ebook Reader for Android phones and Android TV. Open folders or single .md, .pdf, .txt, .epub & .azw3 (.amz3) files, navigate relative index links with Back history, and read comfortably with syntax highlighting, Mermaid diagrams, Study Mode, flicker-free PDF zoom & night-mode inversion, TOC, search, and bookmarks. Web/macOS/Windows version: https://leeorichi.cv/amd-online",
+      "descriptionVi": "Trình đọc tài liệu lập trình & sách offline (Dev Docs Reader) cho điện thoại Android và Android TV. Mở cả thư mục hoặc file .md, .pdf, .txt, .epub, .azw3 (.amz3) lẻ, bấm link chỉ mục nội bộ có Back lịch sử, kèm tô màu code, Mermaid, Study Mode, đọc PDF zoom mượt không chớp & đảo màu ban đêm, mục lục TOC, tìm kiếm và 4 theme. Bản Web/macOS/Windows: https://leeorichi.cv/amd-online",
+      "platforms": [
+        "android",
+        "tv"
+      ],
+      "platformLabel": "Android & Android TV",
+      "tagsEn": [
+        "GFM & Code",
+        "Offline PDF",
+        "TXT / EPUB / AZW3",
+        "Phone & TV"
+      ],
+      "tagsVi": [
+        "GFM & Code",
+        "Đọc PDF Offline",
+        "TXT / EPUB / AZW3",
+        "Phone & TV"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/version.json",
+      "fallbackVersionCode": 9,
+      "fallbackVersionName": "1.2.0",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/amd/aMD-latest.apk",
+      "fallbackFileSize": "2.7 MB",
+      "fallbackReleaseDate": "2026-12-10",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+",
+      "screenshots": [
+        "https://leeorichi.cv/amd/screenshot-home.png",
+        "https://leeorichi.cv/amd/screenshot-pdf.png"
+      ]
+    },
+    {
+      "id": "gitsync",
+      "name": "GitSync",
+      "packageName": "com.leeorichi.gitsync",
+      "categoryEn": "GitHub Selective Sync",
+      "categoryVi": "Đồng bộ GitHub chọn lọc",
+      "descriptionEn": "One-way GitHub to Android sync for specific folders or single files from public and private repositories. Uses GitHub REST API with SHA diffing, Storage Access Framework (SAF), WorkManager background schedules, and encrypted PAT storage.",
+      "descriptionVi": "Đồng bộ 1 chiều từ GitHub (repo public/private) về điện thoại Android theo từng thư mục hoặc file đơn lẻ. Tối ưu bằng SHA qua GitHub REST API, lưu qua Storage Access Framework (SAF), chạy nền WorkManager và mã hóa PAT.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "GitHub API",
+        "Folder & Single File",
+        "SAF Storage",
+        "Private Repos"
+      ],
+      "tagsVi": [
+        "GitHub API",
+        "Thư mục & File lẻ",
+        "SAF Storage",
+        "Private Repo"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/version.json",
+      "fallbackVersionCode": 3,
+      "fallbackVersionName": "1.1.1",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-latest.apk",
+      "fallbackFileSize": "1.5 MB",
+      "fallbackReleaseDate": "2026-12-09",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+"
+    },
+    {
+      "id": "noticefix",
+      "name": "NoticeFix",
+      "packageName": "com.leeorichi.noticefix",
+      "categoryEn": "CN ROM Notification Fixer",
+      "categoryVi": "Fix thông báo ROM nội địa",
+      "descriptionEn": "Diagnose and fix delayed or missed notifications on Realme / OPPO / OnePlus Chinese ROMs via Shizuku (no root). Whitelists apps from Doze, unlocks background AppOps, disables Sleep Standby & Cached Freezer, adds hidden ColorOS shortcuts, plus Caffeine & Volume Quick Settings tiles.",
+      "descriptionVi": "Chẩn đoán và sửa lỗi trễ/mất thông báo trên ROM nội địa Realme / OPPO / OnePlus qua Shizuku (không cần root). Tự động whitelist Doze, mở khóa chạy nền AppOps, tắt Sleep Standby & Cached Freezer, mở nhanh cài đặt ẩn ColorOS, kèm Tile Caffeine & Volume.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "Shizuku",
+        "Doze Whitelist",
+        "ColorOS Shortcuts",
+        "QS Tiles"
+      ],
+      "tagsVi": [
+        "Shizuku",
+        "Doze Whitelist",
+        "Cài đặt ẩn ColorOS",
+        "QS Tiles"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/version.json",
+      "fallbackVersionCode": 3,
+      "fallbackVersionName": "1.1.1",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-latest.apk",
+      "fallbackFileSize": "14.3 MB",
+      "fallbackReleaseDate": "2026-12-10",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+"
+    },
+    {
+      "id": "archive-shizuku",
+      "name": "Shizuku",
+      "packageName": "moe.shizuku.privileged.api",
+      "categoryEn": "Archive",
+      "categoryVi": "Archive",
+      "descriptionEn": "Rootless ADB/Wireless Debugging privilege bridge required by NoticeFix to apply system-level background & Doze fixes.",
+      "descriptionVi": "Công cụ cấp quyền ADB/Gỡ lỗi không dây không cần root, dùng kèm với NoticeFix để chạy lệnh tối ưu hệ thống.",
+      "platforms": [
+        "archive"
+      ],
+      "platformLabel": "Archive",
+      "tagsEn": [
+        "Archive",
+        "Shizuku",
+        "Rootless ADB"
+      ],
+      "tagsVi": [
+        "Archive",
+        "Shizuku",
+        "ADB không root"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
+      "versionJsonUrl": "",
+      "fallbackVersionCode": 1086,
+      "fallbackVersionName": "13.5.4",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/Shizuku.apk",
+      "fallbackFileSize": "2.5 MB",
+      "fallbackReleaseDate": "2026-12-10",
+      "minSdkVersion": 23,
+      "minOsLabel": "Android 6.0+"
+    },
+    {
+      "id": "archive-messenger-555",
+      "name": "Messenger v555 (arm64)",
+      "packageName": "com.facebook.orca",
+      "categoryEn": "Archive",
+      "categoryVi": "Archive",
+      "descriptionEn": "Archived Messenger 555.0.0.56.66 (arm64-v8a) APK from APKMirror.",
+      "descriptionVi": "Bản lưu trữ Messenger 555.0.0.56.66 (arm64-v8a) từ APKMirror.",
+      "platforms": [
+        "archive"
+      ],
+      "platformLabel": "Archive",
+      "tagsEn": [
+        "Archive",
+        "arm64-v8a",
+        "Messenger"
+      ],
+      "tagsVi": [
+        "Archive",
+        "arm64-v8a",
+        "Messenger"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
+      "versionJsonUrl": "",
+      "fallbackVersionCode": 341012448,
+      "fallbackVersionName": "555.0.0.56.66",
+      "fallbackApkUrl": "https://github.com/leeorichi/app-store/releases/download/archive-apks/Messenger-v555.0.0.56.66-arm64.apk",
+      "fallbackFileSize": "74 MB",
+      "fallbackReleaseDate": "2026-12-10",
+      "minSdkVersion": 28,
+      "minOsLabel": "Android 9.0+"
+    },
+    {
+      "id": "archive-messenger-500",
+      "name": "Messenger v500 (arm64)",
+      "packageName": "com.facebook.orca",
+      "categoryEn": "Archive",
+      "categoryVi": "Archive",
+      "descriptionEn": "Archived Messenger 500.1.0.71.108 (arm64-v8a) APK from APKMirror.",
+      "descriptionVi": "Bản lưu trữ Messenger 500.1.0.71.108 (arm64-v8a) từ APKMirror.",
+      "platforms": [
+        "archive"
+      ],
+      "platformLabel": "Archive",
+      "tagsEn": [
+        "Archive",
+        "arm64-v8a",
+        "Messenger"
+      ],
+      "tagsVi": [
+        "Archive",
+        "arm64-v8a",
+        "Messenger"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
+      "versionJsonUrl": "",
+      "fallbackVersionCode": 330015416,
+      "fallbackVersionName": "500.1.0.71.108",
+      "fallbackApkUrl": "https://github.com/leeorichi/app-store/releases/download/archive-apks/Messenger-v500.1.0.71.108-arm64.apk",
+      "fallbackFileSize": "64 MB",
+      "fallbackReleaseDate": "2026-12-10",
+      "minSdkVersion": 28,
+      "minOsLabel": "Android 9.0+"
+    },
+    {
+      "id": "archive-messenger-490",
+      "name": "Messenger v490 (armv7)",
+      "packageName": "com.facebook.orca",
+      "categoryEn": "Archive",
+      "categoryVi": "Archive",
+      "descriptionEn": "Archived Messenger 490.0.0.42.108 (armeabi-v7a) APK from APKMirror.",
+      "descriptionVi": "Bản lưu trữ Messenger 490.0.0.42.108 (armeabi-v7a) từ APKMirror.",
+      "platforms": [
+        "archive"
+      ],
+      "platformLabel": "Archive",
+      "tagsEn": [
+        "Archive",
+        "armeabi-v7a",
+        "Messenger"
+      ],
+      "tagsVi": [
+        "Archive",
+        "armeabi-v7a",
+        "Messenger"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/archive-apk/icon.svg",
+      "versionJsonUrl": "",
+      "fallbackVersionCode": 328011583,
+      "fallbackVersionName": "490.0.0.42.108",
+      "fallbackApkUrl": "https://github.com/leeorichi/app-store/releases/download/archive-apks/Messenger-v490.0.0.42.108-armv7.apk",
+      "fallbackFileSize": "63 MB",
+      "fallbackReleaseDate": "2026-12-10",
+      "minSdkVersion": 24,
+      "minOsLabel": "Android 7.0+"
+    }
+  ]
+}
