@@ -1,12 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "1.6.4",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-v1.6.4.apk",
+  "versionCode": 18,
+  "versionName": "1.6.5",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-v1.6.5.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Canonical refs/heads/main URLs for fresh Archive, catalog, icons and update metadata.\n• Older raw URLs from existing metadata are normalized automatically.\n• Keeps no-store requests, polling and last successful offline Archive snapshot.\n• Updated bundled catalog includes the restored AKPatcher and standalone APK Tools.",
+  "changelog": "• Removed discontinued APK Tools from the AppStore catalog and bundled offline list.\n• Preserves AKPatcher and current Archive contents.\n• Keeps branch-qualified GitHub URLs and live refresh behavior.",
   "forceUpdate": false,
   "releaseDate": "2026-12-11",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "59b2209d32d2f34339a0cd5dc1928fd74747270876067c7b234784fce892b09f"
+  "sha256": "1edd2f1382beda9c24da85c652515a43af25dc7127af27ec0894abe204f17084"
 }
