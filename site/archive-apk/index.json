@@ -10,7 +10,8 @@
     "versionCode": 330015416,
     "versionName": "500.1.0.71.108",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "10c75726630aaa22bd3c242e20da00a0da3a56263098a9955c8e83ff90eeca96"
   },
   {
     "name": "com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
@@ -23,7 +24,8 @@
     "versionCode": 345815174,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "e057205c3c22b90bf07e8bd63e9fd18e40b14cb0feaaf5865e1fe62e397f4988"
   },
   {
     "name": "Messenger-500-fixed-1796979119031.apk",
@@ -54,6 +56,23 @@
     "sha256": "170e54fc70ad545be78df0202ba0791181ac5ade057027ed47c24b63921442b2",
     "actualVersionName": "579.0.0.61.91",
     "description": "E2: thông báo dự phòng theo sự kiện dữ liệu đã lọc, icon Messenger; dự phòng 60 giây khi bộ nghe hoạt động, 15 giây nếu không đăng ký được. Đã nhận thông báo trong thử nghiệm; lần bỏ lỡ sau thay tiến trình chưa xác định nguyên nhân. APK ký tùy chỉnh.",
+    "patched": true
+  },
+  {
+    "name": "Messenger-579-E3-durable-recovery-English.apk",
+    "path": "archive-apk/Messenger-579-E3-durable-recovery-English.apk",
+    "type": "file",
+    "size": 155117151,
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-579-E3-durable-recovery-English.apk?v=dfb7760937876123",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger 579 E3 (test)",
+    "versionCode": 348023508,
+    "versionName": "579.0.0.61.91",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "dfb7760937876123722e23b93578ca90e84b7691053d5d4edd90cde0ee1c71c3",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "E3 test with English message alerts and one-line silent recovery status in the title (no body/subtext). Persistent per-account unread baseline and foreground recovery are retained. Initial E3 restart and incoming-message tests passed; this new title-only build has host validation, not fresh device or overnight validation. Custom-signed APK.",
     "patched": true
   },
   {

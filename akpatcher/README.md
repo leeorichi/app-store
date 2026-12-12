@@ -1,7 +1,7 @@
-# AKPatcher 1.0.4
+# AKPatcher 1.0.5
 
-Supports the verified original Messenger 500.1.0.71.108 and 579.0.0.61.91 ARM64 APKs. Existing Messenger 500 options remain available. The 579 profile adds the E2 notification runtime: filtered mailbox events, a 60-second healthy fallback and a 15-second fallback when the listener is unavailable. Its actual 579 runtime identity is preserved; the installation version code matches the archived E2 build.
+Adds the pinned Messenger 579 E3 recovery profile alongside selectable E2 and existing Messenger 500 options. E3 uses the same six owned helper classes and manifest components as the title-only E3 test: private per-account unread count/pending notice state, a visible silent foreground recovery service, and non-exported boot/package-replaced recovery. The service status is title-only, with no body or subtext. All original Messenger methods and real579 identity/native payloads are preserved by the579 recipes.
 
-Package `com.leeorichi.akpatcher`, versionCode 6. Existing private signing keys, Files, Archive and themes are retained on update. Generated APKs use the user's signing key; retain a key backup for later updates. A different signing key cannot update an installed Messenger without uninstalling it.
+Generated APKs use the user's own private signing key. Backup that key for future updates; an independently signed output cannot update an installation using another certificate. The app's credentials, key material and patch reports remain private. Public artifacts use `Download/leeorichi/AKPatcher/build` for generated APKs and `/download` for external downloads. Owned legacy outputs are migrated safely.
 
-E2 custom notifications have been observed on the test phone. Delivery immediately after process replacement remains under investigation; no battery or reliability guarantee is implied. Only the pinned original APK hashes are accepted.
+Only the reviewed original 500/579 APK hashes are supported. Full semantic fixture tests pass for500/E2/E3. The initial standalone E3 had a controlled process restart and new-message trial on a Realme; the current title-only build and this AKPatcher release have no new device/overnight validation while ADB is off. System/user force-stop restrictions remain respected.

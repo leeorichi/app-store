@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-v1.0.4.apk",
+  "versionCode": 7,
+  "versionName": "1.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-v1.0.5.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
-  "changelog": "• Add verified original Messenger 579 E2 notification patches alongside existing Messenger 500 options.\n• Filter mailbox events and use a 60-second healthy fallback (15 seconds when the listener is unavailable).\n• Keep private signing keys, Files, Archive and themes.\n• Notification delivery after process restart still needs further testing.",
+  "changelog": "• Add Messenger 579 E3 automatic recovery and private per-account unread-baseline persistence.\n• Use a separate silent one-line recovery-status title; incoming message notices remain English.\n• Keep Messenger 500 options and selectable E2 fallback.\n• Move generated APKs to Download/leeorichi/AKPatcher/build and external downloads to download; safely migrate owned legacy files.\n• Credentials, keys and reports stay private.",
   "forceUpdate": false,
   "releaseDate": "2026-12-12",
   "fileSize": "19.8 MB",
   "minSdkVersion": 28,
-  "sha256": "dacef216899643dc9b5c0ab5ef0cb454c5c84c82019eebef2519484a03fed830"
+  "sha256": "5276fec22a59e41aa04b4f759c6000f76769f90e2dd55a1ca66aee4cf9fea2a1"
 }

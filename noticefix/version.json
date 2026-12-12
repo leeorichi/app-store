@@ -1,11 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-v1.1.1.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Black splash screen (#09090B) and Realme China ROM Notice Fix header subtitle.\n• Auto-whitelist NoticeFix itself via Shizuku + onResume refresh to prevent background kills.\n• Fixed Private DNS shortcut (wireless.settings.PRIVATE_DNS_SETTINGS) and Build Number instructions.",
+  "versionCode": 4,
+  "versionName": "1.1.2",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-v1.1.2.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
+  "changelog": "• Restore Caffeine timed/Forever sessions after service recreation using monotonic deadlines.\n• Add 1h and 2h modes to the app and Quick Settings tile.\n• Renew bounded screen wake-lock leases and reacquire after manual screen-on; power/lock controls remain respected.\n• Add Android14+ foreground-service configuration and Android13 notification permission handling.\n• Use Download/leeorichi/NoticeFix/download and build, keeping session data private.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-10",
-  "fileSize": "14.3 MB",
-  "minSdkVersion": 26
+  "releaseDate": "2026-12-12",
+  "fileSize": "9.7 MB",
+  "minSdkVersion": 26,
+  "sha256": "e4788de1d1dc7660523bf657916f0fd16d1bb1c800e4e0d799cb47d02f8219cf"
 }
