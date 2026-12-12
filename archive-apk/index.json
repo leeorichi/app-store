@@ -10,7 +10,8 @@
     "versionCode": 330015416,
     "versionName": "500.1.0.71.108",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "10c75726630aaa22bd3c242e20da00a0da3a56263098a9955c8e83ff90eeca96"
   },
   {
     "name": "com.facebook.orca_579.0.0.61.91-345815174_minAPI28(arm64-v8a)(nodpi)_apkmirror.com.apk",
@@ -23,7 +24,8 @@
     "versionCode": 345815174,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
-    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png"
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "e057205c3c22b90bf07e8bd63e9fd18e40b14cb0feaaf5865e1fe62e397f4988"
   },
   {
     "name": "Messenger-500-fixed-1796979119031.apk",
@@ -61,16 +63,16 @@
     "path": "archive-apk/Messenger-579-E3-durable-recovery-English.apk",
     "type": "file",
     "size": 155117151,
-    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-579-E3-durable-recovery-English.apk?v=667ee49bbf088af4",
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-579-E3-durable-recovery-English.apk?v=dfb7760937876123",
     "packageName": "com.facebook.orca",
     "appName": "Messenger 579 E3 (test)",
     "versionCode": 348023508,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
     "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
-    "sha256": "667ee49bbf088af4c22b499cf9c8e5b4a353eb5e0bd8b33b040f4e6d4cb9867e",
+    "sha256": "dfb7760937876123722e23b93578ca90e84b7691053d5d4edd90cde0ee1c71c3",
     "actualVersionName": "579.0.0.61.91",
-    "description": "E3 test: English message alerts plus a separate silent recovery-status channel and sync icon. Status has no sound, vibration, badge, lockscreen card or app-launch tap. Persistent account-scoped unread baseline and automatic recovery are retained. Initial E3 controlled restart and new-message tests passed; overnight reliability and battery use remain unverified. Custom-signed APK.",
+    "description": "E3 test with English message alerts and one-line silent recovery status in the title (no body/subtext). Persistent per-account unread baseline and foreground recovery are retained. Initial E3 restart and incoming-message tests passed; this new title-only build has host validation, not fresh device or overnight validation. Custom-signed APK.",
     "patched": true
   },
   {

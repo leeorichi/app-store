@@ -16,28 +16,28 @@
       "packageName": "com.leeorichi.akpatcher",
       "categoryEn": "APK Tools",
       "categoryVi": "Công cụ APK",
-      "descriptionEn": "Patch verified original Messenger 500 or 579 APKs on your phone. Adds E2 event-based notification patches for 579 while retaining existing 500 options, Files, GitHub Archive, private signing keys and themes.",
-      "descriptionVi": "Vá APK Messenger 500 hoặc 579 gốc đã kiểm chứng ngay trên điện thoại. Thêm thông báo E2 theo sự kiện cho 579, giữ các lựa chọn 500, Files, GitHub Archive, khóa ký riêng và theme.",
+      "descriptionEn": "Patch verified original Messenger 500 or 579 APKs. Includes E3 automatic recovery, private unread-baseline persistence and a one-line silent status; retains E2 fallback and500 options. Manage created APKs, GitHub Archive, private signing keys and themes.",
+      "descriptionVi": "Vá APK Messenger 500 hoặc 579 gốc đã kiểm chứng. Có E3 tự khôi phục, lưu mốc chưa đọc private và trạng thái im lặng một dòng; giữ E2 và các lựa chọn 500. Quản lý APK, GitHub Archive, khóa ký riêng và theme.",
       "platforms": [
         "android"
       ],
       "platformLabel": "Android",
       "tagsEn": [
         "On-device APK patching",
-        "Messenger 500 / 579 E2",
+        "Messenger 500 / 579 E3",
         "Signing key backup",
         "OTA updates"
       ],
       "tagsVi": [
         "Vá APK trên thiết bị",
-        "Messenger 500 / 579 E2",
+        "Messenger 500 / 579 E3",
         "Sao lưu khóa ký",
         "Cập nhật OTA"
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/version.json",
-      "fallbackVersionCode": 6,
-      "fallbackVersionName": "1.0.4",
+      "fallbackVersionCode": 7,
+      "fallbackVersionName": "1.0.5",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
       "fallbackFileSize": "19.8 MB",
       "fallbackReleaseDate": "2026-12-12",
@@ -264,8 +264,8 @@
       "packageName": "com.leeorichi.noticefix",
       "categoryEn": "CN ROM Notification Fixer",
       "categoryVi": "Fix thông báo ROM nội địa",
-      "descriptionEn": "Diagnose and fix delayed or missed notifications on Realme / OPPO / OnePlus Chinese ROMs via Shizuku (no root). Whitelists apps from Doze, unlocks background AppOps, disables Sleep Standby & Cached Freezer, adds hidden ColorOS shortcuts, plus Caffeine & Volume Quick Settings tiles.",
-      "descriptionVi": "Chẩn đoán và sửa lỗi trễ/mất thông báo trên ROM nội địa Realme / OPPO / OnePlus qua Shizuku (không cần root). Tự động whitelist Doze, mở khóa chạy nền AppOps, tắt Sleep Standby & Cached Freezer, mở nhanh cài đặt ẩn ColorOS, kèm Tile Caffeine & Volume.",
+      "descriptionEn": "Diagnose Realme/OPPO/OnePlus notification restrictions with Shizuku. Caffeine supports timed sessions including 1h/2h and Forever, restores service sessions and respects the power/lock button. Includes ColorOS shortcuts and Quick Settings tiles.",
+      "descriptionVi": "Chẩn đoán hạn chế thông báo Realme/OPPO/OnePlus qua Shizuku. Caffeine có chế độ 1h/2h và Forever, khôi phục phiên service và tôn trọng nút nguồn/khóa. Kèm cài đặt ẩn ColorOS và Quick Settings tiles.",
       "platforms": [
         "android"
       ],
@@ -284,11 +284,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/version.json",
-      "fallbackVersionCode": 3,
-      "fallbackVersionName": "1.1.1",
+      "fallbackVersionCode": 4,
+      "fallbackVersionName": "1.1.2",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-      "fallbackFileSize": "14.3 MB",
-      "fallbackReleaseDate": "2026-12-10",
+      "fallbackFileSize": "9.7 MB",
+      "fallbackReleaseDate": "2026-12-12",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },
