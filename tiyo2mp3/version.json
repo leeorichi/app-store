@@ -1,11 +1,12 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-v1.0.4.apk",
-  "downloadUrl": "https://leeorichi.pages.dev/tiyo2mp3/TiYo2mp3-latest.apk",
-  "changelog": "• Redesigned App Icon & Logo: Larger, bolder full-bleed Android Adaptive Icon (squircle gradient backdrop, translucent obsidian vinyl disc, oversized pure-white music note, plus Material You monochrome support) and upgraded in-app/App Store logo.",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/TiYo2mp3-v1.0.5.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/TiYo2mp3-latest.apk",
+  "changelog": "• Store new generated MP3s in Download/leeorichi/TiYo2mp3/build and preserve existing Music library tracks.\n• Share the required-update policy: Later during the active session; mandatory on the next real opening.\n• Preserve validated requirements privately through offline checks and installer cancellation; allow retry and explicit server revocation.\n• Never lock merely because several launches were offline.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-05",
+  "releaseDate": "2026-12-12",
   "fileSize": "9.6 MB",
-  "minSdkVersion": 24
+  "minSdkVersion": 24,
+  "sha256": "e3e3d0536e7f1c0f4810a9b251bbee96bb26f6922cd282be54d5f12bcaa143b3"
 }

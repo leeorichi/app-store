@@ -1,13 +1,18 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-v1.0.3.apk",
-  "downloadUrl": "https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-latest.apk",
-  "macDownloadUrl": "https://leeorichi.pages.dev/sync-clipboard/SyncClipboard-macOS-universal.zip",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-v1.0.4.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
+  "macDownloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-macOS-v1.0.4-universal.zip",
   "githubUrl": "https://github.com/leeorichi/sync-clipboard-app",
-  "changelog": "• 3-Launch Offline Grace Policy & Mandatory Update: Allows up to 3 offline launches when update or maintenance servers are unreachable; strictly enforces an unbypassable update dialog on the 4th launch.\n• Unified Startup Security Check: Automatically validates maintenance mode, lock status, and minimum allowed version at launch.\n• 100% English UI consistency across all dialogs, notifications, and update prompts.\n• Bumped to v1.0.3 across Android, macOS & Web platforms.",
+  "changelog": "• Preserve clipboard sync, encryption, settings and existing installation identity.\n• Share the required-update policy: Later during the active session; mandatory on the next real opening.\n• Preserve validated requirements privately through offline checks and installer cancellation; allow retry and explicit server revocation.\n• Never lock merely because several launches were offline.",
   "forceUpdate": false,
-  "releaseDate": "2026-11-18",
-  "fileSize": "21 MB",
-  "minSdkVersion": 26
+  "releaseDate": "2026-12-12",
+  "fileSize": "14.6 MB",
+  "minSdkVersion": 26,
+  "sha256": "83f1a8fba04c0a7c392cc6a648876673844026c08e45223f10239fbf4a0b4b98",
+  "macVersionName": "1.0.4",
+  "macVersionCode": 5,
+  "macChangelog": "• Use separate macOS version metadata so Android-only releases do not cause repeated Mac update prompts.\n• Preserve clipboard sync, encryption, account settings and existing bundle identity.\n• Use GitHub refs/heads/main for update metadata.",
+  "macSha256": "f032ebe963540bf737c779f21e1a620fc1b7c2dc7c560571c058e2aa75f47d2f"
 }
