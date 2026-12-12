@@ -23,3 +23,7 @@ Download Android apps and browse the APK Archive at [leeorichi.cv](https://leeor
 - [AKPatcher usage](akpatcher/README.md)
 
 APK downloads are hosted on GitHub. Check the version and download size shown on the store before installing. Archived APKs can have a different signing identity from an app already installed; Android may reject installing them over an existing app. Use an APK signed with the matching key when possible. Back up important data before removing an app.
+
+## Latest downloads
+
+Normal app downloads keep the latest release for each supported platform. Use the download buttons or stable latest links; older versioned download links are retired during cleanup. The APK Archive is managed separately and is not subject to normal release cleanup.
