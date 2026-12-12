@@ -16,5 +16,11 @@
     "actualVersionName": "579.0.0.61.91",
     "description": "E3 test with English message alerts and one-line silent recovery status in the title (no body/subtext). Persistent per-account unread baseline and foreground recovery are retained. Initial E3 restart and incoming-message tests passed; this new title-only build has host validation, not fresh device or overnight validation. Custom-signed APK.",
     "patched": true
+  },
+  "Messenger-579-N14-live-sender-test.apk": {
+    "appName": "Messenger 579 N14 (test)",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "N14 test: custom message notifications can show a locally resolved sender name and alert while another chat is open. Device checks confirmed the correct sender, banner and sound for chat A/B incoming messages. Retains N13 event-triggered recovery and a separate silent Active service status. Missing or ambiguous names use a generic new-message title. Custom-signed APK; overnight reliability is not yet verified.",
+    "patched": true
   }
 }
