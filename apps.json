@@ -50,8 +50,8 @@
       "packageName": "com.mytv.reelcast",
       "categoryEn": "Video Streaming & Cast",
       "categoryVi": "Truyền phát Video & Cast",
-      "descriptionEn": "Cast Facebook Reels and videos directly to Xiaomi TV, Android TV, and Chromecast in HD with 1 tap. Includes an in-app player with swipe gestures, up to 4.0x speed, and custom themes.",
-      "descriptionVi": "Truyền phát Facebook Reels và Video lên Xiaomi TV, Android TV và Chromecast chất lượng HD chỉ 1 chạm. Tích hợp trình phát video với cử chỉ vuốt, tốc độ tới 4.0x và nhiều theme.",
+      "descriptionEn": "Cast Facebook Reels and videos to Android TV and Chromecast. Includes an in-app player with configurable startup buffering, fullscreen auto-rotation, Picture-in-Picture, swipe gestures and custom themes.",
+      "descriptionVi": "Truyền Facebook Reels và video lên Android TV, Chromecast. Trình phát tích hợp có bộ đệm khởi đầu tùy chỉnh, tự xoay toàn màn hình, Picture-in-Picture, cử chỉ vuốt và theme.",
       "platforms": [
         "android",
         "tv"
@@ -71,11 +71,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/version.json",
-      "fallbackVersionCode": 30,
-      "fallbackVersionName": "1.2.2",
+      "fallbackVersionCode": 47,
+      "fallbackVersionName": "1.3.5",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-      "fallbackFileSize": "5.1 MB",
-      "fallbackReleaseDate": "2026-12-05",
+      "fallbackFileSize": "5.2 MB",
+      "fallbackReleaseDate": "2026-12-12",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
     },
@@ -264,8 +264,8 @@
       "packageName": "com.leeorichi.noticefix",
       "categoryEn": "CN ROM Notification Fixer",
       "categoryVi": "Fix thông báo ROM nội địa",
-      "descriptionEn": "Diagnose Realme/OPPO/OnePlus notification restrictions with Shizuku. Caffeine supports timed sessions including 1h/2h and Forever, restores service sessions and respects the power/lock button. Includes ColorOS shortcuts and Quick Settings tiles.",
-      "descriptionVi": "Chẩn đoán hạn chế thông báo Realme/OPPO/OnePlus qua Shizuku. Caffeine có chế độ 1h/2h và Forever, khôi phục phiên service và tôn trọng nút nguồn/khóa. Kèm cài đặt ẩn ColorOS và Quick Settings tiles.",
+      "descriptionEn": "Diagnose Realme/OPPO/OnePlus notification restrictions with Shizuku. Includes reviewed optional China-app cleanup/restore, clear ColorOS settings shortcuts, Google Play Store diagnostics and Caffeine 1h/2h/Forever sessions.",
+      "descriptionVi": "Chẩn đoán hạn chế thông báo Realme/OPPO/OnePlus qua Shizuku. Có dọn dẹp/khôi phục app China tùy chọn đã kiểm duyệt, hướng dẫn cài đặt ColorOS, chẩn đoán Google Play Store và Caffeine 1h/2h/Forever.",
       "platforms": [
         "android"
       ],
@@ -284,10 +284,10 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/version.json",
-      "fallbackVersionCode": 4,
-      "fallbackVersionName": "1.1.2",
+      "fallbackVersionCode": 5,
+      "fallbackVersionName": "1.1.3",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-      "fallbackFileSize": "9.7 MB",
+      "fallbackFileSize": "9.8 MB",
       "fallbackReleaseDate": "2026-12-12",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
