@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "1.6.7",
-  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-v1.6.7.apk",
+  "versionCode": 21,
+  "versionName": "1.6.8",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-v1.6.8.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Store public files in Download/leeorichi/Leeorichi-AppStore/download and provision a sibling build folder.\n• Verify server SHA-256 before reusing or installing Archive APKs; keep public Archive copies after installation.\n• Remove temporary and ordinary install/update APKs only after package/version/signer confirmation.\n• Fix uninstall permission, Android confirmation and cancellation/error handling.",
+  "changelog": "• Continue downloads in a foreground service with a persisted queue and silent progress/Cancel.\n• Retry stalled connections and safely resume trusted SHA-256 downloads using HTTP Range.\n• Preserve download progress across rotation, theme changes and background/foreground transitions.\n• Keep Archive copies and verified installation cleanup; open the installer only while AppStore is visible.",
   "forceUpdate": false,
   "releaseDate": "2026-12-12",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "9ae6513b6c34937c3074f3061e9fa2d871672d89291093f05bc364a92e665991"
+  "sha256": "efd481a1c6d84cf12fba5abf5a9446a5cfb34225af0fca98fa5877efd866f80c"
 }

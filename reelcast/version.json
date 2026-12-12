@@ -1,11 +1,12 @@
 {
-  "versionCode": 46,
-  "versionName": "1.3.4",
-  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.3.4.apk",
-  "downloadUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk",
-  "changelog": "• Cast to TV now uses a consistent red button with white text and icon.\n• Rounded the top header on all four corners to match the cards.\n• Includes the home screen refresh, reliable 1080p seeking, and selectable 720p links.",
+  "versionCode": 47,
+  "versionName": "1.3.5",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-v1.3.5.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
+  "changelog": "• Add configurable startup buffering for smoother local playback, with bounded phone/TV buffers.\n• Add opt-in automatic fullscreen rotation.\n• Add configurable Picture-in-Picture on supported Android devices.\n• Keep PiP and background audio mutually exclusive and use managed Download/leeorichi/ReelCast folders.",
   "forceUpdate": true,
   "releaseDate": "2026-12-12",
   "fileSize": "5.2 MB",
-  "minSdkVersion": 24
+  "minSdkVersion": 24,
+  "sha256": "980fb9992c238858f4127be3a853339483a4d1289a6166cf19b3a3e5025f0c86"
 }

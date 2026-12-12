@@ -1,8 +1,9 @@
+<!-- study-mode: true -->
 # Leeorichi App Store & OTA Hub 📱💻🚀
 
 Personal Multi-Platform App Showcase, Direct Distribution & Over-The-Air (OTA) Serverless Hub (Android & macOS).
 
-Hosted globally via **Cloudflare Pages**.
+Hosted on **GitHub Pages** at [leeorichi.cv](https://leeorichi.cv/), using a lightweight prebuilt site snapshot. Release binaries remain on GitHub.
 
 The Android Appstore and web Archive read `archive-apk/index.json` from raw GitHub. Use AKPatcher → Archive to choose a signed APK and publish it. AKPatcher reads its app name, package, version, minimum Android version, size and icon, then commits the APK and index together. Automatic GitHub index builds are disabled. Uploading a bare APK through the GitHub website alone no longer updates the index. APK files in this folder are tracked with Git LFS. No catalog edit or app rebuild is needed for later additions.
 
@@ -21,7 +22,7 @@ app-store/
 ├── apps.json                            # Dynamic Catalog API for Leeorichi Appstore
 ├── appstore/                            # Official Android Appstore Client
 │   ├── version.json                     # Self-OTA Endpoint for Leeorichi Appstore
-│   ├── LeeorichiAppStore-v1.6.3.apk     # Versioned APK
+│   ├── LeeorichiAppStore-v1.6.8.apk     # Versioned APK
 │   ├── LeeorichiAppStore-latest.apk     # Latest APK permanent link
 │   └── icon.svg                         # Synced Vector Icon
 ├── archive-apk/                         # APKs listed directly in the Android client's Archive tab
@@ -30,7 +31,7 @@ app-store/
 │   └── *.apk                             # Add files here; APKs use Git LFS
 ├── reelcast/                            # Project 1: ReelCast (Android & Android TV)
 │   ├── version.json                     # OTA Update API endpoint for ReelCast
-│   ├── ReelCast-v1.3.1.apk              # Versioned APK
+│   ├── ReelCast-v1.3.5.apk              # Versioned APK
 │   ├── ReelCast-latest.apk              # Latest APK permanent link
 │   └── icon.svg                         # Vector Icon
 ├── sync-clipboard/                      # Project 2: Sync Clipboard (E2EE) (Android & macOS)
@@ -62,9 +63,9 @@ app-store/
 ## 📡 OTA Endpoints
 
 ### 0. Leeorichi Appstore (Android & Android TV)
-- **Catalog Endpoint:** `https://raw.githubusercontent.com/leeorichi/app-store/main/apps.json`
-- **Version Endpoint:** `https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/version.json`
-- **Latest APK Download:** `https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk`
+- **Catalog Endpoint:** `https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/apps.json`
+- **Version Endpoint:** `https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/version.json`
+- **Latest APK Download:** `https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk`
 
 ### 1. ReelCast (Android & Android TV)
 - **Version Endpoint:** `https://leeorichi.cv/reelcast/version.json`
@@ -96,13 +97,13 @@ app-store/
 
 | App Name | Platform | Version | Showcase Link | Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **Leeorichi Appstore** | Android / TV | `v1.6.3` | [#leeorichi-appstore](https://leeorichi.cv/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/appstore/LeeorichiAppStore-latest.apk) |
+| **Leeorichi Appstore** | Android / TV | `v1.6.3` | [#leeorichi-appstore](https://leeorichi.cv/#leeorichi-appstore) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk) |
 | **ReelCast** | Android / TV | `v1.3.1` | [#reelcast](https://leeorichi.cv/#reelcast) | [Tải APK](https://leeorichi.cv/reelcast/ReelCast-latest.apk) |
 | **TiYo2mp3** | Android | `v1.0.4` | [#tiyo2mp3](https://leeorichi.cv/#tiyo2mp3) | [Tải APK](https://leeorichi.cv/tiyo2mp3/TiYo2mp3-latest.apk) |
 | **Sync Clipboard** | Android / macOS / Web | `v1.0.3` | [#sync-clipboard](https://leeorichi.cv/#sync-clipboard) | [Tải APK](https://leeorichi.cv/sync-clipboard/SyncClipboard-latest.apk) • [Tải macOS](https://leeorichi.cv/sync-clipboard/SyncClipboard-macOS-universal.zip) |
 | **MacTools** | macOS Universal | `v1.1.1` | [#mactools](https://leeorichi.cv/#mactools) | [Tải macOS ZIP](https://leeorichi.cv/mactools/MacTools-latest.zip) |
 | **TV Dimmer** | Android TV | `v1.5` | [#tvdimmer](https://leeorichi.cv/#tvdimmer) | [Tải APK](https://leeorichi.cv/tvdimmer/TvDimmer-latest.apk) |
-| **GitSync** | Android | `v1.1.0` | [#gitsync](https://leeorichi.cv/#gitsync) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/main/gitsync/GitSync-latest.apk) |
+| **GitSync** | Android | `v1.1.0` | [#gitsync](https://leeorichi.cv/#gitsync) | [Tải APK](https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/gitsync/GitSync-latest.apk) |
 
 ---
 
