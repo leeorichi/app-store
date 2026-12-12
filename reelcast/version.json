@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "1.3.3",
-  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.3.3.apk",
+  "versionCode": 46,
+  "versionName": "1.3.4",
+  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.3.4.apk",
   "downloadUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk",
-  "changelog": "• Refreshed the home screen with a clearer Cast action, polished cards, and cleaner history count.\n• Fixed seeking on 1080p streams and added Facebook 720p rendition links.",
+  "changelog": "• Cast to TV now uses a consistent red button with white text and icon.\n• Rounded the top header on all four corners to match the cards.\n• Includes the home screen refresh, reliable 1080p seeking, and selectable 720p links.",
   "forceUpdate": true,
   "releaseDate": "2026-12-12",
   "fileSize": "5.2 MB",
