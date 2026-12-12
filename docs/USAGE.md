@@ -1,0 +1,33 @@
+<!-- study-mode: true -->
+
+## How do I install an app?
+
+Open [Leeorichi AppStore](https://leeorichi.cv/), select an app and download its APK. Open the downloaded file, allow installation from the downloading app when Android asks, and confirm installation. Install updates over the existing app when the package and signing key are compatible. A download alone does not install an app.
+
+## How do I use the Android AppStore?
+
+Browse or search for an app, then download and install it. Use Archive for saved APK releases. Refresh the list when an app or Archive item changes; when offline, the last successfully loaded list may be shown. With no saved list, connect to the network and refresh.
+
+Downloads are stored under `Download/leeorichi/Leeorichi-AppStore/download/`. A matching existing Archive download can be reused without downloading it again. Archive copies are kept after installation. Android or the device's battery settings may interrupt a background download; reopen AppStore to inspect its status.
+
+## How do app updates work?
+
+Tap the current version badge or Check for update where available. Optional updates offer Later. A required update found while using an app can be postponed for that session; it becomes required when you open the app again. An update already required when opening the app must be installed before continuing. If downloading or installation fails, retry. Android still asks you to confirm installation.
+
+## How do I use AKPatcher?
+
+See the [AKPatcher guide](../akpatcher/README.md). Choose a supported original APK, select a patch option, create the patched APK and review it in Files. Keep a backup of your signing key if you want future patched APKs to update an existing installation.
+
+## How do I use NoticeFix app cleanup?
+
+Open Cleanup to search installed apps. User apps are shown by default; select System only when you need to review system apps. Protected apps are read-only. NoticeFix creates and verifies an APK backup before removal. Review the selected package and confirm the operation. APK backups do not contain an app's account or private data.
+
+Use Backups to review and restore a saved APK. Device or ROM restrictions can block removal of system apps. If removal fails, review the error; Disable instead is a separate action requiring confirmation. Use Logs to search actions and filter results. Cleanup operations that require Shizuku need a working Shizuku connection.
+
+## Where are files saved?
+
+Managed shared files use `Download/leeorichi/<app-name>/`: downloaded files use `download/`, and generated files use `build/`. For example, AKPatcher outputs use `Download/leeorichi/AKPatcher/build/` and NoticeFix APK backups use `Download/leeorichi/NoticeFix/build/backups/`. Existing files or destinations selected by you may remain in their original locations.
+
+## What should I do about a signature conflict?
+
+An APK signed with a different key cannot update an existing installation with the same package name. Use an APK signed with the matching key when possible. Removing an app can delete its data; save important data first. Do not remove another user's or profile's apps without reviewing which installation is affected.
