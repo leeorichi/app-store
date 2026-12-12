@@ -57,6 +57,23 @@
     "patched": true
   },
   {
+    "name": "Messenger-579-E3-durable-recovery-English.apk",
+    "path": "archive-apk/Messenger-579-E3-durable-recovery-English.apk",
+    "type": "file",
+    "size": 155113055,
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/main/archive-apk/Messenger-579-E3-durable-recovery-English.apk",
+    "packageName": "com.facebook.orca",
+    "appName": "Messenger 579 E3 (test)",
+    "versionCode": 348023508,
+    "versionName": "579.0.0.61.91",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "2c30212234e11e97e3fa08e92f49d59cb75503325650a481cf71b92bc9008e76",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "E3 test: English message notifications, visible foreground monitoring, persistent per-account unread baseline and automatic tracker recovery. Controlled process-restart and incoming-message tests passed on the initial E3 build; this build changes notification text to English. Overnight reliability and battery use remain unverified. Custom-signed APK.",
+    "patched": true
+  },
+  {
     "name": "Messenger-579-N9-notification-fallback.apk",
     "path": "archive-apk/Messenger-579-N9-notification-fallback.apk",
     "type": "file",
