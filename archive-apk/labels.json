@@ -14,7 +14,7 @@
   "Messenger-579-E3-durable-recovery-English.apk": {
     "appName": "Messenger 579 E3 (test)",
     "actualVersionName": "579.0.0.61.91",
-    "description": "E3 test: English message notifications, visible foreground monitoring, persistent per-account unread baseline and automatic tracker recovery. Controlled process-restart and incoming-message tests passed on the initial E3 build; this build changes notification text to English. Overnight reliability and battery use remain unverified. Custom-signed APK.",
+    "description": "E3 test: English message alerts plus a separate silent recovery-status channel and sync icon. Status has no sound, vibration, badge, lockscreen card or app-launch tap. Persistent account-scoped unread baseline and automatic recovery are retained. Initial E3 controlled restart and new-message tests passed; overnight reliability and battery use remain unverified. Custom-signed APK.",
     "patched": true
   }
 }
