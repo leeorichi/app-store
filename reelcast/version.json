@@ -1,11 +1,11 @@
 {
-  "versionCode": 43,
-  "versionName": "1.3.1",
-  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.3.1.apk",
+  "versionCode": 44,
+  "versionName": "1.3.2",
+  "apkUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-v1.3.2.apk",
   "downloadUrl": "https://leeorichi.pages.dev/reelcast/ReelCast-latest.apk",
-  "changelog": "• Detail Screen Category Label: Displays the assigned category badge right next to the video quality pill (e.g. 720p) in the Video Detail sheet.\n• Reliable Firebase \"Tu Tiên\" Migration: Ensures all existing History & Archive videos on Firebase are automatically assigned to the \"Tu Tiên\" category upon sync.",
+  "changelog": "• Fixed seeking on 1080p streams by using direct byte-range reads.\n• Added Facebook 720p rendition links to the quality and link picker.",
   "forceUpdate": true,
-  "releaseDate": "2026-12-08",
+  "releaseDate": "2026-12-12",
   "fileSize": "5.2 MB",
   "minSdkVersion": 24
 }
