@@ -25,3 +25,7 @@ In Settings, enter your own Archive folder URL and a GitHub token with the requi
 ## Updates
 
 Tap the version badge or update check in Settings. See [update behavior](../docs/USAGE.md) for optional and required updates.
+
+## N14 overnight-tested release
+
+AKPatcher 1.0.7 keeps the same N14 recipe confirmed to deliver notifications overnight in user testing. Sender names remain best effort, with a generic fallback and separate silent watcher status. Existing Messenger 500, E3 and E2 options remain available. The Archive now lists this accepted APK as Messenger 579 N14; battery usage and other-device compatibility have not been established.

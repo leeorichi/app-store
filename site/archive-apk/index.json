@@ -1,19 +1,19 @@
 [
   {
-    "name": "Messenger-579-N14-live-sender-test.apk",
-    "path": "archive-apk\/Messenger-579-N14-live-sender-test.apk",
+    "name": "Messenger-579-N14.apk",
+    "path": "archive-apk/Messenger-579-N14.apk",
     "type": "file",
     "size": 155129439,
-    "download_url": "https:\/\/media.githubusercontent.com\/media\/leeorichi\/app-store\/main\/archive-apk\/Messenger-579-N14-live-sender-test.apk",
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/archive-apk/Messenger-579-N14.apk",
     "packageName": "com.facebook.orca",
-    "appName": "Messenger 579 N14 (test)",
+    "appName": "Messenger 579 N14",
     "versionCode": 348023508,
     "versionName": "579.0.0.61.91",
     "minSdkVersion": 28,
-    "iconUrl": "https:\/\/raw.githubusercontent.com\/leeorichi\/app-store\/refs\/heads\/main\/archive-apk\/icons\/com.facebook.orca.png",
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
     "sha256": "b187f3a86bf50a3cde356a3fdc4309a9bcc5d9dc6d46a8fa5f921441183b8f62",
     "actualVersionName": "579.0.0.61.91",
-    "description": "N14 test: custom message notifications can show a locally resolved sender name and alert while another chat is open. Device checks confirmed the correct sender, banner and sound for chat A\/B incoming messages. Retains N13 event-triggered recovery and a separate silent Active service status. Missing or ambiguous names use a generic new-message title. Custom-signed APK; overnight reliability is not yet verified.",
+    "description": "Messenger 579 with N14 custom message notifications, optional local sender names, alerts while another chat is open and automatic watcher recovery. Message notifications continued overnight in user testing. Separate silent watcher status. Custom-signed APK; battery usage and compatibility on other devices are not established.",
     "patched": true
   }
 ]

@@ -18,7 +18,8 @@ Download Android apps and browse the APK Archive at [leeorichi.cv](https://leeor
 ## Help and release notes
 
 - [Installation and usage](docs/USAGE.md)
-- [Latest changelog](docs/RELEASE-2026-12-12.md)
+- [Latest changelog](docs/RELEASE-2026-12-13.md)
+- [December 12 release notes](docs/RELEASE-2026-12-12.md)
 - [Earlier December 12 release notes](docs/features/releases-2026-12-12.md)
 - [AKPatcher usage](akpatcher/README.md)
 
