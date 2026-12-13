@@ -44,3 +44,12 @@ After a compatible ROM-removal failure, NoticeFix offers Uninstall with Android 
 ## What does the TV APK-verification control change?
 
 In NoticeFix Tools, review the TV/ADB APK-verification control before applying it with Shizuku. It changes the device-wide package-verifier setting and reads the value back; Restore returns the original value. Reduced verification means you must check APK sources carefully. Some ROM or policy checks can remain active, so this does not guarantee every blocked APK will install.
+
+
+## How do I use Remote ADB in NoticeFix?
+
+Open the side menu → Remote ADB. Enable Network/Wireless debugging on the other Android device, connect both devices to the same Wi-Fi, then scan or enter its IPv4 address and connection port. For code pairing, use the separate pairing port and six-digit code shown on that device, then connect using its connection port. Legacy network debugging may ask you to approve NoticeFix's ADB key on the target. Remote ADB does not require Shizuku; local NoticeFix privileged tools still use Shizuku.
+
+Verify the model, address and current Android user displayed above Terminal. A quick-command button fills the shell field and scrolls to it. Edit the command if needed, press Review & run, check the target and exact command, then confirm. Selecting a template alone does not run it. The disable-APK-verification template changes a device-wide package-verifier flag; other ROM/Play Protect restrictions can remain. Read its initial value before making manual changes if you need to restore it later. The remote template does not create the automatic restore point provided by the separate local Tools control.
+
+Each terminal command uses its own non-interactive shell. Stop disconnects but does not undo an action already started on the target. Leaving Remote ADB disconnects; reconnect explicitly to use it again. Wi-Fi isolation, disabled debugging or an unavailable pairing/connection port can prevent connection.

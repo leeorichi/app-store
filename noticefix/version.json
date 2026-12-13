@@ -1,12 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.5",
+  "versionCode": 8,
+  "versionName": "1.1.6",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Add an explicit Android uninstall fallback after a ROM refusal.\n• Keep Videos disabled for user 0 with reviewed protection, event checks and a scheduled background fallback.\n• Reuse verified APK backups and save SHA-256 sidecars instead of duplicate APKs.\n• Allow reviewed disable actions for eligible non-core system apps.\n• Add a reversible TV/ADB APK-verification setting with value read-back; ROM restrictions may still apply.",
+  "changelog": "• Replace the crowded bottom bar with a side navigation menu.\n• Add Remote ADB: same-Wi-Fi discovery, code pairing, target identity, terminal and quick commands.\n• Quick commands only fill the editable shell draft; use Review & run to confirm before execution.\n• Add a disable-APK-verification template with read-back for the selected remote device. Other ROM/Play Protect checks may remain.\n• Preserve local Shizuku tools, app management, verified backups, Videos protection and update behavior.",
   "forceUpdate": false,
   "releaseDate": "2026-12-13",
-  "fileSize": "9.9 MB",
+  "fileSize": "21.4 MB",
   "minSdkVersion": 26,
-  "sha256": "1550faeba6615312c178972b198209c7bf4802442662cc9653f24e9842a59438"
+  "sha256": "634b1fedb5777680c2f313395f0c5fa3327c5fbb32837fccaf85eb039aa961fd"
 }

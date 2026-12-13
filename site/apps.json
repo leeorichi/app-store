@@ -264,8 +264,8 @@
       "packageName": "com.leeorichi.noticefix",
       "categoryEn": "CN ROM Notification Fixer",
       "categoryVi": "Fix thông báo ROM nội địa",
-      "descriptionEn": "Diagnose notifications with Shizuku. Includes reviewed app cleanup and system-app disable, SHA-verified reusable APK backups, Android uninstall fallback, Videos protection, searchable logs and reversible TV APK-verification controls. ROM restrictions may still block operations.",
-      "descriptionVi": "Chẩn đoán thông báo qua Shizuku. Có dọn app và vô hiệu hóa app hệ thống sau xác nhận, tái sử dụng backup APK kèm SHA, gỡ bằng Android, bảo vệ Videos, tìm log và tùy chọn xác minh APK trên TV có thể khôi phục. ROM vẫn có thể chặn thao tác.",
+      "descriptionEn": "Notification diagnostics and app management via Shizuku. Remote ADB adds Wi-Fi discovery, code pairing and a terminal for other Android devices. Quick commands fill an editable draft before review; the selected device and Android user stay visible.",
+      "descriptionVi": "Chẩn đoán thông báo và quản lý app qua Shizuku. Remote ADB có quét Wi-Fi, ghép đôi bằng mã và terminal cho thiết bị Android khác. Lệnh nhanh chỉ điền bản nháp để xem lại; luôn hiện máy đích và Android user.",
       "platforms": [
         "android"
       ],
@@ -284,10 +284,10 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/version.json",
-      "fallbackVersionCode": 7,
-      "fallbackVersionName": "1.1.5",
+      "fallbackVersionCode": 8,
+      "fallbackVersionName": "1.1.6",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-      "fallbackFileSize": "9.9 MB",
+      "fallbackFileSize": "21.4 MB",
       "fallbackReleaseDate": "2026-12-13",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
