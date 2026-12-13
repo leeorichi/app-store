@@ -1,12 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "1.6.10",
+  "versionCode": 24,
+  "versionName": "1.6.11",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Installed now shows apps installed on your device, including apps outside the store catalog.\n• Browse installed apps offline and see updates for apps in the catalog.",
+  "changelog": "• Improved remote navigation, focus visibility, and screen margins on Android TV.\n• Fixed APK downloads stopping when Android TV rejects the preferred Downloads folder.",
   "forceUpdate": false,
   "releaseDate": "2026-12-13",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "24643699215af047d930d236f100db4c1f1e4a4781f90c4fd6ef30fddb417786"
+  "sha256": "ef2b9e1fd028e45c4ba75b18c3c6db2d12c4d2a28c0ef9d616f4f132b58244ad"
 }
