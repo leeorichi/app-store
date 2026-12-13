@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -71,11 +71,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/version.json",
-      "fallbackVersionCode": 48,
-      "fallbackVersionName": "1.3.6",
+      "fallbackVersionCode": 49,
+      "fallbackVersionName": "1.3.7",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
       "fallbackFileSize": "5.2 MB",
-      "fallbackReleaseDate": "2026-12-12",
+      "fallbackReleaseDate": "2026-12-13",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
     },
@@ -264,8 +264,8 @@
       "packageName": "com.leeorichi.noticefix",
       "categoryEn": "CN ROM Notification Fixer",
       "categoryVi": "Fix thông báo ROM nội địa",
-      "descriptionEn": "Diagnose Realme/OPPO/OnePlus notifications with Shizuku. Includes separate app cleanup and searchable logs, verified APK backups before removal, restore, User/System filters and Caffeine tiles. ROM restrictions can still block system-app removal.",
-      "descriptionVi": "Chẩn đoán thông báo Realme/OPPO/OnePlus qua Shizuku. Có tab dọn app và log riêng, xác minh bản sao APK trước khi gỡ, khôi phục, lọc User/System và Tile Caffeine. ROM vẫn có thể chặn gỡ app hệ thống.",
+      "descriptionEn": "Diagnose notifications with Shizuku. Includes reviewed app cleanup and system-app disable, SHA-verified reusable APK backups, Android uninstall fallback, Videos protection, searchable logs and reversible TV APK-verification controls. ROM restrictions may still block operations.",
+      "descriptionVi": "Chẩn đoán thông báo qua Shizuku. Có dọn app và vô hiệu hóa app hệ thống sau xác nhận, tái sử dụng backup APK kèm SHA, gỡ bằng Android, bảo vệ Videos, tìm log và tùy chọn xác minh APK trên TV có thể khôi phục. ROM vẫn có thể chặn thao tác.",
       "platforms": [
         "android"
       ],
@@ -284,11 +284,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/version.json",
-      "fallbackVersionCode": 6,
-      "fallbackVersionName": "1.1.4",
+      "fallbackVersionCode": 7,
+      "fallbackVersionName": "1.1.5",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-      "fallbackFileSize": "9.8 MB",
-      "fallbackReleaseDate": "2026-12-12",
+      "fallbackFileSize": "9.9 MB",
+      "fallbackReleaseDate": "2026-12-13",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },

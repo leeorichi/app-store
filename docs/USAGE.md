@@ -31,3 +31,16 @@ Managed shared files use `Download/leeorichi/<app-name>/`: downloaded files use 
 ## What should I do about a signature conflict?
 
 An APK signed with a different key cannot update an existing installation with the same package name. Use an APK signed with the matching key when possible. Removing an app can delete its data; save important data first. Do not remove another user's or profile's apps without reviewing which installation is affected.
+
+
+## How do I protect Videos from being enabled again?
+
+In NoticeFix Cleanup, find Videos (`com.heytap.yoli`) for user0 and enable Keep disabled after reviewing the confirmation. Keep Shizuku available. Status shows the last check; Android can delay scheduled background checks. Turn protection off before manually enabling or restoring Videos. This guard currently covers only this package and user.
+
+## What if Android refuses removal?
+
+After a compatible ROM-removal failure, NoticeFix offers Uninstall with Android for your explicit confirmation. The ROM can still refuse it. Eligible non-core apps can instead be disabled after backup and review; core and protected apps stay read-only. Existing verified APK backups are reused, with a sibling SHA-256 file for each APK.
+
+## What does the TV APK-verification control change?
+
+In NoticeFix Tools, review the TV/ADB APK-verification control before applying it with Shizuku. It changes the device-wide package-verifier setting and reads the value back; Restore returns the original value. Reduced verification means you must check APK sources carefully. Some ROM or policy checks can remain active, so this does not guarantee every blocked APK will install.

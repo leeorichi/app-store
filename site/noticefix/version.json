@@ -1,12 +1,12 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.4",
+  "versionCode": 7,
+  "versionName": "1.1.5",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Separate Cleanup and shared Logs tabs; place Apps in the center.\n• Search/filter User apps by default; protected system apps remain read-only.\n• Verify full base/split APK backups before removal and offer explicit restore or Disable instead after an OEM refusal.\n• Fix Overview translations and round search fields.\n• Share the required-update policy: Later during the active session; mandatory on the next real opening.\n• Preserve validated requirements privately through offline checks and installer cancellation; allow retry and explicit server revocation.\n• Never lock merely because several launches were offline.",
+  "changelog": "• Add an explicit Android uninstall fallback after a ROM refusal.\n• Keep Videos disabled for user 0 with reviewed protection, event checks and a scheduled background fallback.\n• Reuse verified APK backups and save SHA-256 sidecars instead of duplicate APKs.\n• Allow reviewed disable actions for eligible non-core system apps.\n• Add a reversible TV/ADB APK-verification setting with value read-back; ROM restrictions may still apply.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-12",
-  "fileSize": "9.8 MB",
+  "releaseDate": "2026-12-13",
+  "fileSize": "9.9 MB",
   "minSdkVersion": 26,
-  "sha256": "68d8190abcc430f4e27dcac49a07d77c3e5546e7fec0a513fbbc56a7fe436446"
+  "sha256": "1550faeba6615312c178972b198209c7bf4802442662cc9653f24e9842a59438"
 }
