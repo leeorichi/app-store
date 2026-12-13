@@ -1,12 +1,12 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionCode": 4,
+  "versionName": "1.1.2",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/gitsync/GitSync-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/gitsync/GitSync-latest.apk",
-  "changelog": "• Use Download/leeorichi/GitSync defaults for new tasks while preserving existing task destinations.\n• Share the required-update policy: Later during the active session; mandatory on the next real opening.\n• Preserve validated requirements privately through offline checks and installer cancellation; allow retry and explicit server revocation.\n• Never lock merely because several launches were offline.",
+  "changelog": "• Fix unreadable empty sync messages in dark themes.\n• Keep the Custom SAF and Change SAF buttons readable on narrow screens.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-12",
+  "releaseDate": "2026-12-13",
   "fileSize": "1.5 MB",
   "minSdkVersion": 26,
-  "sha256": "d9c62df786f4aa66ac177f0a070fc633d4d5afe4302346460875634cd8c162c6"
+  "sha256": "a4214ec9b7a167e23705a8ea9c9ca9d161cf65dd02eb6e1a6c07609b63da85f4"
 }
