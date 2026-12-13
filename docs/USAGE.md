@@ -20,7 +20,7 @@ See the [AKPatcher guide](../akpatcher/README.md). Choose a supported original A
 
 ## How do I use NoticeFix app cleanup?
 
-Open Cleanup to search installed apps. User apps are shown by default; select System only when you need to review system apps. Protected apps are read-only. NoticeFix creates and verifies an APK backup before removal. Review the selected package and confirm the operation. APK backups do not contain an app's account or private data.
+Open App Manager to search installed apps in your Android profile. All apps is selected by default. Use User or System to narrow the list. In Notification apps, Add app can find installed user and system apps. Protected apps are read-only. NoticeFix creates and verifies an APK backup before removal. Review the selected package and confirm the operation. APK backups do not contain an app's account or private data.
 
 Use Backups to review and restore a saved APK. Device or ROM restrictions can block removal of system apps. If removal fails, review the error; Disable instead is a separate action requiring confirmation. Use Logs to search actions and filter results. Cleanup operations that require Shizuku need a working Shizuku connection.
 
@@ -43,7 +43,7 @@ After a compatible ROM-removal failure, NoticeFix offers Uninstall with Android 
 
 ## What does the TV APK-verification control change?
 
-In NoticeFix Tools, review the TV/ADB APK-verification control before applying it with Shizuku. It changes the device-wide package-verifier setting and reads the value back; Restore returns the original value. Reduced verification means you must check APK sources carefully. Some ROM or policy checks can remain active, so this does not guarantee every blocked APK will install.
+In NoticeFix Tools, Caffeine appears first. Review the TV/ADB APK-verification control before applying it with Shizuku. It changes the device-wide package-verifier setting and reads the value back; Restore returns the original value. Reduced verification means you must check APK sources carefully. Some ROM or policy checks can remain active, so this does not guarantee every blocked APK will install.
 
 
 ## How do I use Remote ADB in NoticeFix?

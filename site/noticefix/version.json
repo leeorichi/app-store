@@ -1,12 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
+  "versionCode": 9,
+  "versionName": "1.1.7",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Replace the crowded bottom bar with a side navigation menu.\n• Add Remote ADB: same-Wi-Fi discovery, code pairing, target identity, terminal and quick commands.\n• Quick commands only fill the editable shell draft; use Review & run to confirm before execution.\n• Add a disable-APK-verification template with read-back for the selected remote device. Other ROM/Play Protect checks may remain.\n• Preserve local Shizuku tools, app management, verified backups, Videos protection and update behavior.",
+  "changelog": "• App Manager opens with All apps, with User and System filters.\n• The Notification apps picker includes installed system apps.\n• Reorder the side menu and move Caffeine to the top of Tools.\n• Simplify the Harmful APK verification card.",
   "forceUpdate": false,
   "releaseDate": "2026-12-13",
   "fileSize": "21.4 MB",
   "minSdkVersion": 26,
-  "sha256": "634b1fedb5777680c2f313395f0c5fa3327c5fbb32837fccaf85eb039aa961fd"
+  "sha256": "61337673ed40dfb4aafae2e2ecb8440cd6bae9f44a1da26640126538b62e4952"
 }
