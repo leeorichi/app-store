@@ -1,12 +1,12 @@
 {
-  "versionCode": 25,
-  "versionName": "1.6.12",
+  "versionCode": 26,
+  "versionName": "1.6.13",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Installed now shows only apps from the official Leeorichi catalog that are installed on the device.",
+  "changelog": "• Android TV: use the D-pad to move between app cards, press OK for the displayed action, and hold OK for app details.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-13",
+  "releaseDate": "2026-12-15",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "2fbc3d83ee135f3ff137a1afd134641c8b1f1d800db48f991add59ef33f16732"
+  "sha256": "c255bc39531c8634b087a4203a47084ba4a99dc30c92feec5efb6318c38b9a71"
 }
