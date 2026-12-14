@@ -1,12 +1,13 @@
 {
-  "versionCode": 49,
-  "versionName": "1.3.7",
+  "versionCode": 50,
+  "versionName": "1.3.8",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Use a square header bar on Android TV.\n• Improve internal-player switch text contrast in dark themes.\n• Highlight current and remote-focused resolution choices.\n• Preserve playback, buffering, rotation, Picture-in-Picture and update settings.",
-  "forceUpdate": true,
-  "releaseDate": "2026-12-13",
-  "fileSize": "5.2 MB",
+  "changelog": "• The internal player tries MP4 first and can fall back to MP4 (Dash) with video and audio.\n• Tap Stream to change quality. Saved options are available while ReelCast checks for more.\n• Rename or delete categories and confirm before archiving a video.\n• The history list shows green playback progress.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-14",
+  "fileSize": "5.3 MB",
   "minSdkVersion": 24,
-  "sha256": "018f66f70eef706ab3693a8dc629d217b5a8c51a07b6138eb3ef8924d097175b"
+  "sha256": "1104a95a4172465b032536ab61de6751c79cee98ef1ccc842073dde05eb1cb55",
+  "packageName": "com.mytv.reelcast"
 }
