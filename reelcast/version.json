@@ -1,13 +1,13 @@
 {
-  "versionCode": 54,
-  "versionName": "1.3.12",
+  "versionCode": 55,
+  "versionName": "1.3.13",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Pinned videos use a green pin.\n• Auto HQ chooses the highest resolution and prefers Dash at equal resolution.\n• TV controls open on Play/Pause. The quality panel highlights focused rows and Refresh.",
+  "changelog": "• On phones, tap the turtle icon to change playback speed.\n• Pinned videos use a white icon.\n• Manage Categories matches the Video quality panel and uses an Add Category button.",
   "forceUpdate": false,
   "releaseDate": "2026-12-14",
   "fileSize": "5.3 MB",
   "minSdkVersion": 24,
-  "sha256": "7023c5895d02285f66b096e23dced1fcd522614df2e080a259fc6dfd3adcc594",
+  "sha256": "fa7797bb8ccf11debd27190cfab44962749aa4b33151862db80d7c64c609d457",
   "packageName": "com.mytv.reelcast"
 }
