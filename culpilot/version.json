@@ -1,13 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.0",
+  "versionCode": 3,
+  "versionName": "0.1.1",
   "apkUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
   "downloadUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
-  "changelog": "Initial release with timeline editing for video, music and text, fullscreen preview, color adjustment, and MP4 export up to 4K.",
+  "changelog": "Transparent app icon, black startup screen, aMD Dark theme, and a refreshed Pilot Video Editor header.",
   "forceUpdate": false,
   "releaseDate": "2026-12-15",
   "fileSize": "180.2 MB",
   "minSdkVersion": 26,
-  "sha256": "50cb043cdcb0e4e406dd801432ef3d0e2816c716b2e3c13f8d553205b0af9d89",
+  "sha256": "cab4785285a1597edd58b49a793ad2fb4cf7f82b3de2bdc10fba927cc52ff0eb",
   "packageName": "com.leeorichi.culpilot"
 }
