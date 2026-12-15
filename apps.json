@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-15",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -419,6 +419,38 @@
       "fallbackReleaseDate": "2026-12-10",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
+    },
+    {
+      "id": "culpilot",
+      "name": "Culpilot",
+      "packageName": "com.leeorichi.culpilot",
+      "categoryEn": "Video Editing",
+      "categoryVi": "Dựng video",
+      "descriptionEn": "Edit video, music and text on a timeline. Adjust color, preview in fullscreen and export MP4 up to 4K.",
+      "descriptionVi": "Dựng video, nhạc và chữ trên timeline. Chỉnh màu, xem toàn màn hình và xuất MP4 đến 4K.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "Timeline",
+        "Color adjustment",
+        "MP4 export"
+      ],
+      "tagsVi": [
+        "Timeline",
+        "Chỉnh màu",
+        "Xuất MP4"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/culpilot/icon.webp",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/culpilot/version.json",
+      "fallbackVersionCode": 2,
+      "fallbackVersionName": "0.1.0",
+      "fallbackApkUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
+      "fallbackFileSize": "180.2 MB",
+      "fallbackReleaseDate": "2026-12-15",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+"
     }
   ]
 }

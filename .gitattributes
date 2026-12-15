@@ -1,1 +1,2 @@
 archive-apk/*.apk filter=lfs diff=lfs merge=lfs -text
+culpilot/*.apk filter=lfs diff=lfs merge=lfs -text
