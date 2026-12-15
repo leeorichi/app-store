@@ -313,3 +313,205 @@ mark.amd-search-hit.active {
   background-color: var(--search-active);
   color: #ffffff;
 }
+
+.hidden {
+  display: none !important;
+}
+
+/* Mermaid diagrams */
+.mermaid-block {
+  position: relative;
+  margin: 1.1em 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: var(--code-bg);
+  overflow-x: auto;
+  text-align: center;
+}
+
+.mermaid-zoom-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: var(--code-header-bg);
+  color: var(--fg-muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 3px 9px;
+  font-size: 0.78em;
+  cursor: pointer;
+}
+
+.mm-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  flex-direction: column;
+}
+
+.mm-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #0f172a;
+  border-bottom: 1px solid #334155;
+}
+
+.mm-btn {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.mm-close {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+.mm-label {
+  color: #cbd5e1;
+  font-size: 13px;
+  min-width: 48px;
+  text-align: center;
+}
+
+.mm-stage {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.mm-canvas {
+  transform-origin: center center;
+  transition: transform 0.12s ease;
+  background: var(--bg);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+/* Study Mode */
+.study-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--code-header-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 12px;
+}
+
+.study-toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.study-badge {
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+
+.study-select,
+.study-btn {
+  background: var(--bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.study-cards {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 16px var(--page-padding) 72px var(--page-padding);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.study-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--code-bg);
+  overflow: hidden;
+}
+
+.study-card-header {
+  width: 100%;
+  text-align: left;
+  background: var(--code-header-bg);
+  color: var(--fg);
+  border: none;
+  padding: 14px 16px;
+  font-size: 1.05em;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.study-card-hint {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.study-card-body {
+  padding: 12px 16px 16px 16px;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  display: none;
+}
+
+.study-card.revealed .study-card-body {
+  display: block;
+}
+
+/* Plain Text & Ebook Documents */
+.txt-document {
+  width: 100%;
+}
+
+.txt-body {
+  font-family: inherit;
+  font-size: 1em;
+  line-height: var(--line-height);
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0.4em 0;
+  padding: 0;
+  background: transparent;
+  color: var(--fg);
+}
+
+.ebook-chapter {
+  margin-bottom: 1.8em;
+}
+
+svg {
+  max-width: 100%;
+  height: auto;
+}
