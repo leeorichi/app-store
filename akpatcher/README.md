@@ -5,7 +5,7 @@ Patch supported original Messenger 500 or 579 APKs on your Android phone. Downlo
 ## Create a patched APK
 
 1. Select a supported original APK from your phone.
-2. Choose a patch option. N14 is the recommended Messenger 579 option; Messenger 500 and the earlier E3/E2 options remain available.
+2. Choose the calling upgrade-policy patch, version identity or Facebook permission fix. For Messenger 579, turn on **Notification watcher** to add N14 message alerts. Keep it off if Facebook already provides your message notifications. E3 and E2 are also available.
 3. Start patching, then open Files to install, share or upload the result.
 
 N14 provides custom new-message notifications, sender names when available, alerts while another chat is open and a separate silent watcher status. If the sender cannot be identified, the notification uses a generic title. Android notification-channel settings still control sound and banners.
@@ -26,6 +26,6 @@ In Settings, enter your own Archive folder URL and a GitHub token with the requi
 
 Tap the version badge or update check in Settings. See [update behavior](../docs/USAGE.md) for optional and required updates.
 
-## N14 overnight-tested release
+## Version 1.0.8
 
-AKPatcher 1.0.7 keeps the same N14 recipe confirmed to deliver notifications overnight in user testing. Sender names remain best effort, with a generic fallback and separate silent watcher status. Existing Messenger 500, E3 and E2 options remain available. The Archive now lists this accepted APK as Messenger 579 N14; battery usage and other-device compatibility have not been established.
+Messenger 579 can use the three original patches with or without a notification watcher. When enabled, the watcher initially selects N14. Turn off sender names for E3 or turn off automatic recovery for E2.

@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.7",
+  "versionCode": 10,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
-  "changelog": "• Keep the exact N14 recipe confirmed to deliver Messenger messages overnight in user testing.\n• Retain optional local sender names, alerts while another chat is open, automatic recovery and separate silent status.\n• Preserve Messenger 500, E3/E2 options, private signing keys, Files, Archive and themes.\n• Battery usage and compatibility on other devices remain unmeasured.",
+  "changelog": "• Use the three original patches on Messenger 579.\n• Turn on the optional N14 watcher for message alerts, sender names and automatic recovery. The watcher starts off.\n• E2 and E3 remain available.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-13",
+  "releaseDate": "2026-12-16",
   "fileSize": "19.8 MB",
   "minSdkVersion": 28,
-  "sha256": "050a6c00b5b1ff0eabdf74e5cd8e45910f28fdb1d906aaa6faec5ec881d7549c"
+  "sha256": "e545f8cc7280a2c15218f81c5e1ceec211744082508f470d0fdf549f786ba7b0"
 }

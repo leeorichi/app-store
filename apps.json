@@ -16,8 +16,8 @@
       "packageName": "com.leeorichi.akpatcher",
       "categoryEn": "APK Tools",
       "categoryVi": "Công cụ APK",
-      "descriptionEn": "Patch verified original Messenger 500 or 579 APKs. The recommended N14 recipe has user-confirmed overnight message notifications, optional local sender names, alerts while another chat is open, recovery and separate silent status. Retains 500, E3/E2, private keys, Files, Archive and themes.",
-      "descriptionVi": "Vá APK Messenger 500 hoặc 579 gốc đã kiểm chứng. N14 được xác nhận nhận thông báo tin nhắn qua đêm, có tên người gửi cục bộ khi khả dụng, báo tin khi mở chat khác, tự khôi phục và trạng thái im lặng riêng. Giữ 500, E3/E2, khóa ký riêng, Files, Archive và theme.",
+      "descriptionEn": "Choose the calling upgrade patch, version identity and Facebook permission fix for Messenger 500 or 579. Enable the optional N14 watcher on 579 for message alerts and sender names.",
+      "descriptionVi": "Chọn vá nâng cấp khi gọi, giả phiên bản và sửa xung đột quyền Facebook cho Messenger 500 hoặc 579. Bật watcher N14 khi cần thông báo tin nhắn và tên người gửi trên 579.",
       "platforms": [
         "android"
       ],
@@ -36,11 +36,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/version.json",
-      "fallbackVersionCode": 9,
-      "fallbackVersionName": "1.0.7",
+      "fallbackVersionCode": 10,
+      "fallbackVersionName": "1.0.8",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
       "fallbackFileSize": "19.8 MB",
-      "fallbackReleaseDate": "2026-12-13",
+      "fallbackReleaseDate": "2026-12-16",
       "minSdkVersion": 28,
       "minOsLabel": "Android 9.0+"
     },
