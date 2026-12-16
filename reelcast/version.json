@@ -1,13 +1,13 @@
 {
-  "versionCode": 62,
-  "versionName": "1.3.20",
+  "versionCode": 63,
+  "versionName": "1.3.21",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Auto buffers the higher-quality source before switching during playback.\n• Playing in ReelCast and Now Playing on TV use the same width on Home.",
+  "changelog": "• New videos start in Auto Quality.\n• Android media controls display the video note when available.\n• The player shows the thumbnail when a video finishes.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "4be8bd209c1a9e450ecd0718f711778bfcc876dfd2fd273d3d9c359d82e629a7",
+  "sha256": "1fdd86352d61fc0289dc417c66d2c422dc088f5bd54b6a94ffdb9f7e8c664231",
   "packageName": "com.mytv.reelcast"
 }
