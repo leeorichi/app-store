@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.7",
+  "versionCode": 10,
+  "versionName": "1.1.8",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• App Manager opens with All apps, with User and System filters.\n• The Notification apps picker includes installed system apps.\n• Reorder the side menu and move Caffeine to the top of Tools.\n• Simplify the Harmful APK verification card.",
+  "changelog": "• Pair Wireless debugging in Overview for local ADB on Android 11 or later.\n• Add Developer options and Wireless debugging Quick Settings tiles.\n• Fix Caffeine screen-lock renewal and synchronize its Quick Settings tile.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-13",
+  "releaseDate": "2026-12-16",
   "fileSize": "21.4 MB",
   "minSdkVersion": 26,
-  "sha256": "61337673ed40dfb4aafae2e2ecb8440cd6bae9f44a1da26640126538b62e4952"
+  "sha256": "b30a967f9b55766607c7a34b9b82eca51381b6550ce7535f0d1400117916c4ad"
 }

@@ -264,31 +264,31 @@
       "packageName": "com.leeorichi.noticefix",
       "categoryEn": "CN ROM Notification Fixer",
       "categoryVi": "Fix thông báo ROM nội địa",
-      "descriptionEn": "Notification diagnostics and app management via Shizuku. Remote ADB adds Wi-Fi discovery, code pairing and a terminal for other Android devices. Quick commands fill an editable draft before review; the selected device and Android user stay visible.",
-      "descriptionVi": "Chẩn đoán thông báo và quản lý app qua Shizuku. Remote ADB có quét Wi-Fi, ghép đôi bằng mã và terminal cho thiết bị Android khác. Lệnh nhanh chỉ điền bản nháp để xem lại; luôn hiện máy đích và Android user.",
+      "descriptionEn": "Notification diagnostics and app management with built-in Wireless debugging on Android 11+. Quick Settings tiles switch Developer options and Wireless debugging. Remote ADB provides Wi-Fi discovery, pairing and a terminal for other devices.",
+      "descriptionVi": "Chẩn đoán thông báo và quản lý app qua Gỡ lỗi không dây tích hợp trên Android 11+. Hai tile bật tắt Tùy chọn nhà phát triển và Gỡ lỗi không dây. Remote ADB có quét Wi-Fi, ghép đôi và terminal cho thiết bị khác.",
       "platforms": [
         "android"
       ],
       "platformLabel": "Android",
       "tagsEn": [
-        "Shizuku",
+        "Wireless debugging",
         "Doze Whitelist",
         "ColorOS Shortcuts",
         "QS Tiles"
       ],
       "tagsVi": [
-        "Shizuku",
+        "Wireless debugging",
         "Doze Whitelist",
         "Cài đặt ẩn ColorOS",
         "QS Tiles"
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/version.json",
-      "fallbackVersionCode": 9,
-      "fallbackVersionName": "1.1.7",
+      "fallbackVersionCode": 10,
+      "fallbackVersionName": "1.1.8",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
       "fallbackFileSize": "21.4 MB",
-      "fallbackReleaseDate": "2026-12-13",
+      "fallbackReleaseDate": "2026-12-16",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },
