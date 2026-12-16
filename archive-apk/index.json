@@ -1,5 +1,22 @@
 [
   {
+    "name": "Messenger-579.0.0.61.91-original-arm64.apk",
+    "path": "archive-apk/Messenger-579.0.0.61.91-original-arm64.apk",
+    "type": "file",
+    "size": 154818206,
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/archive-apk/Messenger-579.0.0.61.91-original-arm64.apk",
+    "packageName": "com.facebook.orca",
+    "versionCode": 345815174,
+    "versionName": "579.0.0.61.91",
+    "minSdkVersion": 28,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.orca.png",
+    "sha256": "e057205c3c22b90bf07e8bd63e9fd18e40b14cb0feaaf5865e1fe62e397f4988",
+    "appName": "Messenger 579 Original (ARM64)",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "Original Messenger 579.0.0.61.91 ARM64 APK supported by AKPatcher. Select this APK as the source in AKPatcher.",
+    "patched": false
+  },
+  {
     "name": "Facebook-490.apk",
     "path": "archive-apk/Facebook-490.apk",
     "type": "file",
