@@ -1,13 +1,13 @@
 {
-  "versionCode": 65,
-  "versionName": "1.4.1",
+  "versionCode": 66,
+  "versionName": "1.4.2",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Auto improves transitions between video qualities, including when playback starts from cache.\n• Optional playback diagnostics show the current source and estimated switch time.",
+  "changelog": "• Playback diagnostics show available qualities, video codec, current resolution, and network speed and connection type.\n• Opening a video removes the Start Over shortcut from the resume banner.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "7012d36a89f4fd26f265bd3d60902027689a250e49b207eb6f47f6390dc87874",
+  "sha256": "0e59ac404965c0ab34e53c2d8a84719931a109b42a9b67961be71d303e0f80de",
   "packageName": "com.mytv.reelcast"
 }
