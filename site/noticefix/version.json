@@ -1,12 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.9",
+  "versionCode": 12,
+  "versionName": "1.1.10",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Keep Caffeine active while using other apps. Enable Keep screen on in other apps from Tools and approve Display over other apps for NoticeFix.",
+  "changelog": "• Detect the Android pairing dialog and ask for the six-digit code in a notification.\n• Add Disconnect, clearer pairing status, and reconnection using the last verified port.\n• Open Android settings from the Developer options and Wireless debugging tiles.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "21.4 MB",
   "minSdkVersion": 26,
-  "sha256": "12806a3d84b2991f0df1949bcdd720e6479d962fe6facb7f655700831c7691ee"
+  "sha256": "f4e809751b855d9565283284bac7c5f669a6c73f4a5983837b0b2b7ba0f0cf57"
 }

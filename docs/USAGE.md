@@ -56,9 +56,9 @@ Each terminal command uses its own non-interactive shell. Stop disconnects but d
 
 ## How do I pair NoticeFix and add the debugging tiles?
 
-On Android 11 or newer, enable Developer options and Wireless debugging, then select Pair device in NoticeFix Overview. In Android Settings, choose Pair device with pairing code. Reply to the NoticeFix notification with the six-digit code and pairing port separated by a space. Use Enter code here with split screen if notifications are unavailable. If automatic connection fails, enter the connection port from the main Wireless debugging screen in NoticeFix.
+On Android 11 or newer, enable Developer options and Wireless debugging, then select Pair device in NoticeFix Overview. In Android Settings, choose Pair device with pairing code. When NoticeFix detects the pairing dialog, expand its notification and reply with the six-digit code. Use Enter code here with split screen if notifications are unavailable. If automatic connection fails, open Connect and enter the connection port from the main Wireless debugging screen. NoticeFix stores the last verified port. Disconnect pauses automatic reconnection until you tap Connect.
 
-Once connected, tap Authorize tiles in Overview. Add Developer options and Wireless debugging from Android Quick Settings edit mode. Android can ask you to approve the Wi-Fi network when enabling Wireless debugging. Turning Developer options off also turns off debugging.
+Add Developer options and Wireless debugging from Android Quick Settings edit mode. The tiles open the corresponding Settings pages. If your phone keeps Wireless debugging inside Developer options, open it from that page.
 
 ## How do I keep the screen on in other apps?
 
