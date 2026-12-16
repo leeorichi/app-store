@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -145,7 +145,7 @@
     {
       "id": "sync-clipboard",
       "name": "Sync Clipboard",
-      "packageName": "com.syncclipboard.app",
+      "packageName": "com.leeorichi.syncclipboard",
       "categoryEn": "E2EE Synchronization",
       "categoryVi": "Đồng bộ mã hoá E2EE",
       "descriptionEn": "Real-time cross-platform clipboard sync with End-to-End Encryption (AES-256-GCM). Works via Android Share Sheet, native macOS Menu Bar app, and web dashboard.",
@@ -168,11 +168,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/version.json",
-      "fallbackVersionCode": 5,
-      "fallbackVersionName": "1.0.4",
+      "fallbackVersionCode": 6,
+      "fallbackVersionName": "1.0.5",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
       "fallbackFileSize": "14.6 MB",
-      "fallbackReleaseDate": "2026-12-12",
+      "fallbackReleaseDate": "2026-12-16",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },

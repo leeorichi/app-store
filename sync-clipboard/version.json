@@ -1,18 +1,18 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
   "macDownloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-macOS-universal.zip",
-  "githubUrl": "https://github.com/leeorichi/sync-clipboard-app",
-  "changelog": "• Preserve clipboard sync, encryption, settings and existing installation identity.\n• Share the required-update policy: Later during the active session; mandatory on the next real opening.\n• Preserve validated requirements privately through offline checks and installer cancellation; allow retry and explicit server revocation.\n• Never lock merely because several launches were offline.",
+  "changelog": "Sync Clipboard for Android has a new package and installs as a separate app. Sign in with the same account and enter your existing passphrase to reconnect to your synced clipboard.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-12",
+  "releaseDate": "2026-12-16",
   "fileSize": "14.6 MB",
   "minSdkVersion": 26,
-  "sha256": "83f1a8fba04c0a7c392cc6a648876673844026c08e45223f10239fbf4a0b4b98",
+  "sha256": "667960484d6d80aa9899711f2332599b18cd88da6aaccfae70b45eb4cc9f4606",
   "macVersionName": "1.0.4",
   "macVersionCode": 5,
   "macChangelog": "• Use separate macOS version metadata so Android-only releases do not cause repeated Mac update prompts.\n• Preserve clipboard sync, encryption, account settings and existing bundle identity.\n• Use GitHub refs/heads/main for update metadata.",
-  "macSha256": "f032ebe963540bf737c779f21e1a620fc1b7c2dc7c560571c058e2aa75f47d2f"
+  "macSha256": "f032ebe963540bf737c779f21e1a620fc1b7c2dc7c560571c058e2aa75f47d2f",
+  "packageName": "com.leeorichi.syncclipboard"
 }
