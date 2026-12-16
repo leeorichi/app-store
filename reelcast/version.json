@@ -1,13 +1,13 @@
 {
-  "versionCode": 64,
-  "versionName": "1.4.0",
+  "versionCode": 65,
+  "versionName": "1.4.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Auto starts at the lowest usable resolution and buffers higher quality before switching.\n• Player Settings can keep playback controls visible.",
+  "changelog": "• Auto improves transitions between video qualities, including when playback starts from cache.\n• Optional playback diagnostics show the current source and estimated switch time.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "7ab1c27fc621261b7c8785d593c1f4a7d6fd082e2470066fc4ee742cd7cba148",
+  "sha256": "7012d36a89f4fd26f265bd3d60902027689a250e49b207eb6f47f6390dc87874",
   "packageName": "com.mytv.reelcast"
 }
