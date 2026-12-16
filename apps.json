@@ -82,11 +82,11 @@
     {
       "id": "tiyo2mp3",
       "name": "TiYo2mp3",
-      "packageName": "com.mytv.tiyo2mp3",
+      "packageName": "com.leeorichi.tiyo2mp3",
       "categoryEn": "YouTube & TikTok to MP3",
       "categoryVi": "Tách MP3 YouTube & TikTok",
-      "descriptionEn": "Extract and save MP3 audio from YouTube videos, Shorts, and TikTok with 1 tap. Includes a vinyl record player with audio visualizer and MediaStore sync.",
-      "descriptionVi": "Tách và lưu file MP3 từ YouTube, Shorts và nhạc TikTok chỉ với 1 chạm. Tích hợp trình phát đĩa than với sóng nhạc và lưu MediaStore chuẩn.",
+      "descriptionEn": "Extract and save MP3 audio from YouTube videos, Shorts, and TikTok with 1 tap. Includes a vinyl record player with audio visualizer and MediaStore sync. Version 1.0.6 installs as a separate app. Your history and settings stay with the earlier installation.",
+      "descriptionVi": "Tách và lưu file MP3 từ YouTube, Shorts và nhạc TikTok chỉ với 1 chạm. Tích hợp trình phát đĩa than với sóng nhạc và lưu MediaStore chuẩn. Phiên bản 1.0.6 được cài thành ứng dụng riêng. Lịch sử và cài đặt vẫn nằm trong bản cài trước.",
       "platforms": [
         "android"
       ],
@@ -105,11 +105,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/version.json",
-      "fallbackVersionCode": 6,
-      "fallbackVersionName": "1.0.5",
+      "fallbackVersionCode": 7,
+      "fallbackVersionName": "1.0.6",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/TiYo2mp3-latest.apk",
       "fallbackFileSize": "9.6 MB",
-      "fallbackReleaseDate": "2026-12-12",
+      "fallbackReleaseDate": "2026-12-16",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
     },

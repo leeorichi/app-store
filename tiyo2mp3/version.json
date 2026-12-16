@@ -1,12 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/TiYo2mp3-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tiyo2mp3/TiYo2mp3-latest.apk",
-  "changelog": "• Store new generated MP3s in Download/leeorichi/TiYo2mp3/build and preserve existing Music library tracks.\n• Share the required-update policy: Later during the active session; mandatory on the next real opening.\n• Preserve validated requirements privately through offline checks and installer cancellation; allow retry and explicit server revocation.\n• Never lock merely because several launches were offline.",
+  "changelog": "Version 1.0.6 installs as a separate app. Your history and settings stay with the earlier installation.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-12",
+  "releaseDate": "2026-12-16",
   "fileSize": "9.6 MB",
   "minSdkVersion": 24,
-  "sha256": "e3e3d0536e7f1c0f4810a9b251bbee96bb26f6922cd282be54d5f12bcaa143b3"
+  "sha256": "6363e316ad9dd2c172b18a5f0af45ed6ab3315c9f1d8ae9312c8971ae78493fa",
+  "packageName": "com.leeorichi.tiyo2mp3"
 }
