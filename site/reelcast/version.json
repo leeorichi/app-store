@@ -1,13 +1,13 @@
 {
-  "versionCode": 68,
-  "versionName": "1.4.4",
+  "versionCode": 69,
+  "versionName": "1.4.5",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Developer Mode adds rotation lock, keep screen on, and extra grid columns.\n• Video Quality shows bitrate on every source. Developer settings stay on the device when exporting config.",
+  "changelog": "The playback overlay gives long video titles more room.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "3ee8d4cd89502c6e64fa8cc0004693534b0cd709fe4f78cbd932dd66f8e62faf",
+  "sha256": "09f13c0b87739c7c4a355721435202161740aaaa0bd2c4323a54c4edb9f939b0",
   "packageName": "com.mytv.reelcast"
 }
