@@ -1,12 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
+  "versionCode": 11,
+  "versionName": "1.1.9",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Pair Wireless debugging in Overview for local ADB on Android 11 or later.\n• Add Developer options and Wireless debugging Quick Settings tiles.\n• Fix Caffeine screen-lock renewal and synchronize its Quick Settings tile.",
+  "changelog": "• Keep Caffeine active while using other apps. Enable Keep screen on in other apps from Tools and approve Display over other apps for NoticeFix.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "21.4 MB",
   "minSdkVersion": 26,
-  "sha256": "b30a967f9b55766607c7a34b9b82eca51381b6550ce7535f0d1400117916c4ad"
+  "sha256": "12806a3d84b2991f0df1949bcdd720e6479d962fe6facb7f655700831c7691ee"
 }

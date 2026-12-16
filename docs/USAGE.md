@@ -59,3 +59,7 @@ Each terminal command uses its own non-interactive shell. Stop disconnects but d
 On Android 11 or newer, enable Developer options and Wireless debugging, then select Pair device in NoticeFix Overview. In Android Settings, choose Pair device with pairing code. Reply to the NoticeFix notification with the six-digit code and pairing port separated by a space. Use Enter code here with split screen if notifications are unavailable. If automatic connection fails, enter the connection port from the main Wireless debugging screen in NoticeFix.
 
 Once connected, tap Authorize tiles in Overview. Add Developer options and Wireless debugging from Android Quick Settings edit mode. Android can ask you to approve the Wi-Fi network when enabling Wireless debugging. Turning Developer options off also turns off debugging.
+
+## How do I keep the screen on in other apps?
+
+In NoticeFix Tools → Caffeine, tap Keep screen on in other apps and allow Display over other apps for NoticeFix. Choose a Caffeine duration as usual. Stop Caffeine from the notification, the tile or Tools when finished.
