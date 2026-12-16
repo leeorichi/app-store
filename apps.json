@@ -80,35 +80,6 @@
       "minOsLabel": "Android 7.0+"
     },
     {
-      "id": "reelcast",
-      "name": "ReelCast (Deprecated)",
-      "packageName": "com.mytv.reelcast",
-      "categoryEn": "Video Streaming & Cast",
-      "categoryVi": "Truyền phát Video & Cast",
-      "descriptionEn": "Final release. Export your settings before moving to the new ReelCast.",
-      "descriptionVi": "Bản cuối cùng. Hãy xuất cấu hình trước khi chuyển sang ReelCast mới.",
-      "platforms": [
-        "android",
-        "tv"
-      ],
-      "platformLabel": "Android & Android TV",
-      "tagsEn": [
-        "Deprecated"
-      ],
-      "tagsVi": [
-        "Ngừng cập nhật"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/icon.svg",
-      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/version.json",
-      "fallbackVersionCode": 71,
-      "fallbackVersionName": "1.4.7",
-      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-      "fallbackFileSize": "5.4 MB",
-      "fallbackReleaseDate": "2026-12-16",
-      "minSdkVersion": 24,
-      "minOsLabel": "Android 7.0+"
-    },
-    {
       "id": "tiyo2mp3",
       "name": "TiYo2mp3",
       "packageName": "com.leeorichi.tiyo2mp3",
