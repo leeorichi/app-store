@@ -150,7 +150,7 @@
     {
       "id": "tvdimmer",
       "name": "TV Dimmer",
-      "packageName": "com.mytv.dimmer",
+      "packageName": "com.leeorichi.tvdimmer",
       "categoryEn": "Anti-Glare Overlay & Live HUD",
       "categoryVi": "Lớp phủ giảm chói & HUD mạng",
       "descriptionEn": "Lightweight fullscreen overlay for Android TV that tames harsh peak whites and vertical panel banding while preserving pure black levels. Features Smart Video/Cast Auto-Hide, persistent player OSD detection, and a customizable Clock & Network Speed HUD.",
@@ -173,11 +173,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tvdimmer/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tvdimmer/version.json",
-      "fallbackVersionCode": 6,
-      "fallbackVersionName": "1.5",
+      "fallbackVersionCode": 7,
+      "fallbackVersionName": "1.0.0",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tvdimmer/TvDimmer-latest.apk",
       "fallbackFileSize": "37 KB",
-      "fallbackReleaseDate": "2026-12-04",
+      "fallbackReleaseDate": "2026-12-16",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+",
       "screenshots": [
