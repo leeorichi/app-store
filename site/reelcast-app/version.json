@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
+  "changelog": "ReelCast moves to a new Android package. Settings export works on TV without a file picker.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-16",
+  "fileSize": "5.4 MB",
+  "minSdkVersion": 24,
+  "sha256": "1d7fa79b42e82a9057339a646a6e0380b4373e628932ef9f6ea04d3239442881",
+  "packageName": "com.leeorichi.reelcast"
+}

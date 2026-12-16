@@ -1,13 +1,13 @@
 {
-  "versionCode": 70,
-  "versionName": "1.4.6",
+  "versionCode": 71,
+  "versionName": "1.4.7",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "Fixed update verification on MiTV and reduced playback load on Android TV.",
+  "changelog": "Final release. Export your settings before moving to the new ReelCast.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "2992f3fb28beb5745c6dc3fe6bf2cc69dfef1f789123edc436131e02e72144ff",
+  "sha256": "5714ffd22cac45eab6f86eca8379e1c16d7e0b25fc57c27183b7fe15f2ec876c",
   "packageName": "com.mytv.reelcast"
 }

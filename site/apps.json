@@ -45,9 +45,9 @@
       "minOsLabel": "Android 9.0+"
     },
     {
-      "id": "reelcast",
+      "id": "reelcast-app",
       "name": "ReelCast",
-      "packageName": "com.mytv.reelcast",
+      "packageName": "com.leeorichi.reelcast",
       "categoryEn": "Video Streaming & Cast",
       "categoryVi": "Truyền phát Video & Cast",
       "descriptionEn": "Cast Facebook Reels and videos to Android TV and Chromecast. Includes an in-app player with configurable startup buffering, fullscreen auto-rotation, Picture-in-Picture, swipe gestures and custom themes.",
@@ -69,10 +69,39 @@
         "Cử chỉ 3 vùng",
         "OTA Updates"
       ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/version.json",
+      "fallbackVersionCode": 1,
+      "fallbackVersionName": "1.0.0",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
+      "fallbackFileSize": "5.4 MB",
+      "fallbackReleaseDate": "2026-12-16",
+      "minSdkVersion": 24,
+      "minOsLabel": "Android 7.0+"
+    },
+    {
+      "id": "reelcast",
+      "name": "ReelCast (Deprecated)",
+      "packageName": "com.mytv.reelcast",
+      "categoryEn": "Video Streaming & Cast",
+      "categoryVi": "Truyền phát Video & Cast",
+      "descriptionEn": "Final release. Export your settings before moving to the new ReelCast.",
+      "descriptionVi": "Bản cuối cùng. Hãy xuất cấu hình trước khi chuyển sang ReelCast mới.",
+      "platforms": [
+        "android",
+        "tv"
+      ],
+      "platformLabel": "Android & Android TV",
+      "tagsEn": [
+        "Deprecated"
+      ],
+      "tagsVi": [
+        "Ngừng cập nhật"
+      ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/version.json",
-      "fallbackVersionCode": 70,
-      "fallbackVersionName": "1.4.6",
+      "fallbackVersionCode": 71,
+      "fallbackVersionName": "1.4.7",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
       "fallbackFileSize": "5.4 MB",
       "fallbackReleaseDate": "2026-12-16",
