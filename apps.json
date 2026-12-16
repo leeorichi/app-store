@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -451,6 +451,40 @@
       "fallbackReleaseDate": "2026-12-15",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
+    },
+    {
+      "id": "duagem",
+      "name": "DuaGem",
+      "packageName": "com.leeorichi.duagem",
+      "categoryEn": "Kids Education",
+      "categoryVi": "Giáo dục cho bé",
+      "descriptionEn": "A cute Vietnamese color-learning game for toddlers featuring 10 basic colors with offline Vietnamese voice, Explore & Quiz modes, and a warm greeting for Bé Dứa.",
+      "descriptionVi": "Trò chơi nhận diện 10 màu sắc cơ bản cho bé với giọng đọc tiếng Việt rõ ràng offline, chế độ Khám phá & Tìm màu cùng lời chào ấm áp cho Bé Dứa.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "Color Learning",
+        "Vietnamese Voice",
+        "Kids Game",
+        "OTA Updates"
+      ],
+      "tagsVi": [
+        "Học màu sắc",
+        "Giọng đọc tiếng Việt",
+        "Game cho bé",
+        "Cập nhật OTA"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/version.json",
+      "fallbackVersionCode": 1,
+      "fallbackVersionName": "1.0.0",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
+      "fallbackFileSize": "10.6 MB",
+      "fallbackReleaseDate": "2026-12-17",
+      "minSdkVersion": 24,
+      "minOsLabel": "Android 7.0+"
     }
   ]
 }

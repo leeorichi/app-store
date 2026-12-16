@@ -1,0 +1,13 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
+  "changelog": "Initial release of DuaGem: Vietnamese color-learning game for toddlers with cute graphics, Explore & Quiz modes, and warm greeting.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-17",
+  "fileSize": "10.6 MB",
+  "minSdkVersion": 24,
+  "sha256": "dab81e7d81876857c096c505423212fc78b61040428bf5663e294873d430e261",
+  "packageName": "com.leeorichi.duagem"
+}
