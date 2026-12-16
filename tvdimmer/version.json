@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.0",
+  "versionCode": 8,
+  "versionName": "1.0.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tvdimmer/TvDimmer-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/tvdimmer/TvDimmer-latest.apk",
-  "changelog": "TV Dimmer 1.0.0 installs as a separate app from 1.5. Set up permissions and preferences again. Turn off the dimmer in the previous app before enabling the new one.",
+  "changelog": "The overlay button opens the system permission list. The accessibility button opens TV Settings. Permissions refresh when you return. Both app footers show only the version.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "37 KB",
   "minSdkVersion": 26,
-  "sha256": "a82a3b9c1736240cca216203865f6454145dd74ba7f42899c11b1a0deb349c2e",
+  "sha256": "62aecbe4ff82a5974d8a350fe384b68cd54026b29cc7454912e3fbbcb0064e72",
   "packageName": "com.leeorichi.tvdimmer"
 }
