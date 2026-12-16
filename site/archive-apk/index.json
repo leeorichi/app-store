@@ -1,5 +1,22 @@
 [
   {
+    "name": "Facebook-520-E1.apk",
+    "path": "archive-apk/Facebook-520-E1.apk",
+    "type": "file",
+    "size": 154726977,
+    "download_url": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/archive-apk/Facebook-520-E1.apk",
+    "packageName": "com.facebook.katana",
+    "versionCode": 463024397,
+    "versionName": "520.0.0.44.99",
+    "minSdkVersion": 30,
+    "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/archive-apk/icons/com.facebook.katana.png",
+    "sha256": "17551da7d086ec28545d2fc132b74d9496422b03ca668a25f7f69c46d28e0c02",
+    "appName": "Facebook 520 E1",
+    "actualVersionName": "520.0.0.44.99",
+    "description": "Custom-signed Facebook 520 test APK. Installed on Realme. This build is for evaluating the existing messaging notification behavior.",
+    "patched": true
+  },
+  {
     "name": "Messenger-579-N14.apk",
     "path": "archive-apk/Messenger-579-N14.apk",
     "type": "file",

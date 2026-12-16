@@ -4,5 +4,11 @@
     "actualVersionName": "579.0.0.61.91",
     "description": "N14 test: custom message notifications can show a locally resolved sender name and alert while another chat is open. Device checks confirmed the correct sender, banner and sound for chat A/B incoming messages. Retains N13 event-triggered recovery and a separate silent Active service status. Missing or ambiguous names use a generic new-message title. Custom-signed APK; overnight reliability is not yet verified.",
     "patched": true
+  },
+  "Facebook-520-E1.apk": {
+    "appName": "Facebook 520 E1",
+    "actualVersionName": "520.0.0.44.99",
+    "description": "Custom-signed Facebook 520 test APK. Installed on Realme. This build is for evaluating the existing messaging notification behavior.",
+    "patched": true
   }
 }
