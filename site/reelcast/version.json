@@ -1,13 +1,13 @@
 {
-  "versionCode": 61,
-  "versionName": "1.3.19",
+  "versionCode": 62,
+  "versionName": "1.3.20",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast/ReelCast-latest.apk",
-  "changelog": "• Auto Quality can raise the resolution on a fast connection and shows the active stream.\n• On TV, the black-screen control sits beside Speed. Press the D-pad to reveal the current picture.\n• Video details prepare expired source links. Clear All is available in All, Newer, Older and Watched.",
+  "changelog": "• Auto buffers the higher-quality source before switching during playback.\n• Playing in ReelCast and Now Playing on TV use the same width on Home.",
   "forceUpdate": false,
   "releaseDate": "2026-12-16",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "6bcb1b19b75b8e0fad29486159fc1099974446e967812588aaef3dc8cecef84a",
+  "sha256": "4be8bd209c1a9e450ecd0718f711778bfcc876dfd2fd273d3d9c359d82e629a7",
   "packageName": "com.mytv.reelcast"
 }
