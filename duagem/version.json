@@ -1,13 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.2.0",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Dưa Gém now opens in landscape fullscreen. Explore colors, find animals, and play offline with Vietnamese voices and separate music controls.",
+  "changelog": "Khám phá Đảo Bé Dứa, học số từ 1 đến 10, tìm số và đếm quả dứa. Thử các lượt đố 10 câu, xem pháo hoa và chọn nhạc nền yêu thích.",
   "forceUpdate": false,
   "releaseDate": "2026-12-17",
-  "fileSize": "1.4 MB",
+  "fileSize": "9.8 MB",
   "minSdkVersion": 24,
-  "sha256": "707877c5305b09339f842e604e64e04e81ae57bdc2540fec9daba859a76b6668",
+  "sha256": "8dd763e460d7875240df9d7dbd2f0d5101a8a59df8d828dfe489adaca1c0263b",
   "packageName": "com.leeorichi.duagem"
 }

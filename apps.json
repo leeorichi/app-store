@@ -458,8 +458,8 @@
       "packageName": "com.leeorichi.duagem",
       "categoryEn": "Kids Education",
       "categoryVi": "Giáo dục cho bé",
-      "descriptionEn": "A Vietnamese learning game for kids with color and animal quizzes, offline voices, and music.",
-      "descriptionVi": "Trò chơi tiếng Việt cho bé, có Khám phá màu, Tìm màu và Tìm con vật, hỗ trợ chơi offline và nhạc nền.",
+      "descriptionEn": "Explore a playful island, learn colors and numbers, meet animals, and play short Vietnamese quizzes offline.",
+      "descriptionVi": "Khám phá Đảo Bé Dứa, học màu và số, làm quen với các bạn thú và chơi các trò đố tiếng Việt ngay cả khi offline.",
       "platforms": [
         "android"
       ],
@@ -478,10 +478,10 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/version.json",
-      "fallbackVersionCode": 2,
-      "fallbackVersionName": "1.1.0",
+      "fallbackVersionCode": 3,
+      "fallbackVersionName": "1.2.0",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-      "fallbackFileSize": "1.4 MB",
+      "fallbackFileSize": "9.8 MB",
       "fallbackReleaseDate": "2026-12-17",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
