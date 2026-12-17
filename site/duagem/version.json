@@ -1,13 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.2.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Khám phá Đảo Bé Dứa, học số từ 1 đến 10, tìm số và đếm quả dứa. Thử các lượt đố 10 câu, xem pháo hoa và chọn nhạc nền yêu thích.",
+  "changelog": "Sửa giọng đọc số bảy. Học số từ 1 đến 10, tìm số, đếm quả dứa và chọn nhạc nền Jingle Bells hoặc Baby Shark.",
   "forceUpdate": false,
   "releaseDate": "2026-12-17",
   "fileSize": "9.8 MB",
   "minSdkVersion": 24,
-  "sha256": "8dd763e460d7875240df9d7dbd2f0d5101a8a59df8d828dfe489adaca1c0263b",
+  "sha256": "974b9f8901ad90174e11d4fe3489fef4a26ce268f5e95a07bb7bbc36d89fb0cf",
   "packageName": "com.leeorichi.duagem"
 }
