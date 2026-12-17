@@ -1,13 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Single-pass Facebook CDN extraction with faster Auto quality handoff.\n• In-window TV Quality panel with faster opening and smoother D-pad Done navigation.",
+  "changelog": "• Fixed D-pad focus when opening and using Video Quality on Android TV.\n• Auto can start at a higher resolution when the connection supports it.\n• The video debug overlay shows the starting source.",
   "forceUpdate": false,
   "releaseDate": "2026-12-17",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "3152003461c350ff29249721092265a1cbf606684b05c4ef168bbd3523578bc4",
+  "sha256": "84699ad317bc54922f8bd9b07654b0a1f1014c867d8a460326a803e44dd9f299",
   "packageName": "com.leeorichi.reelcast"
 }
