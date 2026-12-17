@@ -1,13 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Fixed D-pad focus when opening and using Video Quality on Android TV.\n• Auto can start at a higher resolution when the connection supports it.\n• The video debug overlay shows the starting source.",
+  "changelog": "• Fixed D-pad focus inside Video Quality on Android TV.\n• Switching sources keeps the playback controls and startup cover hidden.",
   "forceUpdate": false,
   "releaseDate": "2026-12-17",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "84699ad317bc54922f8bd9b07654b0a1f1014c867d8a460326a803e44dd9f299",
+  "sha256": "7f2207a139faa5bd0f872df65b6c0c90e912fc44dc5978e9ee2fb8b6ae0415ac",
   "packageName": "com.leeorichi.reelcast"
 }
