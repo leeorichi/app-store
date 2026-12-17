@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
+  "versionCode": 8,
+  "versionName": "1.4.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Chơi Pikachu 2003 từ GamePikachu.vn toàn màn hình trong Pukachi trên đảo Mẹ Pèo. Thêm tùy chọn hiển thị đảo, điều chỉnh cỡ chữ, chọn font và chỉnh âm lượng trò chơi.",
+  "changelog": "Pukachi chuyển sang bàn nối cặp offline toàn màn hình với đủ 36 hình và 72 ô trong mỗi ván.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
-  "fileSize": "23.3 MB",
+  "fileSize": "23.5 MB",
   "minSdkVersion": 24,
-  "sha256": "3725abeec4b1504efcaae5be624726188334c3a4ff8d652f303bc1d8ac35fabc",
+  "sha256": "3eb39c975eba3d7087dff53ff337b45c5eb8567d0e1c2157114797c4c049d08d",
   "packageName": "com.leeorichi.duagem"
 }
