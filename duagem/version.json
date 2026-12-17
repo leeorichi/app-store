@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
+  "versionCode": 7,
+  "versionName": "1.4.0",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Khám phá ba đảo, làm quen với thú dưới nước và trái cây, chơi Giải cứu bạn biển và Vèo! Chém quả. Thêm đếm xuôi, đếm ngược và các bài đố 7 câu.",
+  "changelog": "Chơi Pikachu 2003 từ GamePikachu.vn toàn màn hình trong Pukachi trên đảo Mẹ Pèo. Thêm tùy chọn hiển thị đảo, điều chỉnh cỡ chữ, chọn font và chỉnh âm lượng trò chơi.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
-  "fileSize": "23.1 MB",
+  "fileSize": "23.3 MB",
   "minSdkVersion": 24,
-  "sha256": "84f7e3c338c0cce4147ea7901fee5b7d6d8e84aeb42166d61c6ec67b5278d44b",
+  "sha256": "3725abeec4b1504efcaae5be624726188334c3a4ff8d652f303bc1d8ac35fabc",
   "packageName": "com.leeorichi.duagem"
 }
