@@ -6,8 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "site"
-SKIP = {".git", ".github", "site", "scripts", "node_modules", "build", "__pycache__"}
-EXTENSIONS = {".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".ico", ".woff", ".woff2", ".ttf", ".wasm", ".webmanifest", ".txt"}
+SKIP = {".git", ".github", ".wrangler", "site", "scripts", "node_modules", "build", "__pycache__"}
+EXTENSIONS = {".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".ico", ".woff", ".woff2", ".ttf", ".wasm", ".webmanifest", ".txt", ".mp3", ".ogg"}
 SPECIAL = {"CNAME", "_headers", "_redirects", ".nojekyll"}
 MAX_FILE = 24 * 1024 * 1024
 

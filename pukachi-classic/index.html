@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <title>Pukachi Classic — Leeorichi</title>
+    <link rel="canonical" href="https://leeorichi.cv/pukachi-classic/">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Pukachi Classic — game nối Pikachu miễn phí, chạy trực tiếp trên trình duyệt.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; frame-ancestors 'none';">
+    <link type="text/css" rel="Stylesheet" href="css/style.css">
+
+
+</head>
+
+<body>
+
+<main id="maintable" class="game-shell">
+  <header class="game-hud" aria-label="Trạng thái trò chơi">
+    <div class="hud-left">
+      <div class="hud-lives" aria-label="Lượt đổi còn lại">
+        <span class="life-icon" aria-hidden="true">✣</span>
+        <span id="blood">10</span>
+        <span id="blood01" class="visually-hidden">Lượt đổi</span>
+      </div>
+    </div>
+    <nav class="hud-actions" aria-label="Điều khiển">
+      <button type="button" id="change_block" class="icon-button" aria-label="Đổi vị trí ngẫu nhiên" title="Đổi vị trí ngẫu nhiên">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l10 10h3M17 14l3 3-3 3M4 17h3l3-3M14 10l3-3h3M17 4l3 3-3 3"/></svg>
+      </button>
+      <button type="button" id="change_sound" class="icon-button soundOn" aria-label="Tắt âm thanh" title="Tắt âm thanh">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z"/><path class="sound-waves" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="sound-muted" d="m17 9 5 6m0-6-5 6"/></svg>
+      </button>
+      <button type="button" id="gReplay" class="icon-button" aria-label="Chơi lại" title="Chơi lại">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0 1 4M20 4v7h-7"/></svg>
+      </button>
+    </nav>
+    <div class="timer-track" role="progressbar" aria-label="Thời gian còn lại" aria-valuemin="0" aria-valuemax="469">
+      <div id="timebar"></div>
+    </div>
+    <div class="hud-right">
+      <div class="hud-score" aria-label="Điểm">
+        <span id="score">0</span>
+        <span id="score01" class="visually-hidden">Điểm</span>
+      </div>
+    </div>
+  </header>
+  <div class="level-status" aria-hidden="true"><span id="level0l">Bàn</span> <span id="level">1</span></div>
+  <section class="board-viewport" aria-label="Bàn chơi">
+    <div id="board" class="playing"></div>
+  </section>
+</main>
+
+<script src="js/game.min.js" integrity="sha384-srTY2XBm+zCLeIrZO62jYW1jFlnkm3LjsCkdqc9rZk29BalPZsRiWGcpF3XBL/oz" defer></script>
+<audio id="audiosound2"><source src="sound/sound2.mp3"></audio>
+<audio id="audiosound1"><source src="sound/sound1.mp3"></audio>
+<audio id="audiosound4"><source src="sound/sound4.mp3"></audio>
+
+</body></html>
