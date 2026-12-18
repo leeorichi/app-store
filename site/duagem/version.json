@@ -1,13 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.3",
+  "versionCode": 11,
+  "versionName": "1.4.4",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Hộp cập nhật có giao diện đồng bộ với trò chơi, với nút Cập nhật và Để sau rõ ràng.",
+  "changelog": "Chém quả phủ toàn màn hình, với thanh điều khiển nằm trên sân chơi. Chém trúng bom có hiệu ứng nổ và tiếng đùng, trước màn hình GameOver! Thua ù.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
   "fileSize": "16.0 MB",
   "minSdkVersion": 24,
-  "sha256": "227dc2091f0928118994fc3d21dbbd4651f97cdc1c306580d2af74ba6ff01d31",
+  "sha256": "a7796d56e189426a16c8acbaa6c37be6cb0afeba47309e47cec4e028a13e66aa",
   "packageName": "com.leeorichi.duagem"
 }
