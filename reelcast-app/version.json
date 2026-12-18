@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
+  "versionCode": 7,
+  "versionName": "1.0.6",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Fixed D-pad and Play/Pause exits from the TV player when Video Debug is enabled.\n• TV update prompts now focus Update Now.\n• Added a Developer Mode option to hide the picture during Auto source switches.\n• Keep the estimated finish time when enabling the battery percentage overlay.",
+  "changelog": "• Current clock, estimated finish time, and battery percentage can now all be shown together.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "7bc2ba3855ac4585edb82a5b7a85cceb93164020f298674e58181a8094b75bb9",
+  "sha256": "9ccfd8c342d52caccd97a70c6fe340b3bf4d0e929aad53b584b30030a630bc1f",
   "packageName": "com.leeorichi.reelcast"
 }
