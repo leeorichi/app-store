@@ -1,13 +1,13 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Fixed D-pad focus inside Video Quality on Android TV.\n• Switching sources keeps the playback controls and startup cover hidden.",
+  "changelog": "• Fixed D-pad and Play/Pause exits from the TV player when Video Debug is enabled.\n• TV update prompts now focus Update Now.\n• Added a Developer Mode option to hide the picture during Auto source switches.\n• Keep the estimated finish time when enabling the battery percentage overlay.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-17",
+  "releaseDate": "2026-12-18",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "7f2207a139faa5bd0f872df65b6c0c90e912fc44dc5978e9ee2fb8b6ae0415ac",
+  "sha256": "7bc2ba3855ac4585edb82a5b7a85cceb93164020f298674e58181a8094b75bb9",
   "packageName": "com.leeorichi.reelcast"
 }
