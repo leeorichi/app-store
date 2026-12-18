@@ -458,8 +458,8 @@
       "packageName": "com.leeorichi.duagem",
       "categoryEn": "Kids Education",
       "categoryVi": "Giáo dục cho bé",
-      "descriptionEn": "Explore three islands, learn colors and numbers offline, and play Pukachi on Mom’s Island with an offline 72-tile matching board.",
-      "descriptionVi": "Khám phá ba đảo, học màu và số khi offline, và chơi Pukachi trên đảo Mẹ Pèo với bàn nối 36 cặp hình offline.",
+      "descriptionEn": "Explore three islands, learn colors and numbers, and play the 16×9 Pukachi matching game offline. Learning media downloads on first launch.",
+      "descriptionVi": "Khám phá ba đảo, học màu và số, và chơi Pukachi offline trên bàn nối cặp 16×9. Ảnh và âm thanh học tập tải ở lần mở đầu.",
       "platforms": [
         "android"
       ],
@@ -478,10 +478,10 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/version.json",
-      "fallbackVersionCode": 8,
-      "fallbackVersionName": "1.4.1",
+      "fallbackVersionCode": 9,
+      "fallbackVersionName": "1.4.2",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-      "fallbackFileSize": "23.5 MB",
+      "fallbackFileSize": "16.0 MB",
       "fallbackReleaseDate": "2026-12-18",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
