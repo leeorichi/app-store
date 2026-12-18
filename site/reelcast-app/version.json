@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
+  "versionCode": 9,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Battery icon and percentage now appear below the estimated finish time when both are enabled.",
+  "changelog": "• Estimated time and battery icons are now aligned vertically.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "ec1cd48083dac76915d5399836bfeaf952f80af2a38bdea9381d8e03b3cc7bea",
+  "sha256": "20a66e0a62be955cd6660d17ba875742ffe0af3ebbf054c34f1c8253311736d8",
   "packageName": "com.leeorichi.reelcast"
 }
