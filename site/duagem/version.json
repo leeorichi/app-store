@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4.2",
+  "versionCode": 10,
+  "versionName": "1.4.3",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Chém quả có trái cây và bom lớn gấp đôi. Pukachi có hộp chơi lại trong game và tiếp tục ván đang chơi. Ảnh và âm thanh học tập tải ở lần mở đầu, sau đó dùng lại để chơi offline.",
+  "changelog": "Hộp cập nhật có giao diện đồng bộ với trò chơi, với nút Cập nhật và Để sau rõ ràng.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
   "fileSize": "16.0 MB",
   "minSdkVersion": 24,
-  "sha256": "c9bef1380ddf859c918cc0be84107b87633bf379c48f96079e7a902c8f6d8043",
+  "sha256": "227dc2091f0928118994fc3d21dbbd4651f97cdc1c306580d2af74ba6ff01d31",
   "packageName": "com.leeorichi.duagem"
 }
