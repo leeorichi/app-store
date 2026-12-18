@@ -1,13 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.10",
+  "versionCode": 12,
+  "versionName": "1.1.0",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Fix estimate and battery icon alignment when positioning the overlay.\n• Restore the square video-loading and buffering indicators.",
+  "changelog": "• Improve the Home Cast icon contrast in light themes.\n• Show the full estimated end time and battery percentage.\n• Back from the library keeps background playback running without reopening the player.",
   "forceUpdate": false,
   "releaseDate": "2026-12-18",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "94a960c336b1d4787ce7b5af649350307c7178a975d63af3de49db5b527cf14c",
+  "sha256": "411a557edec2d5a7fa428da9c5d778f64b4451d48b9a29b0e0d1f0a23f6dc304",
   "packageName": "com.leeorichi.reelcast"
 }
