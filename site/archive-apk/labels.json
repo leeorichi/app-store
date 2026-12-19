@@ -22,5 +22,11 @@
     "actualVersionName": "579.0.0.61.91",
     "description": "Messenger 579 with the local calling upgrade check removed, updated reported version and a Facebook permission-conflict fix. The notification watcher is disabled. Custom-signed APK.",
     "patched": true
+  },
+  "Messenger-579.0.0.61.91-original-arm64.apk": {
+    "appName": "Messenger 579 Original (ARM64)",
+    "actualVersionName": "579.0.0.61.91",
+    "description": "Original Messenger 579.0.0.61.91 ARM64 APK supported by AKPatcher. Select this APK as the source in AKPatcher.",
+    "patched": false
   }
 }
