@@ -1,13 +1,13 @@
 {
-  "versionCode": 25,
-  "versionName": "1.6.2",
+  "versionCode": 26,
+  "versionName": "1.6.3",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Bổ sung âm thanh đánh cờ/thắng thua, hiệu ứng nảy quân, pháo hoa chiến thắng và tùy chọn chọn người chơi hoặc máy đi trước trong Cờ Caro VN.",
+  "changelog": "Bổ sung 8 theme lễ hội và nhạc nền theo mùa cấu hình từ xa (Giáng Sinh, Tết Dương 31/12, Tết Âm sau 02/01, Thiếu nhi 1/6, Gia đình VN 28/6, Quốc Khánh 2/9, Trung Thu và Halloween dễ thương).",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
   "fileSize": "1.6 MB",
   "minSdkVersion": 24,
-  "sha256": "e199fab0cb473cb1b932cd479a929748bf4ac8f69a39d1d883738763135127f3",
+  "sha256": "4f270bd27f0d44414ae839062cd250be27b47f6b04c30b403dea79549a93c37c",
   "packageName": "com.leeorichi.duagem"
 }
