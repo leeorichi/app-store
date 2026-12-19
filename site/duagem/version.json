@@ -1,13 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.4",
+  "versionCode": 12,
+  "versionName": "1.4.5",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Chém quả phủ toàn màn hình, với thanh điều khiển nằm trên sân chơi. Chém trúng bom có hiệu ứng nổ và tiếng đùng, trước màn hình GameOver! Thua ù.",
+  "changelog": "Chữ số lớn hơn trong Học đếm số, Tìm số và Đếm cùng Dứa. Mỗi ván Đếm cùng Dứa có bảy loại quả khác nhau, mỗi câu một loại.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-18",
+  "releaseDate": "2026-12-19",
   "fileSize": "16.0 MB",
   "minSdkVersion": 24,
-  "sha256": "a7796d56e189426a16c8acbaa6c37be6cb0afeba47309e47cec4e028a13e66aa",
+  "sha256": "cf9a4c721447038346c8e0fdae074dc93fb19984cd878dc3c7546ed5728eff8b",
   "packageName": "com.leeorichi.duagem"
 }

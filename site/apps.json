@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -478,11 +478,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/version.json",
-      "fallbackVersionCode": 11,
-      "fallbackVersionName": "1.4.4",
+      "fallbackVersionCode": 12,
+      "fallbackVersionName": "1.4.5",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
       "fallbackFileSize": "16.0 MB",
-      "fallbackReleaseDate": "2026-12-18",
+      "fallbackReleaseDate": "2026-12-19",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
     }
