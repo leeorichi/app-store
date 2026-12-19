@@ -1,13 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "1.5.8",
+  "versionCode": 22,
+  "versionName": "1.5.9",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Thêm ảnh nền khi tải lần đầu, màn chúc mừng cho hai trò tìm cặp và hiệu ứng chọn game nhẹ hơn.",
+  "changelog": "Tên đảo hiển thị gọn hơn. Game vừa chơi có dấu hiệu nhận biết rõ khi về đảo và icon phóng nhẹ khi bấm mở game.",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
   "fileSize": "1.6 MB",
   "minSdkVersion": 24,
-  "sha256": "ed79a7af0b12148995065fffb3088770c8c6c79e80236bf9acea3f46d1e776f0",
+  "sha256": "133324a06db210c80ab5ad30cb0d79e26586699c9a214367ebfd64a92b9b3f3e",
   "packageName": "com.leeorichi.duagem"
 }
