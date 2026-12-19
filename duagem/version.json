@@ -1,13 +1,13 @@
 {
-  "versionCode": 17,
-  "versionName": "1.5.4",
+  "versionCode": 18,
+  "versionName": "1.5.5",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Lời khen nói rõ đáp án và phát cùng hiệu ứng báo đúng. Đếm thú dùng cùng giọng tiếng Việt với các trò khác. Cập nhật bộ cài đặt mặc định.",
+  "changelog": "Lời khen có nhấn nhá, đọc rõ đáp án và kết bằng rồi nè, cùng tiếng báo đúng nhẹ bên dưới. Rung nhẹ khi chọn sai có thể chỉnh thời lượng trong admin.",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
-  "fileSize": "17.6 MB",
+  "fileSize": "18.6 MB",
   "minSdkVersion": 24,
-  "sha256": "c2a3848c0dd6e79c07d9ab4a124edb250ac93d0a6400c672b0a768f9d420504b",
+  "sha256": "589503ed29b3d3a01bc757b8159c6f35343725732ed561a4e4b0552fcd2e1628",
   "packageName": "com.leeorichi.duagem"
 }
