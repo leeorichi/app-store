@@ -478,10 +478,10 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/version.json",
-      "fallbackVersionCode": 13,
-      "fallbackVersionName": "1.5.0",
+      "fallbackVersionCode": 14,
+      "fallbackVersionName": "1.5.1",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-      "fallbackFileSize": "16.0 MB",
+      "fallbackFileSize": "17.4 MB",
       "fallbackReleaseDate": "2026-12-19",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"

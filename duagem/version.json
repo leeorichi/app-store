@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "1.5.0",
+  "versionCode": 14,
+  "versionName": "1.5.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Đồng bộ độ khó và giao diện của 14 trò chơi. Ván đang chơi giữ nguyên cài đặt. Có thể dùng lại cấu hình đã lưu khi mất mạng.",
+  "changelog": "Chém quả dùng bộ ảnh đã xuất bản và ném quả ở các độ cao khác nhau. Điểm và số lần bỏ lỡ nằm cạnh nút âm thanh. Đếm cùng Dứa đọc tên từng loại quả. Thẻ chơi hỗ trợ tùy chỉnh nền, màu chữ và kích thước.",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
-  "fileSize": "16.0 MB",
+  "fileSize": "17.4 MB",
   "minSdkVersion": 24,
-  "sha256": "a9c8a06f217ccaf3574269059a64f9b94bb9e2198e5224b751f7189c632d85fd",
+  "sha256": "4b3f83fbba29ba5868701dd44f87392a93a827ee2cbf27c5dec660f5885fb7a3",
   "packageName": "com.leeorichi.duagem"
 }
