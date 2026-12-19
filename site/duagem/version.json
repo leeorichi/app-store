@@ -1,13 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "1.5.2",
+  "versionCode": 16,
+  "versionName": "1.5.3",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Hiển thị tiến trình khi phát hiện tài nguyên mới trong lúc mở app. Nếu bé đang chơi, ảnh và âm thanh mới sẽ được áp dụng khi về màn hình chính.",
+  "changelog": "Thêm Đếm thú với 1 đến 5 con cần đếm. Đếm cùng Dứa dùng bộ ảnh quả đã chọn. Các trò có phản hồi màu khi chọn sai, tùy chọn rung nhẹ và lời khen khi trả lời đúng.",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
-  "fileSize": "17.4 MB",
+  "fileSize": "17.6 MB",
   "minSdkVersion": 24,
-  "sha256": "b263ca808eba96d5c96593dee7730fde2200db3df6c89bccdb8c51d9ac9878d0",
+  "sha256": "41b26a2ffe8223e1355117e3f1e324ca0217577fb2b5534490d15096b1a9a22d",
   "packageName": "com.leeorichi.duagem"
 }
