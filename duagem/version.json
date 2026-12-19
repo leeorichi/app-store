@@ -1,13 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "1.6.3",
+  "versionCode": 27,
+  "versionName": "1.6.4",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Bổ sung 8 theme lễ hội và nhạc nền theo mùa cấu hình từ xa (Giáng Sinh, Tết Dương 31/12, Tết Âm sau 02/01, Thiếu nhi 1/6, Gia đình VN 28/6, Quốc Khánh 2/9, Trung Thu và Halloween dễ thương).",
+  "changelog": "Bổ sung đủ 8 hình nền lễ hội, bảng màu đảo hòa hợp theo mùa, nhạc nền theo lễ hội (Happy New Year, Ngày Tết Quê Em, Tùng Dinh Dinh Rước Đèn Ông Sao), cờ Việt Nam dịp 2/9 và tùy chỉnh độ to tối đa hiệu ứng rơi.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-19",
-  "fileSize": "1.6 MB",
+  "releaseDate": "2026-12-20",
+  "fileSize": "11.0 MB",
   "minSdkVersion": 24,
-  "sha256": "4f270bd27f0d44414ae839062cd250be27b47f6b04c30b403dea79549a93c37c",
+  "sha256": "10bf4bae4835aef6919d8b0ee286f662f6256bef2a852307e541327af54b5027",
   "packageName": "com.leeorichi.duagem"
 }
