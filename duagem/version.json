@@ -1,13 +1,13 @@
 {
-  "versionCode": 18,
-  "versionName": "1.5.5",
+  "versionCode": 19,
+  "versionName": "1.5.6",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Lời khen có nhấn nhá, đọc rõ đáp án và kết bằng rồi nè, cùng tiếng báo đúng nhẹ bên dưới. Rung nhẹ khi chọn sai có thể chỉnh thời lượng trong admin.",
+  "changelog": "Thêm Tìm cặp bạn thú và Tìm cặp bạn quả. Cập nhật logo Pukachi, sửa lời khen của Đếm thú và phát tiếng thắng ở câu cuối.",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
-  "fileSize": "18.6 MB",
+  "fileSize": "18.9 MB",
   "minSdkVersion": 24,
-  "sha256": "589503ed29b3d3a01bc757b8159c6f35343725732ed561a4e4b0552fcd2e1628",
+  "sha256": "06eb6b9e0088b20ae18ea78cfdcd8bd7e4c5abde5c701c39936349672ff0f226",
   "packageName": "com.leeorichi.duagem"
 }
