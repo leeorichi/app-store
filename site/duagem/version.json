@@ -1,13 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.5",
+  "versionCode": 13,
+  "versionName": "1.5.0",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Chữ số lớn hơn trong Học đếm số, Tìm số và Đếm cùng Dứa. Mỗi ván Đếm cùng Dứa có bảy loại quả khác nhau, mỗi câu một loại.",
+  "changelog": "Đồng bộ độ khó và giao diện của 14 trò chơi. Ván đang chơi giữ nguyên cài đặt. Có thể dùng lại cấu hình đã lưu khi mất mạng.",
   "forceUpdate": false,
   "releaseDate": "2026-12-19",
   "fileSize": "16.0 MB",
   "minSdkVersion": 24,
-  "sha256": "cf9a4c721447038346c8e0fdae074dc93fb19984cd878dc3c7546ed5728eff8b",
+  "sha256": "a9c8a06f217ccaf3574269059a64f9b94bb9e2198e5224b751f7189c632d85fd",
   "packageName": "com.leeorichi.duagem"
 }
