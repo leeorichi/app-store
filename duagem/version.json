@@ -1,13 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "1.6.5",
+  "versionCode": 29,
+  "versionName": "1.6.6",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Ra mắt game Tô Màu Kỳ Diệu trên Đảo Mẹ Pèo: tô màu tự do toàn màn hình, hỗ trợ 58 tranh vector, 5 tranh nét gốc Flood-Fill, tải thêm tranh SVG từ Admin/R2, lưu tranh về máy và chia sẻ.",
+  "changelog": "Tối ưu dung lượng APK còn 5.5 MB (nén nhạc lễ hội sang M4A nhẹ và dùng tranh tô màu SVG đồng bộ từ Admin/R2).",
   "forceUpdate": false,
   "releaseDate": "2026-12-20",
-  "fileSize": "12.2 MB",
+  "fileSize": "5.5 MB",
   "minSdkVersion": 24,
-  "sha256": "4b98ebd6466ccd8a2a057979590ca9c90096834cea9378c726ae4b9fcb163c17",
+  "sha256": "eb2f1b27a872d0960b179f14e0739afdbd368ca69468c1f6c7237cdb34313fe4",
   "packageName": "com.leeorichi.duagem"
 }
