@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.0",
+  "versionCode": 9,
+  "versionName": "1.1.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
   "macDownloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-macOS-universal.zip",
@@ -9,10 +9,10 @@
   "releaseDate": "2026-12-20",
   "fileSize": "14.8 MB",
   "minSdkVersion": 26,
-  "sha256": "2cdad5518f29b6bd4015f3aa70cbabbddb5c3504bd8674c89d3a255d75157761",
+  "sha256": "3ca3ce04f4f109afb2937663419d370b05472d2b3d4bd8c4cdba4c20383a8815",
   "macVersionName": "1.1.0",
   "macVersionCode": 6,
   "macChangelog": "• Added R2 image clipboard sync (file picker, macOS image pasteboard, and drag & drop).\n• Added short notes for clipboard items and direct tap-to-open for links.\n• Added Todo and Notes tabs with Markdown editor, 1-1 project tags, and drag-to-reorder.\n• Added Light, Dark, AMD Light, and AMD Dark themes.",
-  "macSha256": "fd4d34f8532101dfc81339f34c1bd1cc74591c3fde215dd415940cc8d7009a5a",
+  "macSha256": "41e2b5f05659303ac6a66764e87f6dfca8d94a7047c2cc3708d85c1f48693f89",
   "packageName": "com.leeorichi.syncclipboard"
 }
