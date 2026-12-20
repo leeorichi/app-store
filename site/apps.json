@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -139,11 +139,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/version.json",
-      "fallbackVersionCode": 6,
-      "fallbackVersionName": "1.0.5",
+      "fallbackVersionCode": 7,
+      "fallbackVersionName": "1.0.6",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/sync-clipboard/SyncClipboard-latest.apk",
-      "fallbackFileSize": "14.6 MB",
-      "fallbackReleaseDate": "2026-12-16",
+      "fallbackFileSize": "14.8 MB",
+      "fallbackReleaseDate": "2026-12-20",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },
