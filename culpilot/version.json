@@ -1,13 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.1",
+  "versionCode": 4,
+  "versionName": "0.1.2",
   "apkUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
   "downloadUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
-  "changelog": "Transparent app icon, black startup screen, aMD Dark theme, and a refreshed Pilot Video Editor header.",
+  "changelog": "Updated app icon to a white-on-black clapperboard and scissors media mark.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-15",
-  "fileSize": "180.2 MB",
+  "releaseDate": "2026-12-21",
+  "fileSize": "179.7 MB",
   "minSdkVersion": 26,
-  "sha256": "cab4785285a1597edd58b49a793ad2fb4cf7f82b3de2bdc10fba927cc52ff0eb",
+  "sha256": "66de8e16ca03b25b69eaa7b829966c2b24dd18a2439d1731127a7e9ec0923e23",
   "packageName": "com.leeorichi.culpilot"
 }

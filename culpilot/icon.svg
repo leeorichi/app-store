@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <mask id="icon-mask">
+      <!-- Transparent background -->
+      <rect width="1024" height="1024" fill="#000000"/>
+      <g transform="translate(512, 512) scale(0.86) translate(-512, -512)">
+        <!-- Clapperboard -->
+        <g transform="translate(450, 520) scale(0.92) translate(-512, -512)">
+          <rect x="200" y="380" width="540" height="390" rx="44" ry="44"
+                fill="#000000" stroke="#FFFFFF" stroke-width="34" stroke-linejoin="round"/>
+          <path d="M200,458 L740,458" stroke="#FFFFFF" stroke-width="30" stroke-linecap="butt"/>
+          <path d="M285,380 L245,458 M385,380 L345,458 M485,380 L445,458 M585,380 L545,458 M685,380 L645,458"
+                stroke="#FFFFFF" stroke-width="26" stroke-linecap="butt"/>
+          <g transform="rotate(-14, 200, 380)">
+            <rect x="200" y="276" width="540" height="82" rx="24" ry="24"
+                  fill="#000000" stroke="#FFFFFF" stroke-width="32" stroke-linejoin="round"/>
+            <path d="M285,276 L325,358 M385,276 L425,358 M485,276 L525,358 M585,276 L625,358 M685,276 L725,358"
+                  stroke="#FFFFFF" stroke-width="26" stroke-linecap="butt"/>
+          </g>
+          <path d="M352,545 C352,531 367,523 379,530 L498,600 C510,607 510,623 498,630 L379,700 C367,707 352,699 352,685 Z"
+                fill="#FFFFFF"/>
+        </g>
+
+        <!-- Large overlapping scissors -->
+        <g transform="translate(650, 585) rotate(-32)">
+          <!-- Knockout halo -->
+          <g fill="#000000" stroke="#000000" stroke-width="48" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M 118,32 L -280,-86 C -295,-90 -298,-72 -272,-54 L -15,24 L 108,62 Z"/>
+            <path d="M 118,-32 L -280,86 C -295,90 -298,72 -272,54 L -15,-24 L 108,-62 Z"/>
+            <circle cx="172" cy="96" r="64" fill="none"/>
+            <circle cx="172" cy="-96" r="64" fill="none"/>
+          </g>
+          <!-- Blades -->
+          <path d="M 122,42 L -278,-84 C -298,-90 -302,-66 -268,-48 L -10,26 L 112,68 Z"
+                fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M 122,-42 L -278,84 C -298,90 -302,66 -268,48 L -10,-26 L 112,-68 Z"
+                fill="#FFFFFF" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+          <!-- Handle rings -->
+          <circle cx="172" cy="96" r="64" fill="#000000" stroke="#FFFFFF" stroke-width="34"/>
+          <circle cx="172" cy="-96" r="64" fill="#000000" stroke="#FFFFFF" stroke-width="34"/>
+          <!-- Pivot screw -->
+          <circle cx="-16" cy="0" r="14" fill="#000000"/>
+        </g>
+      </g>
+    </mask>
+  </defs>
+
+  <!-- Pure white foreground masked to transparent background -->
+  <rect width="1024" height="1024" fill="#FFFFFF" mask="url(#icon-mask)"/>
+</svg>
