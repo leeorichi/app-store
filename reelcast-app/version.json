@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.1",
+  "versionCode": 14,
+  "versionName": "1.1.2",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Automatically resolve shared videos left as \"Loading video...\" when reopening or refreshing the app.\n• Persist resolved titles and thumbnails when playing or casting pending items.",
+  "changelog": "• Deduplicate shared/pasted Facebook video URL variants and reuse the existing history entry instead of creating duplicates.\n• Automatically merge existing duplicate video entries while preserving notes, pins, and playback progress.",
   "forceUpdate": false,
   "releaseDate": "2026-12-20",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "566f0d7521d0db5d7a65c151c276eb5f5d31c1eb6a7076b5c76ddebc8d61da3b",
+  "sha256": "eb61cbd61c2979daba376c6f5aafe7f74252b636b3b8a2cde53c3ecbca747675",
   "packageName": "com.leeorichi.reelcast"
 }
