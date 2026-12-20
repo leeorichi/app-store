@@ -1,13 +1,13 @@
 {
-  "versionCode": 30,
-  "versionName": "1.7.0",
+  "versionCode": 31,
+  "versionName": "1.7.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Thêm Học bảng chữ cái (29 chữ cái Aa trên tờ giấy kẻ ô) và game Tìm chữ cái trên Đảo của Dứa với âm thanh và hình minh họa đồng bộ từ R2; mở app hiển thị ngay hình nền lễ hội theo theme.",
+  "changelog": "Thêm cài đặt tắt hiệu ứng rơi theo mùa từ màn hình chính (vẫn giữ hình nền lễ hội) và đồng bộ giao diện thông báo kiểm tra cập nhật sang tiếng Việt.",
   "forceUpdate": false,
   "releaseDate": "2026-12-20",
   "fileSize": "5.5 MB",
   "minSdkVersion": 24,
-  "sha256": "6cfcc157ca8738889fd6d77d01d0b751ef999816f912f74815b878b4b8fb300b",
+  "sha256": "646155fd5a546e8f535eaed4c8f8344deb1aa00a821344645a189078636e1c83",
   "packageName": "com.leeorichi.duagem"
 }
