@@ -10,9 +10,9 @@
   "fileSize": "14.8 MB",
   "minSdkVersion": 26,
   "sha256": "2cdad5518f29b6bd4015f3aa70cbabbddb5c3504bd8674c89d3a255d75157761",
-  "macVersionName": "1.0.4",
-  "macVersionCode": 5,
-  "macChangelog": "• Use separate macOS version metadata so Android-only releases do not cause repeated Mac update prompts.\n• Preserve clipboard sync, encryption, account settings and existing bundle identity.\n• Use GitHub refs/heads/main for update metadata.",
-  "macSha256": "f032ebe963540bf737c779f21e1a620fc1b7c2dc7c560571c058e2aa75f47d2f",
+  "macVersionName": "1.1.0",
+  "macVersionCode": 6,
+  "macChangelog": "• Added R2 image clipboard sync (file picker, macOS image pasteboard, and drag & drop).\n• Added short notes for clipboard items and direct tap-to-open for links.\n• Added Todo and Notes tabs with Markdown editor, 1-1 project tags, and drag-to-reorder.\n• Added Light, Dark, AMD Light, and AMD Dark themes.",
+  "macSha256": "fd4d34f8532101dfc81339f34c1bd1cc74591c3fde215dd415940cc8d7009a5a",
   "packageName": "com.leeorichi.syncclipboard"
 }
