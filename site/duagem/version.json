@@ -1,13 +1,13 @@
 {
-  "versionCode": 32,
-  "versionName": "1.7.2",
+  "versionCode": 33,
+  "versionName": "1.7.3",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Sửa lỗi lưu tranh Tô Màu Kỳ Diệu vào Download/leeorichi/DuaGem/build/ trên Android 10+ (tránh lỗi trùng tệp .nomedia của MediaStore).",
+  "changelog": "Bỏ màn hình chiến thắng của bé (QuizCelebration) khi thắng game Cờ Caro VN trên Đảo Ba để tách biệt hiệu ứng thắng thua giữa các đảo.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-20",
+  "releaseDate": "2026-12-21",
   "fileSize": "5.5 MB",
   "minSdkVersion": 24,
-  "sha256": "5880902732255703b3b35b42a00cf4a515ccaf67ad1c5e7d978fc9a5400f7837",
+  "sha256": "51d6d48b6459e4778fc4231f826760a7e697785b7d6c396944a28c99d7352cbe",
   "packageName": "com.leeorichi.duagem"
 }
