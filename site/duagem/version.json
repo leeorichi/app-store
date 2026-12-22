@@ -1,13 +1,13 @@
 {
-  "versionCode": 34,
-  "versionName": "1.8.0",
+  "versionCode": 35,
+  "versionName": "1.8.1",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Thêm Dua Garden Sky trên Đảo Mẹ Bèo. Trồng cây, thu hoạch trên các tầng mây và xuất hoặc nhập bản lưu từ Cài đặt.",
+  "changelog": "Đóng gói Dua Garden Sky đã duyệt vào APK và cập nhật Bóng Bay Sắc Màu (mỗi thẻ 1 bóng bay thỏ cỡ lớn).",
   "forceUpdate": false,
   "releaseDate": "2026-12-22",
-  "fileSize": "10.4 MB",
+  "fileSize": "12.7 MB",
   "minSdkVersion": 24,
-  "sha256": "c3c554cdbacf46fda0a2cbe49751b099d987d0aece020a079cba52c4fa88c59d",
+  "sha256": "2186f1889a1452c07a1c7e8645a62891dc278cce336f24dc738a5eda1463040b",
   "packageName": "com.leeorichi.duagem"
 }
