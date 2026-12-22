@@ -1,13 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.3",
+  "versionCode": 16,
+  "versionName": "1.1.4",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Fix intermittent missed Facebook video shares when sharing via Android Share Sheet (handle text/* MIME types, clipData/extra text fallbacks, and rapid consecutive shares via onNewIntent).\n• Improve Facebook URL detection for fb.com, fb.gg, and case-insensitive links.",
+  "changelog": "• Add silent background video lifecycle & URL audit logging to detect and trace any unexpected video loss without user deletion.\n• Add Developer Mode trace summary and one-tap diagnostic report export to Downloads.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-21",
+  "releaseDate": "2026-12-22",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "dd79fbb7086a5237d31c42987bb6e2a940d6d281bece9398062848cd01f40afb",
+  "sha256": "084f21fa6cf0b5c439161a6405c2c64f7f109d6754992f7cf2e8d22e13b64d1f",
   "packageName": "com.leeorichi.reelcast"
 }
