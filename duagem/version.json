@@ -1,13 +1,13 @@
 {
-  "versionCode": 35,
-  "versionName": "1.8.1",
+  "versionCode": 36,
+  "versionName": "1.8.2",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Đóng gói Dua Garden Sky đã duyệt vào APK và cập nhật Bóng Bay Sắc Màu (mỗi thẻ 1 bóng bay thỏ cỡ lớn).",
+  "changelog": "Cập nhật Bóng Bay Sắc Màu: mỗi thẻ hiển thị 1 bóng bay tròn cỡ lớn.",
   "forceUpdate": false,
   "releaseDate": "2026-12-22",
   "fileSize": "12.7 MB",
   "minSdkVersion": 24,
-  "sha256": "2186f1889a1452c07a1c7e8645a62891dc278cce336f24dc738a5eda1463040b",
+  "sha256": "bfecd63ca71ecc908a3c0d02c1e6db91bcc8d93a29b550a7bf5c62cb14586311",
   "packageName": "com.leeorichi.duagem"
 }
