@@ -1,13 +1,13 @@
 {
-  "versionCode": 37,
-  "versionName": "1.8.3",
+  "versionCode": 38,
+  "versionName": "1.8.4",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Thêm Bòng tím - tím bóng để nghe và chọn bóng đúng màu. Bóng Bay Sắc Màu đọc tên màu ngắn gọn khi chạm. Lựa chọn sai có tiếng báo hai nốt.",
+  "changelog": "Bóng Bay Sắc Màu đọc “màu đỏ”, “màu xanh lá” và tương tự khi bé chạm vào bóng.",
   "forceUpdate": false,
   "releaseDate": "2026-12-23",
   "fileSize": "12.8 MB",
   "minSdkVersion": 24,
-  "sha256": "39b0c54d5917b9b3e5adea0ea28af10babd89f9a3a94d2cdc558b45607b8bf2b",
+  "sha256": "06b5249bd3dfc680f0a42abc01534ec3f33566a0b4127a5ae83f7c7a3d9877d9",
   "packageName": "com.leeorichi.duagem"
 }
