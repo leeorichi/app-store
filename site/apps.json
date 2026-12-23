@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "storeBaseUrl": "https://leeorichi.cv",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "selfApp": {
     "id": "appstore",
     "name": "Leeorichi Appstore",
@@ -10,40 +10,6 @@
     "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/icon.svg"
   },
   "apps": [
-    {
-      "id": "akpatcher",
-      "name": "AKPatcher",
-      "packageName": "com.leeorichi.akpatcher",
-      "categoryEn": "APK Tools",
-      "categoryVi": "Công cụ APK",
-      "descriptionEn": "Choose the calling upgrade patch, version identity and Facebook permission fix for Messenger 500 or 579. Enable the optional N14 watcher on 579 for message alerts and sender names.",
-      "descriptionVi": "Chọn vá nâng cấp khi gọi, giả phiên bản và sửa xung đột quyền Facebook cho Messenger 500 hoặc 579. Bật watcher N14 khi cần thông báo tin nhắn và tên người gửi trên 579.",
-      "platforms": [
-        "android"
-      ],
-      "platformLabel": "Android",
-      "tagsEn": [
-        "On-device APK patching",
-        "Messenger 500 / 579 N14",
-        "Signing key backup",
-        "OTA updates"
-      ],
-      "tagsVi": [
-        "Vá APK trên thiết bị",
-        "Messenger 500 / 579 N14",
-        "Sao lưu khóa ký",
-        "Cập nhật OTA"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/icon.svg",
-      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/version.json",
-      "fallbackVersionCode": 10,
-      "fallbackVersionName": "1.0.8",
-      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
-      "fallbackFileSize": "19.8 MB",
-      "fallbackReleaseDate": "2026-12-16",
-      "minSdkVersion": 28,
-      "minOsLabel": "Android 9.0+"
-    },
     {
       "id": "reelcast-app",
       "name": "ReelCast",
@@ -421,38 +387,6 @@
       "minOsLabel": "Android 7.0+"
     },
     {
-      "id": "culpilot",
-      "name": "Culpilot",
-      "packageName": "com.leeorichi.culpilot",
-      "categoryEn": "Video Editing",
-      "categoryVi": "Dựng video",
-      "descriptionEn": "Edit video, music and text on a timeline. Adjust color, preview in fullscreen and export MP4 up to 4K.",
-      "descriptionVi": "Dựng video, nhạc và chữ trên timeline. Chỉnh màu, xem toàn màn hình và xuất MP4 đến 4K.",
-      "platforms": [
-        "android"
-      ],
-      "platformLabel": "Android",
-      "tagsEn": [
-        "Timeline",
-        "Color adjustment",
-        "MP4 export"
-      ],
-      "tagsVi": [
-        "Timeline",
-        "Chỉnh màu",
-        "Xuất MP4"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/culpilot/icon.webp",
-      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/culpilot/version.json",
-      "fallbackVersionCode": 4,
-      "fallbackVersionName": "0.1.2",
-      "fallbackApkUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
-      "fallbackFileSize": "179.7 MB",
-      "fallbackReleaseDate": "2026-12-21",
-      "minSdkVersion": 26,
-      "minOsLabel": "Android 8.0+"
-    },
-    {
       "id": "duagem",
       "name": "Dưa Gém",
       "packageName": "com.leeorichi.duagem",
@@ -485,6 +419,74 @@
       "fallbackReleaseDate": "2026-12-22",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
+    }
+  ],
+  "deprecatedApps": [
+    {
+      "id": "akpatcher",
+      "name": "AKPatcher",
+      "packageName": "com.leeorichi.akpatcher",
+      "categoryEn": "APK Tools",
+      "categoryVi": "Công cụ APK",
+      "descriptionEn": "Choose the calling upgrade patch, version identity and Facebook permission fix for Messenger 500 or 579. Enable the optional N14 watcher on 579 for message alerts and sender names.",
+      "descriptionVi": "Chọn vá nâng cấp khi gọi, giả phiên bản và sửa xung đột quyền Facebook cho Messenger 500 hoặc 579. Bật watcher N14 khi cần thông báo tin nhắn và tên người gửi trên 579.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "On-device APK patching",
+        "Messenger 500 / 579 N14",
+        "Signing key backup",
+        "OTA updates"
+      ],
+      "tagsVi": [
+        "Vá APK trên thiết bị",
+        "Messenger 500 / 579 N14",
+        "Sao lưu khóa ký",
+        "Cập nhật OTA"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/icon.svg",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/version.json",
+      "fallbackVersionCode": 10,
+      "fallbackVersionName": "1.0.8",
+      "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/akpatcher/AKPatcher-latest.apk",
+      "fallbackFileSize": "19.8 MB",
+      "fallbackReleaseDate": "2026-12-16",
+      "minSdkVersion": 28,
+      "minOsLabel": "Android 9.0+"
+    },
+    {
+      "id": "culpilot",
+      "name": "Culpilot",
+      "packageName": "com.leeorichi.culpilot",
+      "categoryEn": "Video Editing",
+      "categoryVi": "Dựng video",
+      "descriptionEn": "Edit video, music and text on a timeline. Adjust color, preview in fullscreen and export MP4 up to 4K.",
+      "descriptionVi": "Dựng video, nhạc và chữ trên timeline. Chỉnh màu, xem toàn màn hình và xuất MP4 đến 4K.",
+      "platforms": [
+        "android"
+      ],
+      "platformLabel": "Android",
+      "tagsEn": [
+        "Timeline",
+        "Color adjustment",
+        "MP4 export"
+      ],
+      "tagsVi": [
+        "Timeline",
+        "Chỉnh màu",
+        "Xuất MP4"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/culpilot/icon.webp",
+      "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/culpilot/version.json",
+      "fallbackVersionCode": 4,
+      "fallbackVersionName": "0.1.2",
+      "fallbackApkUrl": "https://media.githubusercontent.com/media/leeorichi/app-store/refs/heads/main/culpilot/Culpilot-latest.apk",
+      "fallbackFileSize": "179.7 MB",
+      "fallbackReleaseDate": "2026-12-21",
+      "minSdkVersion": 26,
+      "minOsLabel": "Android 8.0+"
     }
   ]
 }

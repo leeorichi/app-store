@@ -1,12 +1,12 @@
 {
-  "versionCode": 26,
-  "versionName": "1.6.13",
+  "versionCode": 27,
+  "versionName": "1.6.14",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Android TV: use the D-pad to move between app cards, press OK for the displayed action, and hold OK for app details.",
+  "changelog": "• Added an optional Deprecated tab for retired apps.\n• APKs are removed after confirmed installation and kept for verified reuse if installation does not complete.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-15",
+  "releaseDate": "2026-12-23",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "c255bc39531c8634b087a4203a47084ba4a99dc30c92feec5efb6318c38b9a71"
+  "sha256": "3169e06ec523f61160009d1c447eded7cc4124f52d71334f21ad0f85352fe114"
 }
