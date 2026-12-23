@@ -1,13 +1,13 @@
 {
-  "versionCode": 38,
-  "versionName": "1.8.4",
+  "versionCode": 44,
+  "versionName": "1.8.10",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Bóng Bay Sắc Màu đọc “màu đỏ”, “màu xanh lá” và tương tự khi bé chạm vào bóng.",
+  "changelog": "Dua Garden Sky có đơn hàng hằng ngày, đồng hồ thu hoạch và héo theo thời gian thực, cùng tùy chọn FPS. Vườn mở ở tầng trệt và màn đăng nhập có nút hiện mật khẩu.",
   "forceUpdate": false,
   "releaseDate": "2026-12-23",
   "fileSize": "12.8 MB",
   "minSdkVersion": 24,
-  "sha256": "06b5249bd3dfc680f0a42abc01534ec3f33566a0b4127a5ae83f7c7a3d9877d9",
+  "sha256": "97ea24fba3fc057688f84022ce0517f1aa3b4d37719e31433c0ed8f39a59b084",
   "packageName": "com.leeorichi.duagem"
 }
