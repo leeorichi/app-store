@@ -1,12 +1,12 @@
 {
-  "versionCode": 27,
-  "versionName": "1.6.14",
+  "versionCode": 28,
+  "versionName": "1.6.15",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/appstore/LeeorichiAppStore-latest.apk",
-  "changelog": "• Added an optional Deprecated tab for retired apps.\n• APKs are removed after confirmed installation and kept for verified reuse if installation does not complete.",
+  "changelog": "• Fixed duplicate _.nomedia and _ (1).nomedia placeholders in AppStore download and build folders.",
   "forceUpdate": false,
   "releaseDate": "2026-12-23",
   "fileSize": "1.9 MB",
   "minSdkVersion": 24,
-  "sha256": "3169e06ec523f61160009d1c447eded7cc4124f52d71334f21ad0f85352fe114"
+  "sha256": "d468451ccaee5c5b183bcb5d5bf0fab05a5487956bff968c5f196fbe76c2d66e"
 }
