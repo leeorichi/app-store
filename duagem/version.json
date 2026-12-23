@@ -1,13 +1,13 @@
 {
-  "versionCode": 52,
-  "versionName": "1.8.18",
+  "versionCode": 53,
+  "versionName": "1.8.19",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Dua Garden Sky có Sổ tay vườn riêng bên trái Nhà kho. Tra cứu cây, cá, phân bón, chậu, vật tư và bục mây cùng giá, thuộc tính và điều kiện sử dụng. XP cần để lên Lv.10 trở lên gấp 3 mức trước, vườn cũ giữ cấp đã đạt.",
+  "changelog": "Dua Garden Sky điều chỉnh thời gian chín. Các giống phổ thông lớn chậm hơn, nhóm cây giá cao mất từ 1 giờ 30 phút đến 12 giờ. Sổ tay hiển thị thời gian của từng giống.",
   "forceUpdate": false,
   "releaseDate": "2026-12-24",
   "fileSize": "12.9 MB",
   "minSdkVersion": 24,
-  "sha256": "314988ced813eddd06206a89a9dfa27926873207cae5221b1771cc58722e8928",
+  "sha256": "57ef211bf34d75e9cfdee6118d4e5137998f6e58baa4827602e8e5546fa4bb19",
   "packageName": "com.leeorichi.duagem"
 }
