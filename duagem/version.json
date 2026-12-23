@@ -1,13 +1,13 @@
 {
-  "versionCode": 44,
-  "versionName": "1.8.10",
+  "versionCode": 51,
+  "versionName": "1.8.17",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Dua Garden Sky có đơn hàng hằng ngày, đồng hồ thu hoạch và héo theo thời gian thực, cùng tùy chọn FPS. Vườn mở ở tầng trệt và màn đăng nhập có nút hiện mật khẩu.",
+  "changelog": "Dua Garden Sky có đơn tuần Bữa cơm bên hồ, Sổ tay vườn và đèn Quanh hồ. Mỗi cấp sau Lv.3 cần thêm 50% XP. Vườn cũ giữ cấp đã đạt. Bản này còn có câu cá bên hồ, giống cây và chậu mới, cùng tùy chọn nhắc thu hoạch.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-23",
-  "fileSize": "12.8 MB",
+  "releaseDate": "2026-12-24",
+  "fileSize": "12.9 MB",
   "minSdkVersion": 24,
-  "sha256": "97ea24fba3fc057688f84022ce0517f1aa3b4d37719e31433c0ed8f39a59b084",
+  "sha256": "79653c955567bb927daf265435ad197aac0f10584c4d3fabf25869347de0c44d",
   "packageName": "com.leeorichi.duagem"
 }
