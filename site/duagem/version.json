@@ -1,13 +1,13 @@
 {
-  "versionCode": 53,
-  "versionName": "1.8.19",
+  "versionCode": 54,
+  "versionName": "1.8.20",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Dua Garden Sky điều chỉnh thời gian chín. Các giống phổ thông lớn chậm hơn, nhóm cây giá cao mất từ 1 giờ 30 phút đến 12 giờ. Sổ tay hiển thị thời gian của từng giống.",
+  "changelog": "Dua Garden Sky thêm đơn hàng số lượng lớn, mưa ngẫu nhiên và hiệu ứng bốn mùa. Sửa lỗi trở về Đảo Mẹ Bèo sau khi vào game qua thông báo.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-24",
+  "releaseDate": "2026-12-25",
   "fileSize": "12.9 MB",
   "minSdkVersion": 24,
-  "sha256": "57ef211bf34d75e9cfdee6118d4e5137998f6e58baa4827602e8e5546fa4bb19",
+  "sha256": "bccdcc31386faddbf0d9024acc931b16b04f4b61dfec0180967bb9837d62d437",
   "packageName": "com.leeorichi.duagem"
 }
