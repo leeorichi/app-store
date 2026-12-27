@@ -1,13 +1,13 @@
 {
-  "versionCode": 54,
-  "versionName": "1.8.20",
+  "versionCode": 55,
+  "versionName": "1.8.21",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Dua Garden Sky thêm đơn hàng số lượng lớn, mưa ngẫu nhiên và hiệu ứng bốn mùa. Sửa lỗi trở về Đảo Mẹ Bèo sau khi vào game qua thông báo.",
+  "changelog": "Bổ sung bộ ảnh 3D Cute với 300 tài nguyên, gồm 100 thú trên cạn, 100 thú dưới nước và 100 loại trái cây.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-25",
+  "releaseDate": "2026-12-28",
   "fileSize": "12.9 MB",
   "minSdkVersion": 24,
-  "sha256": "bccdcc31386faddbf0d9024acc931b16b04f4b61dfec0180967bb9837d62d437",
+  "sha256": "1f63f8081e0f478583434f9e138e8da08298d25405a18cdd80e7d5eb3eba0f59",
   "packageName": "com.leeorichi.duagem"
 }
