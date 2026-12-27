@@ -1,12 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.10",
+  "versionCode": 13,
+  "versionName": "1.1.11",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-  "changelog": "• Detect the Android pairing dialog and ask for the six-digit code in a notification.\n• Add Disconnect, clearer pairing status, and reconnection using the last verified port.\n• Open Android settings from the Developer options and Wireless debugging tiles.",
+  "changelog": "• Open Task Manager from the side menu to see RAM, swap, and memory by process.\n• Select background apps to close and compare available RAM before and after.\n• Add Task Manager and Clear RAM Quick Settings tiles and a home screen widget.\n• Set an optional RAM threshold and select apps for automatic cleanup.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-16",
-  "fileSize": "21.4 MB",
+  "releaseDate": "2026-12-28",
+  "fileSize": "21.5 MB",
   "minSdkVersion": 26,
-  "sha256": "f4e809751b855d9565283284bac7c5f669a6c73f4a5983837b0b2b7ba0f0cf57"
+  "sha256": "c4b04a75545c5fff7a5968f9499ce8f3a2d3c0971c137420976c6e0b1fdf1110"
 }

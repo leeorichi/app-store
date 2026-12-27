@@ -230,8 +230,8 @@
       "packageName": "com.leeorichi.noticefix",
       "categoryEn": "CN ROM Notification Fixer",
       "categoryVi": "Fix thông báo ROM nội địa",
-      "descriptionEn": "Notification diagnostics and app management with built-in Wireless debugging on Android 11+. Quick Settings tiles open Developer options and Wireless debugging settings. Remote ADB provides Wi-Fi discovery, pairing and a terminal for other devices.",
-      "descriptionVi": "Chẩn đoán thông báo và quản lý app qua Gỡ lỗi không dây tích hợp trên Android 11+. Hai tile mở cài đặt Tùy chọn nhà phát triển và Gỡ lỗi không dây. Remote ADB có quét Wi-Fi, ghép đôi và terminal cho thiết bị khác.",
+      "descriptionEn": "Notification diagnostics and app management with built-in Wireless debugging on Android 11+. Task Manager shows RAM, swap, and process memory. Select background apps to close or configure automatic cleanup below a RAM threshold.",
+      "descriptionVi": "Chẩn đoán thông báo và quản lý app qua Gỡ lỗi không dây tích hợp trên Android 11+. Quản lý tác vụ hiển thị RAM, swap và bộ nhớ theo tiến trình. Chọn app nền để đóng hoặc đặt ngưỡng RAM để dọn tự động.",
       "platforms": [
         "android"
       ],
@@ -250,11 +250,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/version.json",
-      "fallbackVersionCode": 12,
-      "fallbackVersionName": "1.1.10",
+      "fallbackVersionCode": 13,
+      "fallbackVersionName": "1.1.11",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/noticefix/NoticeFix-latest.apk",
-      "fallbackFileSize": "21.4 MB",
-      "fallbackReleaseDate": "2026-12-16",
+      "fallbackFileSize": "21.5 MB",
+      "fallbackReleaseDate": "2026-12-28",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },
