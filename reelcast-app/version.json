@@ -1,13 +1,13 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1.5",
+  "versionCode": 18,
+  "versionName": "1.1.6",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Fixed shared videos briefly disappearing from history during sync.\n• Home shows saved videos while thumbnails update in the background.",
+  "changelog": "• History now warns when it reaches 50 videos and when adding another video removes an older entry.",
   "forceUpdate": false,
   "releaseDate": "2026-12-28",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "d3531748d50f282abe923e774053f3121ea6333a202e0de5bc9b0faf8f994bf7",
+  "sha256": "db355d16a82f85a7a8d42e10b5d1ac3228dbd6494488a750936d21a6aab5a43b",
   "packageName": "com.leeorichi.reelcast"
 }
