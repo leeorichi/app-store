@@ -1,13 +1,13 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.6",
+  "versionCode": 19,
+  "versionName": "1.1.7",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• History now warns when it reaches 50 videos and when adding another video removes an older entry.",
+  "changelog": "• Added the Watching filter and remembered the last selected History filter.\n• When History is full, confirm moving an older video to Archive. If Archive is full, delete a video there first.",
   "forceUpdate": false,
   "releaseDate": "2026-12-28",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "db355d16a82f85a7a8d42e10b5d1ac3228dbd6494488a750936d21a6aab5a43b",
+  "sha256": "fd17ac6a493435710e9f0edb56891cebd3689baab4c0d943fe2d6b2a7e2f5dc5",
   "packageName": "com.leeorichi.reelcast"
 }
