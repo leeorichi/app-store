@@ -1,13 +1,13 @@
 {
-  "versionCode": 20,
-  "versionName": "1.1.8",
+  "versionCode": 21,
+  "versionName": "1.1.9",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Lock the player screen and hold the lock for 5 seconds to open a quick addition challenge.\n• Swap the volume and brightness swipe sides in Player Settings.\n• Improved Background Audio when leaving the player or returning quickly.",
+  "changelog": "• Moved Lock screen to the top of Player Settings.\n• Hold the lock for 3 seconds and choose the correct answer from five options.\n• Moved the volume and brightness swap into Player Gestures.",
   "forceUpdate": false,
   "releaseDate": "2026-12-29",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "7c25114d15758daecc4d3f40d9fb0b504ec6d75de735978e99d29316631ebfc8",
+  "sha256": "fbc64ca155f9006e076ae0705421d41adaecdbca64d769bbd7df8e3b5f1c1dd2",
   "packageName": "com.leeorichi.reelcast"
 }
