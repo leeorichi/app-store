@@ -1,0 +1,82 @@
+{
+  "channel": "deprecated-dev",
+  "artifacts": [
+    {
+      "platform": "Android Phone và Android TV",
+      "name": "TreeSay-latest.apk",
+      "bytes": 2069424,
+      "sha256": "d3fb551d2243d14314f97a6c66be856979f00ad1a358d37988877117b72a8426",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-latest.apk"
+    },
+    {
+      "platform": "macOS",
+      "name": "TreeSay-macOS-universal.dmg",
+      "bytes": 503320,
+      "sha256": "6eac0e5698515b1b433506d27cd7fa3ef14e2c1ea21891ecc2172d39c884df56",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-macOS-universal.dmg"
+    },
+    {
+      "platform": "macOS",
+      "name": "TreeSay-macOS-sandbox.dmg",
+      "bytes": 504191,
+      "sha256": "77f0c1dace1ac487fe6c06ad660d9ebe18093179dce067b9bb9cb7d02a8e85e5",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-macOS-sandbox.dmg"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Windows-x64-sandbox.msix",
+      "bytes": 427796,
+      "sha256": "93159c6fd59996eca6baf5dfdbef23a13ea49a1cdf14b3ceed5a3aa4850433c8",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Windows-x64-sandbox.msix"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Windows-arm64-sandbox.msix",
+      "bytes": 357442,
+      "sha256": "e1b0bf16dd1c324d24100d4fa503012ce046f0e6a9268f378ccbc672ccd39c93",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Windows-arm64-sandbox.msix"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Sandbox.cer",
+      "bytes": 1095,
+      "sha256": "5b3a7502e7949de8890cc2b488dcd8682d70cad6bb9c68894fa5108ed9303c43",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Sandbox.cer"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Windows-x64-unsigned.msix",
+      "bytes": 425868,
+      "sha256": "2be65e353b7a066f656267bf9fd74fffe9c615c3fd66b3ee27676f56138576dd",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Windows-x64-unsigned.msix"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Windows-arm64-unsigned.msix",
+      "bytes": 355514,
+      "sha256": "165ded09f82d9d478f28326453ecb44523a7b44aca0e8737709c142acaabab09",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Windows-arm64-unsigned.msix"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Windows-x64-portable.exe",
+      "bytes": 1238016,
+      "sha256": "c8659b1b43908dd919109610d6e8bfb25ca28ae82775c7328d9cdaeaf0ca5b37",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Windows-x64-portable.exe"
+    },
+    {
+      "platform": "Windows",
+      "name": "TreeSay-Windows-arm64-portable.exe",
+      "bytes": 1062912,
+      "sha256": "1e10f4a0add0607f408ba67d4a00a385208dfc19a06c4e6119066d8ae882a795",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-Windows-arm64-portable.exe"
+    },
+    {
+      "platform": "BlackBerry Classic Q20",
+      "name": "TreeSay-BB10-Q20-development.bar",
+      "bytes": 45986,
+      "sha256": "f6e49324cedd003d50cd7f81fede97ec9f0464bec06f6e3eb0c5a37f1e984fb2",
+      "url": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-BB10-Q20-development.bar"
+    }
+  ]
+}

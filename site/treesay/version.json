@@ -1,0 +1,14 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-latest.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-latest.apk",
+  "changelog": "Bản dev trong Deprecated. Thống kê theo loại tệp, giải phóng kết quả quét khỏi RAM và mô phỏng xóa sau xác nhận.",
+  "forceUpdate": false,
+  "releaseDate": "2026-12-29",
+  "fileSize": "2.1 MB",
+  "minSdkVersion": 26,
+  "sha256": "d3fb551d2243d14314f97a6c66be856979f00ad1a358d37988877117b72a8426",
+  "packageName": "vn.treesay",
+  "releaseChannel": "deprecated-dev"
+}
