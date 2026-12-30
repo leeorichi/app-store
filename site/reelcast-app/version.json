@@ -1,13 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "1.1.9",
+  "versionCode": 22,
+  "versionName": "1.1.10",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Moved Lock screen to the top of Player Settings.\n• Hold the lock for 3 seconds and choose the correct answer from five options.\n• Moved the volume and brightness swap into Player Gestures.",
+  "changelog": "• Videos are marked Watched when playback finishes. The mark stays when you replay the video or clear saved positions.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-29",
+  "releaseDate": "2026-12-30",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "fbc64ca155f9006e076ae0705421d41adaecdbca64d769bbd7df8e3b5f1c1dd2",
+  "sha256": "42769a518626e9f5b810f41f70d6d03fac7400d53bd8bf482f50daeec50aac00",
   "packageName": "com.leeorichi.reelcast"
 }
