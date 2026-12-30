@@ -1,13 +1,13 @@
 {
-  "versionCode": 55,
-  "versionName": "1.8.21",
+  "versionCode": 56,
+  "versionName": "1.8.22",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
-  "changelog": "Bổ sung bộ ảnh 3D Cute với 300 tài nguyên, gồm 100 thú trên cạn, 100 thú dưới nước và 100 loại trái cây.",
+  "changelog": "Thêm PukaDua trên Đảo Dứa với bàn tối đa 9 hàng × 16 cột, bốn chủ đề và ba mức độ khó.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-28",
+  "releaseDate": "2026-12-30",
   "fileSize": "12.9 MB",
   "minSdkVersion": 24,
-  "sha256": "1f63f8081e0f478583434f9e138e8da08298d25405a18cdd80e7d5eb3eba0f59",
+  "sha256": "2f2406db26a9945c24d82005806985c4736ffd54b28c12b1d1571dc33c8ad068",
   "packageName": "com.leeorichi.duagem"
 }

@@ -392,8 +392,8 @@
       "packageName": "com.leeorichi.duagem",
       "categoryEn": "Kids Education",
       "categoryVi": "Giáo dục cho bé",
-      "descriptionEn": "Explore three islands, learn colours with two balloon games, and grow a garden above the clouds.",
-      "descriptionVi": "Khám phá ba đảo, học màu với hai trò chơi bóng bay và chăm vườn trên mây.",
+      "descriptionEn": "Explore three islands, match pictures in PukaDua, and grow a garden above the clouds.",
+      "descriptionVi": "Khám phá ba đảo, nối hình với PukaDua và chăm vườn trên mây.",
       "platforms": [
         "android"
       ],
@@ -412,11 +412,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/version.json",
-      "fallbackVersionCode": 55,
-      "fallbackVersionName": "1.8.21",
+      "fallbackVersionCode": 56,
+      "fallbackVersionName": "1.8.22",
       "fallbackApkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/duagem/DuaGem-latest.apk",
       "fallbackFileSize": "12.9 MB",
-      "fallbackReleaseDate": "2026-12-28",
+      "fallbackReleaseDate": "2026-12-30",
       "minSdkVersion": 24,
       "minOsLabel": "Android 7.0+"
     }
