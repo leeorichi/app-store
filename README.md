@@ -6,7 +6,6 @@ Download Android apps and browse the APK Archive at [leeorichi.cv](https://leeor
 
 | App | Download page |
 |---|---|
-| Pukachi Classic | [Play online](https://leeorichi.cv/pukachi-classic/) |
 | Leeorichi AppStore | [Android app store](https://leeorichi.cv/#leeorichi-appstore) |
 | AKPatcher | [APK patching](https://leeorichi.cv/#akpatcher) |
 | NoticeFix | [Notification diagnostics and app management](https://leeorichi.cv/#noticefix) |
@@ -15,6 +14,10 @@ Download Android apps and browse the APK Archive at [leeorichi.cv](https://leeor
 | GitSync | [GitHub folder sync](https://leeorichi.cv/#gitsync) |
 | aMD | [Document reader](https://leeorichi.cv/#amd) |
 | SyncClipboard | [Android and macOS clipboard sync](https://leeorichi.cv/#sync-clipboard) |
+
+## Deprecated
+
+- [Pukachi Classic](https://leeorichi.cv/pukachi-classic/) remains playable in a browser.
 
 ## Help and release notes
 

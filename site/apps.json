@@ -421,6 +421,22 @@
       "minOsLabel": "Android 7.0+"
     }
   ],
+  "deprecatedWebApps": [
+    {
+      "id": "pukachi-classic",
+      "name": "Pukachi Classic",
+      "categoryEn": "Web Game",
+      "categoryVi": "Game web",
+      "descriptionEn": "Play the classic Pikachu tile-matching game in your browser at https://leeorichi.cv/pukachi-classic/.",
+      "descriptionVi": "Chơi Pikachu nối hình trên trình duyệt tại https://leeorichi.cv/pukachi-classic/.",
+      "platforms": [
+        "web"
+      ],
+      "platformLabel": "Web",
+      "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/pukachi-classic/images/pieces1.png",
+      "webUrl": "https://leeorichi.cv/pukachi-classic/"
+    }
+  ],
   "deprecatedApps": [
     {
       "id": "akpatcher",

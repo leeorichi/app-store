@@ -15,7 +15,11 @@ APP_CARD = re.compile(r'^[ \t]*<article id="([^"]+)" class="app-card"(?=[\s>]).*
 
 def build():
     catalog = json.loads((ROOT / "apps.json").read_text())
-    deprecated_ids = {app["id"] for app in catalog.get("deprecatedApps", [])}
+    deprecated_ids = {
+        app["id"]
+        for group in ("deprecatedApps", "deprecatedWebApps")
+        for app in catalog.get(group, [])
+    }
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir()
