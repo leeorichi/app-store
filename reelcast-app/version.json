@@ -1,13 +1,13 @@
 {
-  "versionCode": 22,
-  "versionName": "1.1.10",
+  "versionCode": 23,
+  "versionName": "1.1.11",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Videos are marked Watched when playback finishes. The mark stays when you replay the video or clear saved positions.",
+  "changelog": "• The seek icon appears sooner when you rewind or fast-forward, including when you press repeatedly.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-30",
+  "releaseDate": "2027-01-01",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "42769a518626e9f5b810f41f70d6d03fac7400d53bd8bf482f50daeec50aac00",
+  "sha256": "6a5c1752f69b54b1bcfaa9ab4a864a43b465366c78662831387c52389fb05d1c",
   "packageName": "com.leeorichi.reelcast"
 }
