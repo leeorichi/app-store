@@ -1,13 +1,13 @@
 {
-  "versionCode": 24,
-  "versionName": "1.1.12",
+  "versionCode": 25,
+  "versionName": "1.1.13",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• Play MP4 files in ReelCast from Home or choose ReelCast in your file manager’s Open with menu.",
+  "changelog": "• To play an MP4, choose ReelCast from your file manager’s Open with menu. The Home shortcut has been removed.",
   "forceUpdate": false,
   "releaseDate": "2027-01-02",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "884ad464d3d0d978b105e6cd088acf62165ef5a01505464646ee6f99a152571c",
+  "sha256": "a27daa6425c925fe137f11d9c8ed29cbde3c596121ff5d86f5472fb4f65a3bef",
   "packageName": "com.leeorichi.reelcast"
 }
