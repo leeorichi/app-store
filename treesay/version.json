@@ -1,14 +1,14 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
+  "versionCode": 4,
+  "versionName": "0.1.3",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/treesay/TreeSay-latest.apk",
-  "changelog": "Quét tất cả tệp dùng chung khi được cấp quyền. Giao diện icon đơn sắc cho Phone và TV. Xóa có xác nhận và chỉ mô phỏng.",
+  "changelog": "Cân lề danh sách kết nối đã lưu. Thêm mục Apps và System, ảnh thu nhỏ APK, Chia sẻ nhanh qua QR và Thùng rác.",
   "forceUpdate": false,
-  "releaseDate": "2026-12-29",
-  "fileSize": "2.1 MB",
+  "releaseDate": "2027-01-03",
+  "fileSize": "8.6 MB",
   "minSdkVersion": 26,
-  "sha256": "2047496d143af42c2ba202ffc510468788616822706fdd97a1d8bf62dd6cafea",
+  "sha256": "aaefcd98fd687b9dcc46fb014ef77318f8ba0a85d0f1a805fd4125d6d9c4a0a3",
   "packageName": "vn.treesay",
   "releaseChannel": "deprecated-dev"
 }
