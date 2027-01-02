@@ -1,13 +1,13 @@
 {
-  "versionCode": 23,
-  "versionName": "1.1.11",
+  "versionCode": 24,
+  "versionName": "1.1.12",
   "apkUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
   "downloadUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/reelcast-app/ReelCast-latest.apk",
-  "changelog": "• The seek icon appears sooner when you rewind or fast-forward, including when you press repeatedly.",
+  "changelog": "• Play MP4 files in ReelCast from Home or choose ReelCast in your file manager’s Open with menu.",
   "forceUpdate": false,
-  "releaseDate": "2027-01-01",
+  "releaseDate": "2027-01-02",
   "fileSize": "5.4 MB",
   "minSdkVersion": 24,
-  "sha256": "6a5c1752f69b54b1bcfaa9ab4a864a43b465366c78662831387c52389fb05d1c",
+  "sha256": "884ad464d3d0d978b105e6cd088acf62165ef5a01505464646ee6f99a152571c",
   "packageName": "com.leeorichi.reelcast"
 }
