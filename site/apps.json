@@ -16,8 +16,8 @@
       "packageName": "com.leeorichi.vsup",
       "categoryEn": "Subtitles & Translation",
       "categoryVi": "Phụ đề & Dịch thuật",
-      "descriptionEn": "Turn Vietnamese and English MP3 speech into editable SRT subtitles. Translate Vietnamese and English speech live from the microphone with on-device Google Translate.",
-      "descriptionVi": "Tạo và chỉnh phụ đề SRT từ MP3 tiếng Việt hoặc tiếng Anh. Dịch trực tiếp lời nói Việt–Anh từ micro bằng Google Translate trên thiết bị.",
+      "descriptionEn": "Turn MP3 speech into editable SRT subtitles. Translate Vietnamese and English speech live from the microphone with on-device Google Translate.",
+      "descriptionVi": "Tạo và chỉnh phụ đề SRT từ MP3. Dịch trực tiếp lời nói Việt–Anh từ micro bằng Google Translate trên thiết bị.",
       "platforms": [
         "android"
       ],
@@ -34,11 +34,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/vsup/icon.svg",
       "versionJsonUrl": "https://raw.githubusercontent.com/leeorichi/app-store/refs/heads/main/vsup/version.json",
-      "fallbackVersionCode": 3,
-      "fallbackVersionName": "1.2.0",
+      "fallbackVersionCode": 4,
+      "fallbackVersionName": "1.3.0",
       "fallbackApkUrl": "https://github.com/leeorichi/app-store/releases/download/vsup-latest/Vsup-latest.apk",
-      "fallbackFileSize": "124.4 MB",
-      "fallbackReleaseDate": "2027-01-01",
+      "fallbackFileSize": "54.3 MB",
+      "fallbackReleaseDate": "2027-01-02",
       "minSdkVersion": 26,
       "minOsLabel": "Android 8.0+"
     },

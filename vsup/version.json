@@ -1,13 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.3.0",
   "apkUrl": "https://github.com/leeorichi/app-store/releases/download/vsup-latest/Vsup-latest.apk",
   "downloadUrl": "https://github.com/leeorichi/app-store/releases/download/vsup-latest/Vsup-latest.apk",
-  "changelog": "Adds live Vietnamese ↔ English translation and improves recognition of MP3 recordings that mix both languages.",
+  "changelog": "Adds full-screen Settings and downloadable speech packs. Vietnamese and English are required for first use.",
   "forceUpdate": false,
-  "releaseDate": "2027-01-01",
-  "fileSize": "124.4 MB",
+  "releaseDate": "2027-01-02",
+  "fileSize": "54.3 MB",
   "minSdkVersion": 26,
-  "sha256": "233a0361cc571a938ee409bd25d05e259c79bd69be8d8d187df1db7beaca049c",
+  "sha256": "c107c81f76eb45ab764dd2b16c6e4ba02bbeedcb63d6012cd267047d46d36d88",
   "packageName": "com.leeorichi.vsup"
 }
